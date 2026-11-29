@@ -1,0 +1,763 @@
+{
+  "date": "2026-11-29",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 16,
+          "name": "灾难模拟器游戏",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "消了个球",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州卓白科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 12,
+          "name": "砸墙模拟器手游",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "15",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "15",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "赵云与阿斗",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "4",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 19,
+          "name": "消了个球",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州卓白科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "灾难模拟器游戏",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "消了个球",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州卓白科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "我在古代有座城",
+          "category": "休闲",
+          "category_rank": 12,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "6",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "灵画师",
+          "category": "角色",
+          "category_rank": 4,
+          "subcategory": "ARPG",
+          "slogan": "",
+          "publisher": "广州光游网络科技有限公司",
+          "change": "2",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 19,
+          "name": "捞火锅啊",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉市多比特信息科技有限公司",
+          "change": "16",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 19,
+          "name": "捞火锅啊",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉市多比特信息科技有限公司",
+          "change": "16",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 2,
+          "name": "盒子解谜",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "十万八千里",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "速通脑洞王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市烽镞互娱科技有限公司",
+          "change": "77",
+          "change_direction": "down"
+        },
+        {
+          "rank": 10,
+          "name": "开局就疯",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "极速赛车向前冲",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市引力乐园科技有限公司",
+          "change": "11",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "蛋仔派对",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州网易雷火科技有限公司",
+          "change": "8",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "猛鬼宿舍",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 2,
+          "name": "盒子解谜",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "十万八千里",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "速通脑洞王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市烽镞互娱科技有限公司",
+          "change": "77",
+          "change_direction": "down"
+        },
+        {
+          "rank": 10,
+          "name": "开局就疯",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 11,
+          "name": "烈焰觉醒",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州悦妙网络科技有限公司",
+          "change": "13",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "无尽冬日",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海青笛科技有限公司",
+          "change": "10",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "保卫向日葵",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市一起梦游科技有限公司",
+          "change": "8",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 17,
+          "name": "甜瓜乱斗游乐场",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门哟咯科技有限公司",
+          "change": "13",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "佩皮的王国小镇",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门喵帕鲁科技有限公司",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 17,
+          "name": "甜瓜乱斗游乐场",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门哟咯科技有限公司",
+          "change": "13",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 10,
+          "name": "极境：垂钓者",
+          "publisher": "紫龙游戏",
+          "category": "钓鱼",
+          "subcategory": "模拟、休闲、体育、角色扮演、MMORPG、治愈、多人联机、探索、工艺、支持Steam家庭共享、支持手柄、第一人称视角、3D、单人、合作、抓宠"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 58,
+          "name": "Bubble Bus: Parking Jam Puzzle",
+          "publisher": "MOONEE PUBLISHING LTD",
+          "category": "Games",
+          "app_id": "6743441683",
+          "url": "https://apps.apple.com/us/app/bubble-bus-parking-jam-puzzle/id6743441683?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/7b/f7/7c7bf777-125d-ee23-fcff-c86d8cf710fa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Bubble Bus is a fun and relaxing color sorting game with a twist. Drive buses, p"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 55,
+          "name": "Hole It 3D",
+          "publisher": "SUPERSONIC STUDIOS LTD",
+          "category": "Games",
+          "app_id": "6740699102",
+          "url": "https://apps.apple.com/us/app/hole-it-3d/id6740699102?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/2f/c3/0b2fc39f-6c6c-bd59-a989-a899888e901f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
+        },
+        {
+          "rank": 85,
+          "name": "Manhunt: Hide and Seek",
+          "publisher": "Integrated Reality Labs Inc.",
+          "category": "Games",
+          "app_id": "6560107504",
+          "url": "https://apps.apple.com/us/app/manhunt-hide-and-seek/id6560107504?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/76/80/7c7680f8-6884-9d19-ba5c-3474d95562b7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Play Manhunt and Hide & Seek anywhere in the world. With extensive location find"
+        },
+        {
+          "rank": 86,
+          "name": "Exposed - Who's Most Likely To",
+          "publisher": "vysgames",
+          "category": "Games",
+          "app_id": "1553777064",
+          "url": "https://apps.apple.com/us/app/exposed-whos-most-likely-to/id1553777064?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/05/d0/1e05d00a-12b8-03fb-11fc-457c119243ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Exposed is the party game that finds out who in your group is the most likely to"
+        },
+        {
+          "rank": 88,
+          "name": "Arrows – Puzzle Escape",
+          "publisher": "Lessmore GmbH",
+          "category": "Games",
+          "app_id": "6748397500",
+          "url": "https://apps.apple.com/us/app/arrows-puzzle-escape/id6748397500?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/87/ab/7687aba6-f50e-5526-7917-2fadc9167e3e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Arrows – Puzzle Escape, a minimalist puzzle game that challenges your"
+        },
+        {
+          "rank": 89,
+          "name": "Shoot Die Repeat",
+          "publisher": "Heseri Games Inc",
+          "category": "Games",
+          "app_id": "6774321349",
+          "url": "https://apps.apple.com/us/app/shoot-die-repeat/id6774321349?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/07/be/0307bebe-a338-e74b-ea83-4e4d1c7c9a91/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Shoot Zombies and other mobs as you fight to escape in a world of active ragdoll"
+        },
+        {
+          "rank": 96,
+          "name": "Solitaire Smash: Real Cash!",
+          "publisher": "Play Perfect",
+          "category": "Games",
+          "app_id": "6446482475",
+          "url": "https://apps.apple.com/us/app/solitaire-smash-real-cash/id6446482475?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/20/f1/b120f12a-1231-4394-8817-39d804577f60/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Looking for a Solitaire game that offers a fun and challenging gameplay experien"
+        },
+        {
+          "rank": 99,
+          "name": "Cider Casino - Real Money",
+          "publisher": "Mystic Mirror Studio Limited",
+          "category": "Games",
+          "app_id": "6744304405",
+          "url": "https://apps.apple.com/us/app/cider-casino-real-money/id6744304405?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/8f/19/8d8f1924-b603-b754-055f-34d0cf107341/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Cider Casino!\nReady for an exciting real money slots experience right"
+        },
+        {
+          "rank": 100,
+          "name": "Goods Puzzle: Sort Challenge™",
+          "publisher": "FALCON GAMES",
+          "category": "Games",
+          "app_id": "6482849843",
+          "url": "https://apps.apple.com/us/app/goods-puzzle-sort-challenge/id6482849843?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/5e/39/085e3931-b43d-0306-21e4-2b5650393539/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Get ready to embark on an exciting matching adventure like never before in Goods"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 8,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 58,
+          "name": "Bubble Bus: Parking Jam Puzzle",
+          "publisher": "MOONEE PUBLISHING LTD",
+          "category": "Games",
+          "app_id": "6743441683",
+          "url": "https://apps.apple.com/us/app/bubble-bus-parking-jam-puzzle/id6743441683?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/7b/f7/7c7bf777-125d-ee23-fcff-c86d8cf710fa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Bubble Bus is a fun and relaxing color sorting game with a twist. Drive buses, p"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 28,
+          "name": "五行游",
+          "publisher": "Ming Gao",
+          "category": "游戏",
+          "app_id": "6760094566",
+          "url": "https://apps.apple.com/cn/app/%E4%BA%94%E8%A1%8C%E6%B8%B8/id6760094566?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/3c/de/fc3cdea8-dbfc-8ad3-4420-eec84f43f61a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《五行游》是一款结合“五行”理论和“三消”玩法的法术对战游戏。\n\n特色\n• 简洁多变玩法，源自东方哲理。\n• 抽象插画美学，动静皆有禅意。\n• 策略、运气并重，"
+        },
+        {
+          "rank": 89,
+          "name": "无限暖暖",
+          "publisher": "Paper Games",
+          "category": "游戏",
+          "app_id": "6502622479",
+          "url": "https://apps.apple.com/cn/app/%E6%97%A0%E9%99%90%E6%9A%96%E6%9A%96/id6502622479?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/06/88/8006885a-9c10-47c0-2552-86161fd3b7f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《无限暖暖》是由叠纸游戏开发的暖暖系列第五代作品，是一款由UE5引擎打造的多平台开放世界游戏。这是一场收集美好的冒险之旅，暖暖将与大喵一起，利用奇想力与能力套装"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 88,
+          "name": "极品飞车：集结",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1598249037",
+          "url": "https://apps.apple.com/cn/app/%E6%9E%81%E5%93%81%E9%A3%9E%E8%BD%A6-%E9%9B%86%E7%BB%93/id1598249037?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/bb/8d/7bbb8d29-a2b0-fe15-b7b3-3c5c36c77074/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【开放世界 自由探索】\n欢迎来到一亿平米热湾大世界，在这里，12种风貌各异的区域，20个地标以及500个玩法点等你来探索。高自由度地图搭配上丰富的单人以及多人玩"
+        },
+        {
+          "rank": 94,
+          "name": "逆水寒",
+          "publisher": "网易移动游戏",
+          "category": "游戏",
+          "app_id": "1541570980",
+          "url": "https://apps.apple.com/cn/app/%E9%80%86%E6%B0%B4%E5%AF%92/id1541570980?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/df/b2/cfdfb2b5-f149-fe29-8052-62b8be853c7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《逆水寒》手游是一款国风开放世界武侠游戏，以精湛细腻的画质、真实灵动的江湖氛围、颠覆传统MMO套路、智能AI深度植入影响游戏世界而著称，被称为“会呼吸的江湖”。"
+        },
+        {
+          "rank": 97,
+          "name": "实况足球",
+          "publisher": "网易移动游戏",
+          "category": "游戏",
+          "app_id": "1347776121",
+          "url": "https://apps.apple.com/cn/app/%E5%AE%9E%E5%86%B5%E8%B6%B3%E7%90%83/id1347776121?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/a8/91/51a8910f-e247-d6c6-cbc0-94caceb51f95/PesMobile-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "■实况足球2027，震撼登场！\n全球10亿下载，实况足球手游现已更新2027赛季年度版本！攻防双阵型时代来临！足坛前沿战术理念在你手中复刻，进攻防守两套阵型动态"
+        },
+        {
+          "rank": 99,
+          "name": "云•王者荣耀",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6468988672",
+          "url": "https://apps.apple.com/cn/app/%E4%BA%91-%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/id6468988672?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/46/25/ca4625d5-342c-5c37-c127-49e2d6af42d3/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "《云•王者荣耀》是由腾讯先锋云游戏和《王者荣耀》联合发布的云游戏版本。约30M的超小包体即可体验游戏完整内容，免更新、不发热、低耗电、一键下载，立即体验!\n\n王"
+        },
+        {
+          "rank": 100,
+          "name": "奔奔王国",
+          "publisher": "Fuzhou Dian Dian Song He Technology Co., Ltd",
+          "category": "游戏",
+          "app_id": "6748527570",
+          "url": "https://apps.apple.com/cn/app/%E5%A5%94%E5%A5%94%E7%8E%8B%E5%9B%BD/id6748527570?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/ab/e9/7fabe9a8-1759-fdd4-3e26-0b6c703ca5e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《奔奔王国》是一款塔防策略与模拟经营玩法结合的中世纪题材的游戏。\n\n游戏的故事发生在虚构的黑暗时代，曾辉煌的国王城堡已在叛乱战火中化为焦土。废墟之上，势力割据的"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 28,
+          "name": "五行游",
+          "publisher": "Ming Gao",
+          "category": "游戏",
+          "app_id": "6760094566",
+          "url": "https://apps.apple.com/cn/app/%E4%BA%94%E8%A1%8C%E6%B8%B8/id6760094566?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/3c/de/fc3cdea8-dbfc-8ad3-4420-eec84f43f61a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《五行游》是一款结合“五行”理论和“三消”玩法的法术对战游戏。\n\n特色\n• 简洁多变玩法，源自东方哲理。\n• 抽象插画美学，动静皆有禅意。\n• 策略、运气并重，"
+        },
+        {
+          "rank": 89,
+          "name": "无限暖暖",
+          "publisher": "Paper Games",
+          "category": "游戏",
+          "app_id": "6502622479",
+          "url": "https://apps.apple.com/cn/app/%E6%97%A0%E9%99%90%E6%9A%96%E6%9A%96/id6502622479?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/06/88/8006885a-9c10-47c0-2552-86161fd3b7f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《无限暖暖》是由叠纸游戏开发的暖暖系列第五代作品，是一款由UE5引擎打造的多平台开放世界游戏。这是一场收集美好的冒险之旅，暖暖将与大喵一起，利用奇想力与能力套装"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 77,
+          "name": "ポリスチーフ",
+          "publisher": "VoyagerOne",
+          "category": "ゲーム",
+          "app_id": "6757350661",
+          "url": "https://apps.apple.com/jp/app/%E3%83%9D%E3%83%AA%E3%82%B9%E3%83%81%E3%83%BC%E3%83%95/id6757350661?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/5b/15/d05b15dd-4ac3-95f5-1cdc-22bb9234d5a9/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+          "slogan": "ここは犯罪の影に覆われた世界。ギャングがのさばり、ドラッグが蔓延り、暗殺組織が猛威を振るう街で、市民は不安に怯えながら暮らしています。\n\n新任の警察署長となり、"
+        },
+        {
+          "rank": 96,
+          "name": "ミステリータウン：マージゲーム (Mystery Town)",
+          "publisher": "Cedar Games Studio",
+          "category": "ゲーム",
+          "app_id": "6503603603",
+          "url": "https://apps.apple.com/jp/app/%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3-%E3%83%9E%E3%83%BC%E3%82%B8%E3%82%B2%E3%83%BC%E3%83%A0-mystery-town/id6503603603?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/ea/86/7fea86e7-5817-2591-b838-99eb2a5333ff/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+          "slogan": "ミステリータウンへようこそ！ここには長年埋もれていた秘密が眠る…\nオーロラがついにおじさんの家に到着すると、なんと家が燃えていた！さらに、怪物のような影が逃げ去"
+        },
+        {
+          "rank": 97,
+          "name": "Tether Up! - ロープで登る協力ゲーム",
+          "publisher": "IBUKI YOSHIDA",
+          "category": "ゲーム",
+          "app_id": "6814103261",
+          "url": "https://apps.apple.com/jp/app/tether-up-%E3%83%AD%E3%83%BC%E3%83%97%E3%81%A7%E7%99%BB%E3%82%8B%E5%8D%94%E5%8A%9B%E3%82%B2%E3%83%BC%E3%83%A0/id6814103261?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/ee/ed/61eeede1-c731-3ab3-ea0f-76c9ebbbe820/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "一本のロープで、ふたりはつながっている。\n\n「Tether Up!」は、相棒とロープで結ばれたまま、どこまでも高く登り続ける協力クライムアクションです。ステージ"
+        },
+        {
+          "rank": 99,
+          "name": "Merge Restyle",
+          "publisher": "HIGGS TECHNOLOGY CO., LIMITED",
+          "category": "ゲーム",
+          "app_id": "6738049542",
+          "url": "https://apps.apple.com/jp/app/merge-restyle/id6738049542?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/4a/42/be4a42f1-2bf2-a6f3-26dc-cf139db35e0f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "\"Merge Restyleへようこそ – ハウスデザインとペット育成が究極融合したゲーム！\n\n伝説のデザインマスターになる準備はできていますか？ボロボロの家や"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
