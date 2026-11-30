@@ -204,13 +204,21 @@ def scrape_platform(platform: str, top_n: int = ROWS_PER_BOARD,
     doc = _fetch(PLATFORM_URL[platform])
     items = _split_items(doc)
     log(f"[ssr] {platform}: HTML 中渲染 {len(items)} 条"
-        f"（{len(BOARD_LABELS[platform])} 榜 × {ROWS_PER_BOARD}）")
+        f"（每榜 {ROWS_PER_BOARD} 条，共 {len(items) / ROWS_PER_BOARD:.0f} 榜）")
 
     boards = []
     for i, label in enumerate(BOARD_LABELS[platform]):
         chunk = items[i * ROWS_PER_BOARD:(i + 1) * ROWS_PER_BOARD]
         rows = [_parse_item(seg, j + 1) for j, seg in enumerate(chunk)]
         rows = [r for r in rows if r["name"]]
+        if not rows:
+            # The site drops a board from the payload on days it has no data
+            # (抖音's 发行人热度榜 disappeared after 2026-11-27, taking the
+            # payload from 80 rows back to 60). A label with 0 rows renders
+            # as an empty tab in the UI, so skip it rather than ship a
+            # hollow board.
+            log(f"[ssr]   {label}: 页面无数据，跳过")
+            continue
         boards.append({"label": label, "rows": rows[:top_n]})
         log(f"[ssr]   {label}: {len(rows)} 行")
 
