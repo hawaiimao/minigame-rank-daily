@@ -1,0 +1,850 @@
+{
+  "date": "2026-12-08",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 17,
+          "name": "好友斗地主",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 16,
+          "name": "万妖图录卷",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "15",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "天天斗地主真人版",
+          "category": "棋牌",
+          "category_rank": 3,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市禅游科技股份有限公司",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 16,
+          "name": "万妖图录卷",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "15",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "万妖图录卷",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "15",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "好友斗地主",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "造化仙府",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "上海沛炫网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 10,
+          "name": "我的花园世界",
+          "category": "休闲",
+          "category_rank": 7,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "厦门麟贝互娱科技有限公司",
+          "change": "15",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "倒水杯",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州尊悦文化发展有限公司",
+          "change": "2",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "下局要起飞",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "这把有点秀",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 14,
+          "name": "狙击外星人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门营火科技有限公司",
+          "change": "10",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "向往的生活",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市必凡娱乐科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "象棋达人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市一锋科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "吃碰大消除",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门登游科技有限公司",
+          "change": "8",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "天天台球",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京喜云网络科技有限公司",
+          "change": "6",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 7,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 20,
+          "name": "永夜起源",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南书慕网络科技有限公司",
+          "change": "20",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 12,
+          "name": "不服来通关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙游品科技有限公司",
+          "change": "16",
+          "change_direction": "down"
+        },
+        {
+          "rank": 14,
+          "name": "我的花园世界",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南途趣科技有限公司",
+          "change": "11",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "空格之境",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "江西启游互动科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "永夜起源",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南书慕网络科技有限公司",
+          "change": "20",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 3,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "永夜起源",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南书慕网络科技有限公司",
+          "change": "20",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 16,
+          "name": "飞剑",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州紫魅网络科技有限公司",
+          "change": "24",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "神泣大陆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海趣侬网络科技有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 16,
+          "name": "飞剑",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州紫魅网络科技有限公司",
+          "change": "24",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "飞剑",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州紫魅网络科技有限公司",
+          "change": "24",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 19,
+          "name": "我的花园世界",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南途趣科技有限公司",
+          "change": "12",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 19,
+          "name": "我的花园世界",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南途趣科技有限公司",
+          "change": "12",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 19,
+          "name": "我的花园世界",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南途趣科技有限公司",
+          "change": "12",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 8,
+          "name": "剑隐侠踪录",
+          "publisher": "快哉风",
+          "category": "武侠",
+          "subcategory": "剧情、策略、回合制、国风、文字、水墨、角色扮演"
+        },
+        {
+          "rank": 9,
+          "name": "花开时见你",
+          "publisher": "广州春芒网络科技有限公司",
+          "category": "模拟经营",
+          "subcategory": "种田、收集、放置、治愈"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 90,
+          "name": "Plants vs. Zombies™",
+          "publisher": "Electronic Arts",
+          "category": "Games",
+          "app_id": "893677096",
+          "url": "https://apps.apple.com/us/app/plants-vs-zombies/id893677096?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/a7/31/3da731b8-4808-abd2-b86f-a3ddc00544b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "This game includes optional in-game purchases of virtual currency that can be us"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 94,
+          "name": "Sunday City: Life Simulator",
+          "publisher": "Kefir",
+          "category": "Games",
+          "app_id": "6450834358",
+          "url": "https://apps.apple.com/us/app/sunday-city-life-simulator/id6450834358?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/52/23/be52238e-2ef5-f3d6-c56d-c8f36b9901ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "May your dreams become reality in Sunday City.\n\nSunday City is an eternal summer"
+        },
+        {
+          "rank": 95,
+          "name": "FanDuel Casino - Real Money",
+          "publisher": "FanDuel, Inc.",
+          "category": "Games",
+          "app_id": "1506229470",
+          "url": "https://apps.apple.com/us/app/fanduel-casino-real-money/id1506229470?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/ec/b0/acecb0ee-779f-45c2-8fc4-e4c801258e01/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/100x100bb.png",
+          "slogan": "FanDuel Casino is the #1 Rated Online Casino app, where you can play fully regul"
+        },
+        {
+          "rank": 96,
+          "name": "CrownCoins Casino",
+          "publisher": "Sunflower",
+          "category": "Games",
+          "app_id": "6450413462",
+          "url": "https://apps.apple.com/us/app/crowncoins-casino/id6450413462?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/31/e1/1b31e1b8-255e-3287-5a4f-17c94171e87e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "CROWN COINS CASINO. America loves it. You will too! \nPLAY. WIN. REDEEM. REPEAT. "
+        },
+        {
+          "rank": 97,
+          "name": "Foodstars: Merge & Cook",
+          "publisher": "Happibits",
+          "category": "Games",
+          "app_id": "6753862216",
+          "url": "https://apps.apple.com/us/app/foodstars-merge-cook/id6753862216?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/d5/3b/91d53b82-c904-aa86-c3a1-c4c9860209af/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Dream of becoming a Star Chef? Now’s your chance!\nEver imagined learning the sec"
+        },
+        {
+          "rank": 99,
+          "name": "Victory Blast Casino",
+          "publisher": "Luma Field Inc",
+          "category": "Games",
+          "app_id": "6761896313",
+          "url": "https://apps.apple.com/us/app/victory-blast-casino/id6761896313?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/fb/91/fdfb9179-874d-ae2f-2822-b489c9a379a5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Victory Blast Casino, a vibrant social casino experience filled with "
+        },
+        {
+          "rank": 100,
+          "name": "Gardenscapes",
+          "publisher": "Playrix",
+          "category": "Games",
+          "app_id": "1105855019",
+          "url": "https://apps.apple.com/us/app/gardenscapes/id1105855019?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/d2/72/bcd272aa-ed0c-40fc-db04-83064a4fb8bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Gardenscapes, the first game from the Playrix Scapes™ series! Make ma"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 6,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 90,
+          "name": "Plants vs. Zombies™",
+          "publisher": "Electronic Arts",
+          "category": "Games",
+          "app_id": "893677096",
+          "url": "https://apps.apple.com/us/app/plants-vs-zombies/id893677096?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/a7/31/3da731b8-4808-abd2-b86f-a3ddc00544b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "This game includes optional in-game purchases of virtual currency that can be us"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 77,
+          "name": "老式战机",
+          "publisher": "国财 胡",
+          "category": "游戏",
+          "app_id": "918949019",
+          "url": "https://apps.apple.com/cn/app/%E8%80%81%E5%BC%8F%E6%88%98%E6%9C%BA/id918949019?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/6b/a4/026ba43f-2f31-7f6d-8110-7c96cbec0393/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-8.png/100x100bb.png",
+          "slogan": "一个引人入胜的游戏,能够让玩家亲身感受到高空飞行的感觉,甚至有头晕的感觉,这是一款非常好玩的休闲战斗机射击游戏,游戏支持各大主流平板和手机,游戏中配有多种地图场"
+        },
+        {
+          "rank": 83,
+          "name": "沙漠风暴枪手射击 3d",
+          "publisher": "Asad Ali",
+          "category": "游戏",
+          "app_id": "1206838488",
+          "url": "https://apps.apple.com/cn/app/%E6%B2%99%E6%BC%A0%E9%A3%8E%E6%9A%B4%E6%9E%AA%E6%89%8B%E5%B0%84%E5%87%BB-3d/id1206838488?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/50/35/4b/50354b91-22c7-1b51-5a77-2df68a1e51ab/pr_source.jpg/100x100bb.png",
+          "slogan": "沙漠风暴枪手射击是关于一个孤立的陆军突击队专家射击，我们训练了核心枪手射击者在城市和擅长沙漠风暴作战任务，你完成军队战争任务对最残酷和一个最好的训练有素的现代军"
+        },
+        {
+          "rank": 90,
+          "name": "奇迹暖暖",
+          "publisher": "Tencent Mobile Games",
+          "category": "游戏",
+          "app_id": "958022253",
+          "url": "https://apps.apple.com/cn/app/%E5%A5%87%E8%BF%B9%E6%9A%96%E6%9A%96/id958022253?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/15/96/28159663-b705-a123-78d2-af18b22fb16b/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "slogan": "全新换装比拼养成手游——《奇迹暖暖》\n一场关于无数衣服、搭配技巧、奇迹与梦想的旅行即将启程！\n\n\n由暖暖系列原班人马倾力打造；带来崭新的换装养成游戏体验。\n\n\n"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 71,
+          "name": "消俄罗斯方块 - 经典消除益智小游戏",
+          "publisher": "巧莲 李",
+          "category": "游戏",
+          "app_id": "6758330501",
+          "url": "https://apps.apple.com/cn/app/%E6%B6%88%E4%BF%84%E7%BD%97%E6%96%AF%E6%96%B9%E5%9D%97-%E7%BB%8F%E5%85%B8%E6%B6%88%E9%99%A4%E7%9B%8A%E6%99%BA%E5%B0%8F%E6%B8%B8%E6%88%8F/id6758330501?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/68/e5/ee68e592-925f-8017-a541-81b9ac086f69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "经典俄罗斯方块玩法全新升级！拖动方块填充棋盘，满行 / 满列即可一键消除，轻松解锁连消快感。\n怀旧画风搭配解压音效，碎片时间随时畅玩，从 “连消新人” 到 “消"
+        },
+        {
+          "rank": 92,
+          "name": "桃源深处有人家",
+          "publisher": "Tencent Technology (Chengdu) Co., Ltd.",
+          "category": "游戏",
+          "app_id": "1582427876",
+          "url": "https://apps.apple.com/cn/app/%E6%A1%83%E6%BA%90%E6%B7%B1%E5%A4%84%E6%9C%89%E4%BA%BA%E5%AE%B6/id1582427876?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/4a/75/574a757e-6560-23fb-62e7-27a124c6ed4a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.jpeg/100x100bb.png",
+          "slogan": "《桃源深处有人家》是一款悠然治愈的国风山水田园经营手游。游戏以传统文化为基础，以温暖治愈为主题，为简单质朴的田园生活赋予青绿山水的国风美学，打造了一个朴实祥和的"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 77,
+          "name": "老式战机",
+          "publisher": "国财 胡",
+          "category": "游戏",
+          "app_id": "918949019",
+          "url": "https://apps.apple.com/cn/app/%E8%80%81%E5%BC%8F%E6%88%98%E6%9C%BA/id918949019?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/6b/a4/026ba43f-2f31-7f6d-8110-7c96cbec0393/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-8.png/100x100bb.png",
+          "slogan": "一个引人入胜的游戏,能够让玩家亲身感受到高空飞行的感觉,甚至有头晕的感觉,这是一款非常好玩的休闲战斗机射击游戏,游戏支持各大主流平板和手机,游戏中配有多种地图场"
+        },
+        {
+          "rank": 83,
+          "name": "沙漠风暴枪手射击 3d",
+          "publisher": "Asad Ali",
+          "category": "游戏",
+          "app_id": "1206838488",
+          "url": "https://apps.apple.com/cn/app/%E6%B2%99%E6%BC%A0%E9%A3%8E%E6%9A%B4%E6%9E%AA%E6%89%8B%E5%B0%84%E5%87%BB-3d/id1206838488?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/50/35/4b/50354b91-22c7-1b51-5a77-2df68a1e51ab/pr_source.jpg/100x100bb.png",
+          "slogan": "沙漠风暴枪手射击是关于一个孤立的陆军突击队专家射击，我们训练了核心枪手射击者在城市和擅长沙漠风暴作战任务，你完成军队战争任务对最残酷和一个最好的训练有素的现代军"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 2,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 77,
+          "name": "老式战机",
+          "publisher": "国财 胡",
+          "category": "游戏",
+          "app_id": "918949019",
+          "url": "https://apps.apple.com/cn/app/%E8%80%81%E5%BC%8F%E6%88%98%E6%9C%BA/id918949019?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/6b/a4/026ba43f-2f31-7f6d-8110-7c96cbec0393/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-8.png/100x100bb.png",
+          "slogan": "一个引人入胜的游戏,能够让玩家亲身感受到高空飞行的感觉,甚至有头晕的感觉,这是一款非常好玩的休闲战斗机射击游戏,游戏支持各大主流平板和手机,游戏中配有多种地图场"
+        },
+        {
+          "rank": 83,
+          "name": "沙漠风暴枪手射击 3d",
+          "publisher": "Asad Ali",
+          "category": "游戏",
+          "app_id": "1206838488",
+          "url": "https://apps.apple.com/cn/app/%E6%B2%99%E6%BC%A0%E9%A3%8E%E6%9A%B4%E6%9E%AA%E6%89%8B%E5%B0%84%E5%87%BB-3d/id1206838488?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/50/35/4b/50354b91-22c7-1b51-5a77-2df68a1e51ab/pr_source.jpg/100x100bb.png",
+          "slogan": "沙漠风暴枪手射击是关于一个孤立的陆军突击队专家射击，我们训练了核心枪手射击者在城市和擅长沙漠风暴作战任务，你完成军队战争任务对最残酷和一个最好的训练有素的现代军"
+        },
+        {
+          "rank": 90,
+          "name": "奇迹暖暖",
+          "publisher": "Tencent Mobile Games",
+          "category": "游戏",
+          "app_id": "958022253",
+          "url": "https://apps.apple.com/cn/app/%E5%A5%87%E8%BF%B9%E6%9A%96%E6%9A%96/id958022253?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/15/96/28159663-b705-a123-78d2-af18b22fb16b/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "slogan": "全新换装比拼养成手游——《奇迹暖暖》\n一场关于无数衣服、搭配技巧、奇迹与梦想的旅行即将启程！\n\n\n由暖暖系列原班人马倾力打造；带来崭新的换装养成游戏体验。\n\n\n"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 64,
+          "name": "Nut Stack: Sort Puzzle",
+          "publisher": "Nova Games Technology Limited",
+          "category": "ゲーム",
+          "app_id": "6791946629",
+          "url": "https://apps.apple.com/jp/app/nut-stack-sort-puzzle/id6791946629?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/9d/6c/919d6cfa-891d-6642-24fb-0864cae304b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Nut Stack：Sort Puzzle, the relaxing sorting game where colorful nuts "
+        },
+        {
+          "rank": 74,
+          "name": "ダイトモ",
+          "publisher": "PAON DP Inc.",
+          "category": "ゲーム",
+          "app_id": "6745772198",
+          "url": "https://apps.apple.com/jp/app/%E3%83%80%E3%82%A4%E3%83%88%E3%83%A2/id6745772198?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/87/72/35877226-a5dc-353e-c53d-c32fa133def1/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+          "slogan": "◆ダイトモとは？\n「ダイトモ」とはスマートフォンとスロットが連携した実機連動サービスです。\n対応機種の総プレイ数やボーナス回数など様々な遊技記録をアプリで収集す"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 86,
+          "name": "Lordrush",
+          "publisher": "Century Games Innovation Pte. Ltd.",
+          "category": "ゲーム",
+          "app_id": "6759788962",
+          "url": "https://apps.apple.com/jp/app/lordrush/id6759788962?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/90/10/c4901060-073f-726b-4d52-c6848ebb94ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Lordrushは、荒廃した要塞を再建し、王国を敵の襲撃から守る中世を舞台にしたタワーディフェンス戦略ゲームです。\n\n城壁を築き、弓兵塔を強化し、英雄を集め、押"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 95,
+          "name": "コールサイン - KEDR",
+          "publisher": "GENMUGAME CO., LTD.",
+          "category": "ゲーム",
+          "app_id": "6804906573",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%B3-kedr/id6804906573?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/b1/3d/2eb13dff-39cc-86c5-8c86-884758263374/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「ミレニアム」時代へようこそ。人類が宇宙へ踏み出して50周年――我らは今、ケモ耳の民が暮らす異星へと旅立つ。\n\n地球は黄金時代のまどろみの中にあった。それでも夜"
+        },
+        {
+          "rank": 96,
+          "name": "Yarn Fever! 毛糸を外すパズルゲーム",
+          "publisher": "Brave HK Limited",
+          "category": "ゲーム",
+          "app_id": "6747875092",
+          "url": "https://apps.apple.com/jp/app/yarn-fever-%E6%AF%9B%E7%B3%B8%E3%82%92%E5%A4%96%E3%81%99%E3%83%91%E3%82%BA%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0/id6747875092?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/88/67/f48867e7-c993-1da9-775c-9544c206bc76/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Yarn Fever! 毛糸を外すパズルゲーム は、ASMRのリラクゼーションと創造性が融合した、カラフルで中毒性のあるパズルゲームです。このゲームでは、色鮮や"
+        },
+        {
+          "rank": 98,
+          "name": "Disney Solitaire ディズニー ソリティア",
+          "publisher": "SuperPlay",
+          "category": "ゲーム",
+          "app_id": "6475757306",
+          "url": "https://apps.apple.com/jp/app/disney-solitaire-%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%82%BD%E3%83%AA%E3%83%86%E3%82%A3%E3%82%A2/id6475757306?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/24/99/042499c5-a60c-ccd7-c7b9-12e34074f91d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ディズニーソリティアへようこそ。クラシックなトライピークスソリティアが、魔法に満ちたエキサイティングな体験へと生まれ変わります！\n\nディズニーとピクサーの世界か"
+        },
+        {
+          "rank": 100,
+          "name": "[777Real]スマスロ リコリス・リコイル",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6823027426",
+          "url": "https://apps.apple.com/jp/app/777real-%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%83%AA%E3%82%B3%E3%83%AA%E3%82%B9-%E3%83%AA%E3%82%B3%E3%82%A4%E3%83%AB/id6823027426?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/fb/29/00fb298d-2317-eb82-078b-653bb0e31b32/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nスマスロ リコリス・リコイル\n2026年/Sammy\n------------"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 64,
+          "name": "Nut Stack: Sort Puzzle",
+          "publisher": "Nova Games Technology Limited",
+          "category": "ゲーム",
+          "app_id": "6791946629",
+          "url": "https://apps.apple.com/jp/app/nut-stack-sort-puzzle/id6791946629?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/9d/6c/919d6cfa-891d-6642-24fb-0864cae304b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Nut Stack：Sort Puzzle, the relaxing sorting game where colorful nuts "
+        },
+        {
+          "rank": 74,
+          "name": "ダイトモ",
+          "publisher": "PAON DP Inc.",
+          "category": "ゲーム",
+          "app_id": "6745772198",
+          "url": "https://apps.apple.com/jp/app/%E3%83%80%E3%82%A4%E3%83%88%E3%83%A2/id6745772198?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/87/72/35877226-a5dc-353e-c53d-c32fa133def1/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+          "slogan": "◆ダイトモとは？\n「ダイトモ」とはスマートフォンとスロットが連携した実機連動サービスです。\n対応機種の総プレイ数やボーナス回数など様々な遊技記録をアプリで収集す"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 4,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 64,
+          "name": "Nut Stack: Sort Puzzle",
+          "publisher": "Nova Games Technology Limited",
+          "category": "ゲーム",
+          "app_id": "6791946629",
+          "url": "https://apps.apple.com/jp/app/nut-stack-sort-puzzle/id6791946629?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/9d/6c/919d6cfa-891d-6642-24fb-0864cae304b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Nut Stack：Sort Puzzle, the relaxing sorting game where colorful nuts "
+        },
+        {
+          "rank": 74,
+          "name": "ダイトモ",
+          "publisher": "PAON DP Inc.",
+          "category": "ゲーム",
+          "app_id": "6745772198",
+          "url": "https://apps.apple.com/jp/app/%E3%83%80%E3%82%A4%E3%83%88%E3%83%A2/id6745772198?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/87/72/35877226-a5dc-353e-c53d-c32fa133def1/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+          "slogan": "◆ダイトモとは？\n「ダイトモ」とはスマートフォンとスロットが連携した実機連動サービスです。\n対応機種の総プレイ数やボーナス回数など様々な遊技記録をアプリで収集す"
+        },
+        {
+          "rank": 86,
+          "name": "Lordrush",
+          "publisher": "Century Games Innovation Pte. Ltd.",
+          "category": "ゲーム",
+          "app_id": "6759788962",
+          "url": "https://apps.apple.com/jp/app/lordrush/id6759788962?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/90/10/c4901060-073f-726b-4d52-c6848ebb94ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Lordrushは、荒廃した要塞を再建し、王国を敵の襲撃から守る中世を舞台にしたタワーディフェンス戦略ゲームです。\n\n城壁を築き、弓兵塔を強化し、英雄を集め、押"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
