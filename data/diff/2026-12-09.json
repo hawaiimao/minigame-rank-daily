@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-09",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 17,
+          "name": "巨兽破城进化",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "欢乐麻将",
+          "category": "棋牌",
+          "category_rank": 4,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "2",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "动物搬搬砖",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "广州摩摩达科技有限公司",
+          "change": "44",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 17,
+          "name": "巨兽破城进化",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "青云诀之伏魔",
+          "category": "角色",
+          "category_rank": 3,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "海南元游信息技术有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 20,
+          "name": "万妖图录卷",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "11",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "万妖图录卷",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "11",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "万妖图录卷",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "11",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 9,
+          "name": "神级手速",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "欢乐开局",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "雷霆机甲战车",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙游点意思科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 16,
+          "name": "欢乐开局",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "雷霆机甲战车",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙游点意思科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 0,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 9,
+          "name": "神级手速",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "欢乐开局",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "雷霆机甲战车",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙游点意思科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 6,
+          "name": "永远的蔚蓝星球",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州颂悦信息技术有限公司",
+          "change": "20",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "跃动小子",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "柏项网络科技（上海）有限公司",
+          "change": "4",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 14,
+          "name": "疯狂冲就完事",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州落音科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "找个登儿",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南通帕吉网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "解压超厉害",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 14,
+          "name": "疯狂冲就完事",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州落音科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 14,
+          "name": "疯狂冲就完事",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州落音科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "找个登儿",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南通帕吉网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "解压超厉害",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "富豪麻将",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "在线途游（北京）科技有限公司",
+          "change": "4",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "极速赛车向前冲",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市引力乐园科技有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 7,
+          "name": "芙娅之魂",
+          "publisher": "方尖碑",
+          "category": "魂系",
+          "subcategory": "硬核、开放世界、角色扮演"
+        },
+        {
+          "rank": 10,
+          "name": "愤怒的小鸟：经典归来",
+          "publisher": "萌货研究所",
+          "category": "物理",
+          "subcategory": "益智、冒险、休闲、弹射"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 50,
+          "name": "82-0.com",
+          "publisher": "Vaulty Studios Inc.",
+          "category": "Games",
+          "app_id": "6780195090",
+          "url": "https://apps.apple.com/us/app/82-0-com/id6780195090?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/50/b2/ec50b24e-ce3b-e344-ca8b-704f2dfab1a4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Can you build the perfect lineup and go 82-0?\n\n82-0 is the viral basketball rost"
+        },
+        {
+          "rank": 91,
+          "name": "Arrows – Puzzle Escape",
+          "publisher": "Lessmore GmbH",
+          "category": "Games",
+          "app_id": "6748397500",
+          "url": "https://apps.apple.com/us/app/arrows-puzzle-escape/id6748397500?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/a6/60/fba6609a-b3d7-55c4-c5d8-9b43a4c8ff2b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Arrows – Puzzle Escape, a minimalist puzzle game that challenges your"
+        },
+        {
+          "rank": 94,
+          "name": "Hotel Legacy: Merge Game",
+          "publisher": "Century Games Innovation Pte. Ltd.",
+          "category": "Games",
+          "app_id": "6752886832",
+          "url": "https://apps.apple.com/us/app/hotel-legacy-merge-game/id6752886832?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/7c/61/677c6165-8877-0404-6797-876701f15a47/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Merge & Renovate at Hotel Legacy!\n\nAlyssa suddenly inherited a mysterious legacy"
+        },
+        {
+          "rank": 98,
+          "name": "Match Factory!",
+          "publisher": "Peak Games",
+          "category": "Games",
+          "app_id": "6449094229",
+          "url": "https://apps.apple.com/us/app/match-factory/id6449094229?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/9c/b5/339cb5a4-acce-1624-9f7c-8a64dc52b90a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Match Factory - The Ultimate 3D Puzzle Adventure!\n\nDive into the fasc"
+        },
+        {
+          "rank": 99,
+          "name": "GOGO! Blast",
+          "publisher": "Nebula Studio",
+          "category": "Games",
+          "app_id": "6776522053",
+          "url": "https://apps.apple.com/us/app/gogo-blast/id6776522053?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/2d/c3/cf2dc31d-af8c-1fde-55be-e8d6cb74bfe7/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "GOGO! Blast is a satisfying arrow puzzle game where you tap arrows in the correc"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 76,
+          "name": "Enduro Motocross Dirt MX Bikes",
+          "publisher": "Hossein Kazemi",
+          "category": "游戏",
+          "app_id": "1624217862",
+          "url": "https://apps.apple.com/cn/app/enduro-motocross-dirt-mx-bikes/id1624217862?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/2e/5d/c9/2e5dc91a-e453-a19b-4125-139f7a8f6d14/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+          "slogan": "Show your bike racing skills in the best Enduro dirt bikes stunt games. Experien"
+        },
+        {
+          "rank": 78,
+          "name": "迷你城市时尚沙龙",
+          "publisher": "Farrukh Ahmad",
+          "category": "游戏",
+          "app_id": "1609593022",
+          "url": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E5%9F%8E%E5%B8%82%E6%97%B6%E5%B0%9A%E6%B2%99%E9%BE%99/id1609593022?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/da/62/f0/da62f07b-0105-270d-91c9-289f63d3e77c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+          "slogan": "让您的想象力在这个迷你城市时尚沙龙游戏中像专业时尚造型师一样疯狂，并在化妆水疗沙龙中为流行的时尚造型师女孩制作令人敬畏的发型或为女孩装扮游戏。 成为镇上的专业时"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 1,
+          "name": "伍六七：暗影交锋",
+          "publisher": "AJEEYOO Games",
+          "category": "游戏",
+          "app_id": "6478156065",
+          "url": "https://apps.apple.com/cn/app/%E4%BC%8D%E5%85%AD%E4%B8%83-%E6%9A%97%E5%BD%B1%E4%BA%A4%E9%94%8B/id6478156065?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/02/be/5202be50-de62-96bb-d920-8e1b5cdeaca9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《伍六七：暗影交锋》是伍六七官方自研的像素风横版冒险 RPG 手游，将于12月9日正式上线\n\n【游戏特色】\n「 无厘头剧情再放送：边笑边挖 」主线剧情完全复刻？"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 98,
+          "name": "保卫萝卜",
+          "publisher": "Beijing Kai Luo Tian Xia Technology Co., Ltd.",
+          "category": "游戏",
+          "app_id": "534453594",
+          "url": "https://apps.apple.com/cn/app/%E4%BF%9D%E5%8D%AB%E8%90%9D%E5%8D%9C/id534453594?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/cd/8a/b1cd8aa8-cdbf-ee89-629b-50a3729396ec/AppIcon-0-0-1x_U007emarketing-0-8-85-220.png/100x100bb.png",
+          "slogan": "进入超过70个国家总榜、游戏榜TOP10，在整个亚太地区各市场排行榜TOP1-TOP5，欧美地区43个国家TOP25，被全球101个国家推荐为“热门游戏”，短短"
+        },
+        {
+          "rank": 99,
+          "name": "消灭星星全新版",
+          "publisher": "ZPLAY (Beijing) Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "834878585",
+          "url": "https://apps.apple.com/cn/app/%E6%B6%88%E7%81%AD%E6%98%9F%E6%98%9F%E5%85%A8%E6%96%B0%E7%89%88/id834878585?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/b1/a5/31b1a56b-f85c-246e-c134-aa270a7252a3/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "消灭星星全新版——5亿人都在玩的解压神器，经典回味，爽感加倍！\n【经典点消 回味永恒】 轻轻一点，星星爆破，经典音效瞬间迸发！简单到3岁会上手，上瘾到3小时停不"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 1,
+          "name": "伍六七：暗影交锋",
+          "publisher": "AJEEYOO Games",
+          "category": "游戏",
+          "app_id": "6478156065",
+          "url": "https://apps.apple.com/cn/app/%E4%BC%8D%E5%85%AD%E4%B8%83-%E6%9A%97%E5%BD%B1%E4%BA%A4%E9%94%8B/id6478156065?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/02/be/5202be50-de62-96bb-d920-8e1b5cdeaca9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《伍六七：暗影交锋》是伍六七官方自研的像素风横版冒险 RPG 手游，将于12月9日正式上线\n\n【游戏特色】\n「 无厘头剧情再放送：边笑边挖 」主线剧情完全复刻？"
+        },
+        {
+          "rank": 76,
+          "name": "Enduro Motocross Dirt MX Bikes",
+          "publisher": "Hossein Kazemi",
+          "category": "游戏",
+          "app_id": "1624217862",
+          "url": "https://apps.apple.com/cn/app/enduro-motocross-dirt-mx-bikes/id1624217862?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/2e/5d/c9/2e5dc91a-e453-a19b-4125-139f7a8f6d14/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+          "slogan": "Show your bike racing skills in the best Enduro dirt bikes stunt games. Experien"
+        },
+        {
+          "rank": 78,
+          "name": "迷你城市时尚沙龙",
+          "publisher": "Farrukh Ahmad",
+          "category": "游戏",
+          "app_id": "1609593022",
+          "url": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E5%9F%8E%E5%B8%82%E6%97%B6%E5%B0%9A%E6%B2%99%E9%BE%99/id1609593022?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/da/62/f0/da62f07b-0105-270d-91c9-289f63d3e77c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+          "slogan": "让您的想象力在这个迷你城市时尚沙龙游戏中像专业时尚造型师一样疯狂，并在化妆水疗沙龙中为流行的时尚造型师女孩制作令人敬畏的发型或为女孩装扮游戏。 成为镇上的专业时"
+        },
+        {
+          "rank": 99,
+          "name": "消灭星星全新版",
+          "publisher": "ZPLAY (Beijing) Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "834878585",
+          "url": "https://apps.apple.com/cn/app/%E6%B6%88%E7%81%AD%E6%98%9F%E6%98%9F%E5%85%A8%E6%96%B0%E7%89%88/id834878585?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/b1/a5/31b1a56b-f85c-246e-c134-aa270a7252a3/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "消灭星星全新版——5亿人都在玩的解压神器，经典回味，爽感加倍！\n【经典点消 回味永恒】 轻轻一点，星星爆破，经典音效瞬间迸发！简单到3岁会上手，上瘾到3小时停不"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 2,
+        "new_publishers": 4
+      },
+      "new_to_board": [
+        {
+          "rank": 1,
+          "name": "伍六七：暗影交锋",
+          "publisher": "AJEEYOO Games",
+          "category": "游戏",
+          "app_id": "6478156065",
+          "url": "https://apps.apple.com/cn/app/%E4%BC%8D%E5%85%AD%E4%B8%83-%E6%9A%97%E5%BD%B1%E4%BA%A4%E9%94%8B/id6478156065?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/02/be/5202be50-de62-96bb-d920-8e1b5cdeaca9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《伍六七：暗影交锋》是伍六七官方自研的像素风横版冒险 RPG 手游，将于12月9日正式上线\n\n【游戏特色】\n「 无厘头剧情再放送：边笑边挖 」主线剧情完全复刻？"
+        },
+        {
+          "rank": 76,
+          "name": "Enduro Motocross Dirt MX Bikes",
+          "publisher": "Hossein Kazemi",
+          "category": "游戏",
+          "app_id": "1624217862",
+          "url": "https://apps.apple.com/cn/app/enduro-motocross-dirt-mx-bikes/id1624217862?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/2e/5d/c9/2e5dc91a-e453-a19b-4125-139f7a8f6d14/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+          "slogan": "Show your bike racing skills in the best Enduro dirt bikes stunt games. Experien"
+        },
+        {
+          "rank": 78,
+          "name": "迷你城市时尚沙龙",
+          "publisher": "Farrukh Ahmad",
+          "category": "游戏",
+          "app_id": "1609593022",
+          "url": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E5%9F%8E%E5%B8%82%E6%97%B6%E5%B0%9A%E6%B2%99%E9%BE%99/id1609593022?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/da/62/f0/da62f07b-0105-270d-91c9-289f63d3e77c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+          "slogan": "让您的想象力在这个迷你城市时尚沙龙游戏中像专业时尚造型师一样疯狂，并在化妆水疗沙龙中为流行的时尚造型师女孩制作令人敬畏的发型或为女孩装扮游戏。 成为镇上的专业时"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 29,
+          "name": "ラグナロク：アドベンチャーズ",
+          "publisher": "GungHo Online Entertainment, Inc.",
+          "category": "ゲーム",
+          "app_id": "6765637031",
+          "url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%AD%E3%82%AF-%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6765637031?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "---------------------------\n◇◆ゲームの特徴◆◇\n---------------------------\n\n■片手でサクサク遊べるオ"
+        },
+        {
+          "rank": 64,
+          "name": "角栓抜き名人 - いちご鼻スッキリ",
+          "publisher": "Takeaki Hashimoto",
+          "category": "ゲーム",
+          "app_id": "6814175899",
+          "url": "https://apps.apple.com/jp/app/%E8%A7%92%E6%A0%93%E6%8A%9C%E3%81%8D%E5%90%8D%E4%BA%BA-%E3%81%84%E3%81%A1%E3%81%94%E9%BC%BB%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA/id6814175899?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/58/27/f55827a8-c091-3e7c-966d-a5000b063de1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "鼻の角栓を抜くだけのアプリです。\n\n3Dの鼻を回して、寄って、ピンセットでつまんで、ゆっくり引き抜く。スポッと抜けた瞬間の音と手ごたえを、ただ味わうためのアプリ"
+        },
+        {
+          "rank": 87,
+          "name": "田中さんを大富豪にするだけ",
+          "publisher": "BAROWS Inc",
+          "category": "ゲーム",
+          "app_id": "6755099891",
+          "url": "https://apps.apple.com/jp/app/%E7%94%B0%E4%B8%AD%E3%81%95%E3%82%93%E3%82%92%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AB%E3%81%99%E3%82%8B%E3%81%A0%E3%81%91/id6755099891?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/1b/bc/fe1bbc0a-e441-cff4-bcbd-54daa7b7d580/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "◆遊び方\n①運命のルーレットや仕事でGを稼ぐ！\n②ヤンキーはタップで退治して田中さんを守ろう！\n③放置してると金のチケット（ポイント）が降ってくるよ！\n\n◆育成"
+        },
+        {
+          "rank": 88,
+          "name": "Brick Blast - ブロック崩し",
+          "publisher": "Easybrain Ltd",
+          "category": "ゲーム",
+          "app_id": "6756913359",
+          "url": "https://apps.apple.com/jp/app/brick-blast-%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97/id6756913359?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/5d/b9/395db93b-9230-6b8a-0a8e-e4953e19ab59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『Brick Blast - ブロック崩し』は、シンプルなルールとほどよい手応えが魅力のぼーるげーむ、無料で遊べる爽快なブロック崩しです。角度を決めてぼーるを発"
+        },
+        {
+          "rank": 91,
+          "name": "Skyscraper: 摩天楼シミュレーター",
+          "publisher": "SayGames LTD",
+          "category": "ゲーム",
+          "app_id": "6836779550",
+          "url": "https://apps.apple.com/jp/app/skyscraper-%E6%91%A9%E5%A4%A9%E6%A5%BC%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6836779550?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/d6/44/0ad64458-7fba-8e37-af19-9f84c12b54ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► 摩天楼の頂点を目指そう\n\n細部まで緻密に描かれたドット絵の世界で、理想の高層タワーを築き上げるSkyscraper。本格的なシミュレーションゲームの奥深さと"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 53,
+          "name": "LINE マジマジ：爽快魔法マージパズル",
+          "publisher": "LINE Corporation",
+          "category": "ゲーム",
+          "app_id": "6578433768",
+          "url": "https://apps.apple.com/jp/app/line-%E3%83%9E%E3%82%B8%E3%83%9E%E3%82%B8-%E7%88%BD%E5%BF%AB%E9%AD%94%E6%B3%95%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%91%E3%82%BA%E3%83%AB/id6578433768?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/a6/d2/c3a6d235-38ce-b98c-baff-f5bd97bdde60/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "LINE FRIENDS完全新作マージパズル！ブロックを合わせる超簡単合成ゲームで壊れた魔法の世界を修復しよう。スキマ時間に遊べる癒し系の無料マージゲーム！\n\n"
+        },
+        {
+          "rank": 61,
+          "name": "Easy Drum - Real Music Drum",
+          "publisher": "Avalon Entertainment Co., Limited",
+          "category": "ゲーム",
+          "app_id": "6833913632",
+          "url": "https://apps.apple.com/jp/app/easy-drum-real-music-drum/id6833913632?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/5b/fe/235bfeed-9310-a50a-5899-09267b384fe8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Easy Drum - Real Music Drum は、リズム感あふれるドラムアプリ＆ゲームです。遊び方はとてもシンプル。リズムを感じて、対応する色のバーチ"
+        },
+        {
+          "rank": 82,
+          "name": "ねこ探し 2 (Find The Cat 2)",
+          "publisher": "Agave Games",
+          "category": "ゲーム",
+          "app_id": "6758662578",
+          "url": "https://apps.apple.com/jp/app/%E3%81%AD%E3%81%93%E6%8E%A2%E3%81%97-2-find-the-cat-2/id6758662578?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/7f/47/2b7f474b-ebf2-90b4-007e-206f1eca75ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「Find The Cat」シリーズのまったく新しい冒険へようこそ。カラフルな世界を探検する準備はできましたか？\n\nそれぞれのシーンには、生き生きとしたディテー"
+        },
+        {
+          "rank": 84,
+          "name": "Shoot & Hide",
+          "publisher": "Crazy Labs",
+          "category": "ゲーム",
+          "app_id": "6747033069",
+          "url": "https://apps.apple.com/jp/app/shoot-hide/id6747033069?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/99/d0/3099d0db-033e-4b4b-0b5f-6c5081519591/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "Test your timing and reflexes in a fast, satisfying game of risk and precision. "
+        },
+        {
+          "rank": 92,
+          "name": "ドラゴンクエストスマッシュグロウ ドラクエローグライトRPG",
+          "publisher": "SQUARE ENIX",
+          "category": "ゲーム",
+          "app_id": "6747736697",
+          "url": "https://apps.apple.com/jp/app/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B0%E3%83%AD%E3%82%A6-%E3%83%89%E3%83%A9%E3%82%AF%E3%82%A8%E3%83%AD%E3%83%BC%E3%82%B0%E3%83%A9%E3%82%A4%E3%83%88rpg/id6747736697?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/85/9a/6d859af3-f22d-e53f-f5fb-660bf0fda159/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ドラゴンクエスト×直感＆爽快フィールドバトル！\n\nローグライトRPGで始まる新たなる冒険の旅へ\n\n直感操作でモンスターの群れを斬ってかわして、必殺技で一気に吹き"
+        },
+        {
+          "rank": 98,
+          "name": "トゥーンブラスト",
+          "publisher": "Peak Games",
+          "category": "ゲーム",
+          "app_id": "1176027022",
+          "url": "https://apps.apple.com/jp/app/%E3%83%88%E3%82%A5%E3%83%BC%E3%83%B3%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88/id1176027022?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/05/6b/eb056bbd-bb4e-67ac-19e7-548b022b9d18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "最高にエキサイティングな爆破パズル、トゥンブラへようこそ！\n\n『Toy Blast』のクリエイターが贈る、ユニークなゲームプレイがいつまでも楽しめる究極パズルゲ"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 29,
+          "name": "ラグナロク：アドベンチャーズ",
+          "publisher": "GungHo Online Entertainment, Inc.",
+          "category": "ゲーム",
+          "app_id": "6765637031",
+          "url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%AD%E3%82%AF-%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6765637031?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "---------------------------\n◇◆ゲームの特徴◆◇\n---------------------------\n\n■片手でサクサク遊べるオ"
+        },
+        {
+          "rank": 64,
+          "name": "角栓抜き名人 - いちご鼻スッキリ",
+          "publisher": "Takeaki Hashimoto",
+          "category": "ゲーム",
+          "app_id": "6814175899",
+          "url": "https://apps.apple.com/jp/app/%E8%A7%92%E6%A0%93%E6%8A%9C%E3%81%8D%E5%90%8D%E4%BA%BA-%E3%81%84%E3%81%A1%E3%81%94%E9%BC%BB%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA/id6814175899?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/58/27/f55827a8-c091-3e7c-966d-a5000b063de1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "鼻の角栓を抜くだけのアプリです。\n\n3Dの鼻を回して、寄って、ピンセットでつまんで、ゆっくり引き抜く。スポッと抜けた瞬間の音と手ごたえを、ただ味わうためのアプリ"
+        },
+        {
+          "rank": 87,
+          "name": "田中さんを大富豪にするだけ",
+          "publisher": "BAROWS Inc",
+          "category": "ゲーム",
+          "app_id": "6755099891",
+          "url": "https://apps.apple.com/jp/app/%E7%94%B0%E4%B8%AD%E3%81%95%E3%82%93%E3%82%92%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AB%E3%81%99%E3%82%8B%E3%81%A0%E3%81%91/id6755099891?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/1b/bc/fe1bbc0a-e441-cff4-bcbd-54daa7b7d580/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "◆遊び方\n①運命のルーレットや仕事でGを稼ぐ！\n②ヤンキーはタップで退治して田中さんを守ろう！\n③放置してると金のチケット（ポイント）が降ってくるよ！\n\n◆育成"
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 6,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 29,
+          "name": "ラグナロク：アドベンチャーズ",
+          "publisher": "GungHo Online Entertainment, Inc.",
+          "category": "ゲーム",
+          "app_id": "6765637031",
+          "url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%AD%E3%82%AF-%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6765637031?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "---------------------------\n◇◆ゲームの特徴◆◇\n---------------------------\n\n■片手でサクサク遊べるオ"
+        },
+        {
+          "rank": 64,
+          "name": "角栓抜き名人 - いちご鼻スッキリ",
+          "publisher": "Takeaki Hashimoto",
+          "category": "ゲーム",
+          "app_id": "6814175899",
+          "url": "https://apps.apple.com/jp/app/%E8%A7%92%E6%A0%93%E6%8A%9C%E3%81%8D%E5%90%8D%E4%BA%BA-%E3%81%84%E3%81%A1%E3%81%94%E9%BC%BB%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA/id6814175899?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/58/27/f55827a8-c091-3e7c-966d-a5000b063de1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "鼻の角栓を抜くだけのアプリです。\n\n3Dの鼻を回して、寄って、ピンセットでつまんで、ゆっくり引き抜く。スポッと抜けた瞬間の音と手ごたえを、ただ味わうためのアプリ"
+        },
+        {
+          "rank": 87,
+          "name": "田中さんを大富豪にするだけ",
+          "publisher": "BAROWS Inc",
+          "category": "ゲーム",
+          "app_id": "6755099891",
+          "url": "https://apps.apple.com/jp/app/%E7%94%B0%E4%B8%AD%E3%81%95%E3%82%93%E3%82%92%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AB%E3%81%99%E3%82%8B%E3%81%A0%E3%81%91/id6755099891?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/1b/bc/fe1bbc0a-e441-cff4-bcbd-54daa7b7d580/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "◆遊び方\n①運命のルーレットや仕事でGを稼ぐ！\n②ヤンキーはタップで退治して田中さんを守ろう！\n③放置してると金のチケット（ポイント）が降ってくるよ！\n\n◆育成"
+        },
+        {
+          "rank": 88,
+          "name": "Brick Blast - ブロック崩し",
+          "publisher": "Easybrain Ltd",
+          "category": "ゲーム",
+          "app_id": "6756913359",
+          "url": "https://apps.apple.com/jp/app/brick-blast-%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97/id6756913359?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/5d/b9/395db93b-9230-6b8a-0a8e-e4953e19ab59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『Brick Blast - ブロック崩し』は、シンプルなルールとほどよい手応えが魅力のぼーるげーむ、無料で遊べる爽快なブロック崩しです。角度を決めてぼーるを発"
+        },
+        {
+          "rank": 91,
+          "name": "Skyscraper: 摩天楼シミュレーター",
+          "publisher": "SayGames LTD",
+          "category": "ゲーム",
+          "app_id": "6836779550",
+          "url": "https://apps.apple.com/jp/app/skyscraper-%E6%91%A9%E5%A4%A9%E6%A5%BC%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6836779550?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/d6/44/0ad64458-7fba-8e37-af19-9f84c12b54ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► 摩天楼の頂点を目指そう\n\n細部まで緻密に描かれたドット絵の世界で、理想の高層タワーを築き上げるSkyscraper。本格的なシミュレーションゲームの奥深さと"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
