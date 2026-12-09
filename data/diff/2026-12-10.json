@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-10",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "对子乐消消",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "厦门市宙火科技有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 10,
+          "name": "代号：Lovania（TapTap测试版）",
+          "publisher": "沐瞳",
+          "category": "模拟经营",
+          "subcategory": "治愈、社交、唯美、种田、高画质、3D、多人联机、养成、模拟、角色扮演"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "代号：Lovania（TapTap测试版）",
+          "publisher": "沐瞳",
+          "category": "模拟经营",
+          "subcategory": "治愈、社交、唯美、种田、高画质、3D、多人联机、养成、模拟、角色扮演"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 100,
+          "name": "Maze Out! - Tap Puzzle",
+          "publisher": "Grand Games A.Ş.",
+          "category": "Games",
+          "app_id": "6762192889",
+          "url": "https://apps.apple.com/us/app/maze-out-tap-puzzle/id6762192889?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/9d/0e/ab9d0edd-9abc-8e74-d7f5-02ea7bb55bcd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Maze Out!\n\nA satisfying arrow puzzle escape that makes every challeng"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 100,
+          "name": "Maze Out! - Tap Puzzle",
+          "publisher": "Grand Games A.Ş.",
+          "category": "Games",
+          "app_id": "6762192889",
+          "url": "https://apps.apple.com/us/app/maze-out-tap-puzzle/id6762192889?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/9d/0e/ab9d0edd-9abc-8e74-d7f5-02ea7bb55bcd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Maze Out!\n\nA satisfying arrow puzzle escape that makes every challeng"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 99,
+          "name": "大掼蛋（腾讯）",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6502691626",
+          "url": "https://apps.apple.com/cn/app/%E5%A4%A7%E6%8E%BC%E8%9B%8B-%E8%85%BE%E8%AE%AF/id6502691626?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/95/4b/59954bf6-975e-7b89-94d8-217e20d5cd36/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【正宗掼蛋】\n经典传承，原汁原味，还原正宗掼蛋玩法！\n【玩法丰富】\n不洗牌、疯狂翻倍等多种线上创新玩法，更快速的节奏，更爽快的体验，更丰富的配合策略等你体验！\n"
+        }
+      ],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 99,
+          "name": "大掼蛋（腾讯）",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6502691626",
+          "url": "https://apps.apple.com/cn/app/%E5%A4%A7%E6%8E%BC%E8%9B%8B-%E8%85%BE%E8%AE%AF/id6502691626?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/95/4b/59954bf6-975e-7b89-94d8-217e20d5cd36/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【正宗掼蛋】\n经典传承，原汁原味，还原正宗掼蛋玩法！\n【玩法丰富】\n不洗牌、疯狂翻倍等多种线上创新玩法，更快速的节奏，更爽快的体验，更丰富的配合策略等你体验！\n"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 93,
+          "name": "[777Real]スマスロ リコリス・リコイル",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6823027426",
+          "url": "https://apps.apple.com/jp/app/777real-%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E3%83%AA%E3%82%B3%E3%83%AA%E3%82%B9-%E3%83%AA%E3%82%B3%E3%82%A4%E3%83%AB/id6823027426?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/fb/29/00fb298d-2317-eb82-078b-653bb0e31b32/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nスマスロ リコリス・リコイル\n2026年/Sammy\n------------"
+        },
+        {
+          "rank": 95,
+          "name": "Among Us!",
+          "publisher": "InnerSloth LLC",
+          "category": "ゲーム",
+          "app_id": "1351168404",
+          "url": "https://apps.apple.com/jp/app/among-us/id1351168404?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/48/aa/2e48aacf-c312-dd8a-94f8-b772ed4d5a73/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "A game of teamwork and betrayal ...in space! Play online with 4-15 players as yo"
+        },
+        {
+          "rank": 96,
+          "name": "Cube Land Puzzle Game",
+          "publisher": "Rotatelab",
+          "category": "ゲーム",
+          "app_id": "6757154335",
+          "url": "https://apps.apple.com/jp/app/cube-land-puzzle-game/id6757154335?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/ec/6f/b4ec6fef-57bc-ef6e-6e34-6480b35101d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "カラフルなキューブワールドをブラストしながら進もう！Cube Land Puzzle Game は、すべてのショットが重要な、満足感のある3Dブロックパズルです"
+        },
+        {
+          "rank": 99,
+          "name": "Smash Fest!",
+          "publisher": "Flow Games Bilisim Yazilim ve Pazarlama Anonim Sirketi",
+          "category": "ゲーム",
+          "app_id": "6748084174",
+          "url": "https://apps.apple.com/jp/app/smash-fest/id6748084174?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/7a/97/a97a97f1-2e44-1fed-92c1-4d3183334deb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Smash Fest!\nGet ready for the most explosive festival in town! Step i"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
