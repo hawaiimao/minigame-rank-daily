@@ -1,0 +1,922 @@
+{
+  "date": "2026-12-12",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "砖了个砖",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "北京简游科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 2,
+          "name": "三国杀",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "杭州游卡网络技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "挪了个啥",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 3,
+          "name": "谁在偷偷搞奇遇",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "同学闯个关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛发掘者网络技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "盒子解谜",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "这把有点秀",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "三国杀",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州游卡网络技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "速通脑洞王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市烽镞互娱科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 7,
+          "name": "同学闯个关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛发掘者网络技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 4,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 3,
+          "name": "谁在偷偷搞奇遇",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "同学闯个关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛发掘者网络技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 1,
+          "name": "三国杀",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州游卡网络技术有限公司",
+          "change": "霸榜1天",
+          "change_direction": "top"
+        },
+        {
+          "rank": 14,
+          "name": "四季合合",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "跃动小子",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "柏项网络科技（上海）有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "蔚蓝远征",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州游伦网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 4,
+          "name": "宗师之上",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州灵犀互动娱乐有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "这关真解压",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆云威科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "觉醒大冒险",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州达卓网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "足球明星杯：射门挑战赛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "沈阳纵艺科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 13,
+          "name": "解压超厉害",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "飞剑",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州紫魅网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 4,
+          "name": "宗师之上",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州灵犀互动娱乐有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "觉醒大冒险",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州达卓网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "足球明星杯：射门挑战赛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "沈阳纵艺科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 2,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "宗师之上",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州灵犀互动娱乐有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "这关真解压",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆云威科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "觉醒大冒险",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州达卓网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "足球明星杯：射门挑战赛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "沈阳纵艺科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 19,
+          "name": "黑洞入侵",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "邯郸太空船信息科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 19,
+          "name": "黑洞入侵",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "邯郸太空船信息科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 19,
+          "name": "黑洞入侵",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "邯郸太空船信息科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 10,
+          "name": "愤怒的小鸟：经典归来",
+          "category": "物理",
+          "subcategory": "益智、冒险、休闲、弹射"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 40,
+          "name": "Happy Tidy Room!",
+          "publisher": "Superboost Soft Limited",
+          "category": "Games",
+          "app_id": "6833767677",
+          "url": "https://apps.apple.com/us/app/happy-tidy-room/id6833767677?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/c3/ea/35c3eae5-0629-94fc-425e-4ba10a1f29fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Step into rooms full of cozy clutter: clothes piled on the bed, toys tucked unde"
+        },
+        {
+          "rank": 90,
+          "name": "Silver Palace",
+          "publisher": "ELEMENTA GAMES PTE. LTD.",
+          "category": "Games",
+          "app_id": "6758292278",
+          "url": "https://apps.apple.com/us/app/silver-palace/id6758292278?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "In the third year of Queen Feliana's reign, the Detective returns.\nSilvernia str"
+        },
+        {
+          "rank": 99,
+          "name": "BlockVerse: ColorBlast",
+          "publisher": "EASY PLAY GAME TECHNOLOGY LIMITED",
+          "category": "Games",
+          "app_id": "6829641290",
+          "url": "https://apps.apple.com/us/app/blockverse-colorblast/id6829641290?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/4f/9e/154f9ed2-879a-485f-fa5f-d459952aaaf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to BlockVerse: ColorBlast. A towering 3D cubic stack filled with bright "
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 23,
+          "name": "Pocket Sort: Coin Merge Puzzle",
+          "publisher": "SayGames LTD",
+          "category": "Games",
+          "app_id": "6755425214",
+          "url": "https://apps.apple.com/us/app/pocket-sort-coin-merge-puzzle/id6755425214?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/59/70/7d59702f-1ab8-f746-0908-4e2ba5043397/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► SORT YOUR WAY TO HAPPINESS\n\nMaster mergers, ready those fingers and get to mat"
+        },
+        {
+          "rank": 85,
+          "name": "Bruno Reels Casino",
+          "publisher": "EverPrime Futures Inc.",
+          "category": "Games",
+          "app_id": "6768564100",
+          "url": "https://apps.apple.com/us/app/bruno-reels-casino/id6768564100?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/23/ba/bf23ba31-1193-6c10-acd0-d2ead14e8d8b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Bruno Reels Casino brings you an exciting casino-style slots experience filled w"
+        },
+        {
+          "rank": 94,
+          "name": "Among Us!",
+          "publisher": "InnerSloth LLC",
+          "category": "Games",
+          "app_id": "1351168404",
+          "url": "https://apps.apple.com/us/app/among-us/id1351168404?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/48/aa/2e48aacf-c312-dd8a-94f8-b772ed4d5a73/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "A game of teamwork and betrayal ...in space! Play online with 4-15 players as yo"
+        },
+        {
+          "rank": 98,
+          "name": "Foodstars: Merge & Cook",
+          "publisher": "Happibits",
+          "category": "Games",
+          "app_id": "6753862216",
+          "url": "https://apps.apple.com/us/app/foodstars-merge-cook/id6753862216?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/d8/ec/e7d8ecaf-5b99-e1ae-b599-30715276465c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Dream of becoming a Star Chef? Now’s your chance!\nEver imagined learning the sec"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 90,
+          "name": "Silver Palace",
+          "publisher": "ELEMENTA GAMES PTE. LTD.",
+          "category": "Games",
+          "app_id": "6758292278",
+          "url": "https://apps.apple.com/us/app/silver-palace/id6758292278?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "In the third year of Queen Feliana's reign, the Detective returns.\nSilvernia str"
+        },
+        {
+          "rank": 99,
+          "name": "BlockVerse: ColorBlast",
+          "publisher": "EASY PLAY GAME TECHNOLOGY LIMITED",
+          "category": "Games",
+          "app_id": "6829641290",
+          "url": "https://apps.apple.com/us/app/blockverse-colorblast/id6829641290?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/4f/9e/154f9ed2-879a-485f-fa5f-d459952aaaf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to BlockVerse: ColorBlast. A towering 3D cubic stack filled with bright "
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 4,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 40,
+          "name": "Happy Tidy Room!",
+          "publisher": "Superboost Soft Limited",
+          "category": "Games",
+          "app_id": "6833767677",
+          "url": "https://apps.apple.com/us/app/happy-tidy-room/id6833767677?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/c3/ea/35c3eae5-0629-94fc-425e-4ba10a1f29fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Step into rooms full of cozy clutter: clothes piled on the bed, toys tucked unde"
+        },
+        {
+          "rank": 90,
+          "name": "Silver Palace",
+          "publisher": "ELEMENTA GAMES PTE. LTD.",
+          "category": "Games",
+          "app_id": "6758292278",
+          "url": "https://apps.apple.com/us/app/silver-palace/id6758292278?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "In the third year of Queen Feliana's reign, the Detective returns.\nSilvernia str"
+        },
+        {
+          "rank": 99,
+          "name": "BlockVerse: ColorBlast",
+          "publisher": "EASY PLAY GAME TECHNOLOGY LIMITED",
+          "category": "Games",
+          "app_id": "6829641290",
+          "url": "https://apps.apple.com/us/app/blockverse-colorblast/id6829641290?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/4f/9e/154f9ed2-879a-485f-fa5f-d459952aaaf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to BlockVerse: ColorBlast. A towering 3D cubic stack filled with bright "
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 39,
+          "name": "Lulu Bubble Quest",
+          "publisher": "Reid Kyle Carter",
+          "category": "游戏",
+          "app_id": "6796254928",
+          "url": "https://apps.apple.com/cn/app/lulu-bubble-quest/id6796254928?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/e9/48/3be948cb-9813-0505-d97f-41c4198a598c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Lulu Bubble Quest is a cheerful cartoon platform game about jumping, collecting "
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 4,
+          "name": "白银之城",
+          "publisher": "乐元素游戏",
+          "category": "游戏",
+          "app_id": "6758292180",
+          "url": "https://apps.apple.com/cn/app/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E/id6758292180?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/50/2d/82502dad-2243-65cb-c7de-3e82806f658c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "菲莉亚娜3年，侦探回归此处。\n白银城处于繁华与衰落的交界点，\n现实与寓言在此混淆。\n交际、侦察、判断、战斗，\n找到射出那一颗子弹的源头，\n你将决定自己——以及他"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 83,
+          "name": "伊莫",
+          "publisher": "上海趣乐糖网络科技有限公司",
+          "category": "游戏",
+          "app_id": "6768584375",
+          "url": "https://apps.apple.com/cn/app/%E4%BC%8A%E8%8E%AB/id6768584375?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/33/c7/0233c7b4-6f1f-e7e9-81fa-1bb0e9beebee/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《伊莫》是一款多人在线大世界捉宠RPG。你将在广袤的艾德尔大陆上邂逅各种神奇生物——伊莫。和他们联结合体，还能以全新的视角和能力感受这个世界的美好。你也可以来到"
+        },
+        {
+          "rank": 96,
+          "name": "香肠派对",
+          "publisher": "X.D. Network Inc.",
+          "category": "游戏",
+          "app_id": "1326730621",
+          "url": "https://apps.apple.com/cn/app/%E9%A6%99%E8%82%A0%E6%B4%BE%E5%AF%B9/id1326730621?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/55/32/9555328f-ee0a-1af2-d8f4-34ae0137f275/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SS28赛季：颤抖吧！僵尸。恐怖来袭，赛季最强武力就在迷雾之中\n\n经典派对新增伯爵身份卡，化身蝙蝠群自由飞行，攻击命中回血！新防具—僵尸头盔＆僵尸护甲，脱战回复"
+        },
+        {
+          "rank": 98,
+          "name": "云•王者荣耀",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6468988672",
+          "url": "https://apps.apple.com/cn/app/%E4%BA%91-%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/id6468988672?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/46/25/ca4625d5-342c-5c37-c127-49e2d6af42d3/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "《云•王者荣耀》是由腾讯先锋云游戏和《王者荣耀》联合发布的云游戏版本。约30M的超小包体即可体验游戏完整内容，免更新、不发热、低耗电、一键下载，立即体验!\n\n王"
+        },
+        {
+          "rank": 99,
+          "name": "极品飞车：集结",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1598249037",
+          "url": "https://apps.apple.com/cn/app/%E6%9E%81%E5%93%81%E9%A3%9E%E8%BD%A6-%E9%9B%86%E7%BB%93/id1598249037?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/bb/8d/7bbb8d29-a2b0-fe15-b7b3-3c5c36c77074/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【开放世界 自由探索】\n欢迎来到一亿平米热湾大世界，在这里，12种风貌各异的区域，20个地标以及500个玩法点等你来探索。高自由度地图搭配上丰富的单人以及多人玩"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 4,
+          "name": "白银之城",
+          "publisher": "乐元素游戏",
+          "category": "游戏",
+          "app_id": "6758292180",
+          "url": "https://apps.apple.com/cn/app/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E/id6758292180?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/50/2d/82502dad-2243-65cb-c7de-3e82806f658c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "菲莉亚娜3年，侦探回归此处。\n白银城处于繁华与衰落的交界点，\n现实与寓言在此混淆。\n交际、侦察、判断、战斗，\n找到射出那一颗子弹的源头，\n你将决定自己——以及他"
+        },
+        {
+          "rank": 39,
+          "name": "Lulu Bubble Quest",
+          "publisher": "Reid Kyle Carter",
+          "category": "游戏",
+          "app_id": "6796254928",
+          "url": "https://apps.apple.com/cn/app/lulu-bubble-quest/id6796254928?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/e9/48/3be948cb-9813-0505-d97f-41c4198a598c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Lulu Bubble Quest is a cheerful cartoon platform game about jumping, collecting "
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 4,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "白银之城",
+          "publisher": "乐元素游戏",
+          "category": "游戏",
+          "app_id": "6758292180",
+          "url": "https://apps.apple.com/cn/app/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E/id6758292180?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/50/2d/82502dad-2243-65cb-c7de-3e82806f658c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "菲莉亚娜3年，侦探回归此处。\n白银城处于繁华与衰落的交界点，\n现实与寓言在此混淆。\n交际、侦察、判断、战斗，\n找到射出那一颗子弹的源头，\n你将决定自己——以及他"
+        },
+        {
+          "rank": 39,
+          "name": "Lulu Bubble Quest",
+          "publisher": "Reid Kyle Carter",
+          "category": "游戏",
+          "app_id": "6796254928",
+          "url": "https://apps.apple.com/cn/app/lulu-bubble-quest/id6796254928?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/e9/48/3be948cb-9813-0505-d97f-41c4198a598c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Lulu Bubble Quest is a cheerful cartoon platform game about jumping, collecting "
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 11,
+          "name": "白銀の城",
+          "publisher": "ELEMENTA GAMES PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "6758292278",
+          "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "さまざまな事件を追い、個性豊かな仲間たちと出会いながら、人と交わり、探り、推理し、そして戦う。不動産王を目指すも、お気に入りのカフェに入り浸るも、すべてはあなた"
+        },
+        {
+          "rank": 70,
+          "name": "ドゥームズデイ × デューン 砂の惑星PART3",
+          "publisher": "IGG SINGAPORE PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "1552206075",
+          "url": "https://apps.apple.com/jp/app/%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%B3-%E7%A0%82%E3%81%AE%E6%83%91%E6%98%9Fpart3/id1552206075?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/39/f2/3539f255-bfef-bfd0-4872-a23324dbfcd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『デューン 砂の惑星PART3』コラボがついに開幕！\n\nフレメンの戦士が星々を越えて降り立った。砂の下では新たな危機がうごめき、アトレイデス家の軌跡をたどりなが"
+        },
+        {
+          "rank": 90,
+          "name": "Arrow Junction: Logic Puzzle",
+          "publisher": "QBA TECH LIMITED",
+          "category": "ゲーム",
+          "app_id": "6811773139",
+          "url": "https://apps.apple.com/jp/app/arrow-junction-logic-puzzle/id6811773139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/cf/b8/37cfb85c-0331-dc32-e2fc-57ea5bcb701e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Clear the board by finding the right escape route for every arrow.\n\nIn Arrow Jun"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 88,
+          "name": "ポリスチーフ",
+          "publisher": "VoyagerOne",
+          "category": "ゲーム",
+          "app_id": "6757350661",
+          "url": "https://apps.apple.com/jp/app/%E3%83%9D%E3%83%AA%E3%82%B9%E3%83%81%E3%83%BC%E3%83%95/id6757350661?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/cd/a7/8bcda76b-3f88-9862-f5ee-8a3c9e699e16/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+          "slogan": "ここは犯罪の影に覆われた世界。ギャングがのさばり、ドラッグが蔓延り、暗殺組織が猛威を振るう街で、市民は不安に怯えながら暮らしています。\n\n新任の警察署長となり、"
+        },
+        {
+          "rank": 91,
+          "name": "Lordrush",
+          "publisher": "Century Games Innovation Pte. Ltd.",
+          "category": "ゲーム",
+          "app_id": "6759788962",
+          "url": "https://apps.apple.com/jp/app/lordrush/id6759788962?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/90/10/c4901060-073f-726b-4d52-c6848ebb94ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Lordrushは、荒廃した要塞を再建し、王国を敵の襲撃から守る中世を舞台にしたタワーディフェンス戦略ゲームです。\n\n城壁を築き、弓兵塔を強化し、英雄を集め、押"
+        },
+        {
+          "rank": 98,
+          "name": "Among Us!",
+          "publisher": "InnerSloth LLC",
+          "category": "ゲーム",
+          "app_id": "1351168404",
+          "url": "https://apps.apple.com/jp/app/among-us/id1351168404?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/48/aa/2e48aacf-c312-dd8a-94f8-b772ed4d5a73/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "A game of teamwork and betrayal ...in space! Play online with 4-15 players as yo"
+        },
+        {
+          "rank": 99,
+          "name": "ダイトモ",
+          "publisher": "PAON DP Inc.",
+          "category": "ゲーム",
+          "app_id": "6745772198",
+          "url": "https://apps.apple.com/jp/app/%E3%83%80%E3%82%A4%E3%83%88%E3%83%A2/id6745772198?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/87/72/35877226-a5dc-353e-c53d-c32fa133def1/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+          "slogan": "◆ダイトモとは？\n「ダイトモ」とはスマートフォンとスロットが連携した実機連動サービスです。\n対応機種の総プレイ数やボーナス回数など様々な遊技記録をアプリで収集す"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 11,
+          "name": "白銀の城",
+          "publisher": "ELEMENTA GAMES PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "6758292278",
+          "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "さまざまな事件を追い、個性豊かな仲間たちと出会いながら、人と交わり、探り、推理し、そして戦う。不動産王を目指すも、お気に入りのカフェに入り浸るも、すべてはあなた"
+        },
+        {
+          "rank": 70,
+          "name": "ドゥームズデイ × デューン 砂の惑星PART3",
+          "publisher": "IGG SINGAPORE PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "1552206075",
+          "url": "https://apps.apple.com/jp/app/%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%B3-%E7%A0%82%E3%81%AE%E6%83%91%E6%98%9Fpart3/id1552206075?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/39/f2/3539f255-bfef-bfd0-4872-a23324dbfcd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『デューン 砂の惑星PART3』コラボがついに開幕！\n\nフレメンの戦士が星々を越えて降り立った。砂の下では新たな危機がうごめき、アトレイデス家の軌跡をたどりなが"
+        },
+        {
+          "rank": 90,
+          "name": "Arrow Junction: Logic Puzzle",
+          "publisher": "QBA TECH LIMITED",
+          "category": "ゲーム",
+          "app_id": "6811773139",
+          "url": "https://apps.apple.com/jp/app/arrow-junction-logic-puzzle/id6811773139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/cf/b8/37cfb85c-0331-dc32-e2fc-57ea5bcb701e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Clear the board by finding the right escape route for every arrow.\n\nIn Arrow Jun"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 4,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 11,
+          "name": "白銀の城",
+          "publisher": "ELEMENTA GAMES PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "6758292278",
+          "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "さまざまな事件を追い、個性豊かな仲間たちと出会いながら、人と交わり、探り、推理し、そして戦う。不動産王を目指すも、お気に入りのカフェに入り浸るも、すべてはあなた"
+        },
+        {
+          "rank": 70,
+          "name": "ドゥームズデイ × デューン 砂の惑星PART3",
+          "publisher": "IGG SINGAPORE PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "1552206075",
+          "url": "https://apps.apple.com/jp/app/%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%B3-%E7%A0%82%E3%81%AE%E6%83%91%E6%98%9Fpart3/id1552206075?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/39/f2/3539f255-bfef-bfd0-4872-a23324dbfcd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『デューン 砂の惑星PART3』コラボがついに開幕！\n\nフレメンの戦士が星々を越えて降り立った。砂の下では新たな危機がうごめき、アトレイデス家の軌跡をたどりなが"
+        },
+        {
+          "rank": 90,
+          "name": "Arrow Junction: Logic Puzzle",
+          "publisher": "QBA TECH LIMITED",
+          "category": "ゲーム",
+          "app_id": "6811773139",
+          "url": "https://apps.apple.com/jp/app/arrow-junction-logic-puzzle/id6811773139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/cf/b8/37cfb85c-0331-dc32-e2fc-57ea5bcb701e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Clear the board by finding the right escape route for every arrow.\n\nIn Arrow Jun"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
