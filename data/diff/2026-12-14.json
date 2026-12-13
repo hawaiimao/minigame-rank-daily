@@ -1,0 +1,898 @@
+{
+  "date": "2026-12-14",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 16,
+          "name": "解压超解压",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "巨兽破城进化",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "1",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "贪吃蛇大作战",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "解压超解压",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 2,
+          "name": "道友来挖宝",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "回合",
+          "slogan": "",
+          "publisher": "深圳雷霆信息技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "跃动小子",
+          "category": "休闲",
+          "category_rank": 3,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "波克科技集团有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 11,
+          "name": "我的花园世界",
+          "category": "休闲",
+          "category_rank": 6,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "厦门麟贝互娱科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "工匠小能手",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 11,
+          "name": "最强解环王",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "10",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 11,
+          "name": "最强解环王",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "10",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 5,
+          "name": "指尖大挪移",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "智商狂飙",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "不要点错",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京游戏王国科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 9,
+          "name": "十万八千里",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "贪吃蛇大作战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "极速赛车向前冲",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市引力乐园科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 19,
+          "name": "不要点错",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京游戏王国科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 3,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 5,
+          "name": "指尖大挪移",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "智商狂飙",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "不要点错",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京游戏王国科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 1,
+          "name": "跃动小子",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "柏项网络科技（上海）有限公司",
+          "change": "霸榜1天",
+          "change_direction": "top"
+        },
+        {
+          "rank": 15,
+          "name": "永远的蔚蓝星球",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州颂悦信息技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "道友来挖宝",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳雷霆信息技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "超能下蛋鸭",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "世熠网络科技（上海）有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 11,
+          "name": "点点小将",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 13,
+          "name": "航运大亨模拟器",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很棒网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "光之谜题",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "猫猫的快乐生活",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "疯狂卡车司机",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市嘉禾海互联网科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "疯狂卡车司机",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市嘉禾海互联网科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 11,
+          "name": "点点小将",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 13,
+          "name": "航运大亨模拟器",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很棒网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "光之谜题",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "猫猫的快乐生活",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "疯狂卡车司机",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市嘉禾海互联网科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 9,
+          "name": "龙岛异兽起源",
+          "category": "生存",
+          "subcategory": "开放世界、冒险、恐龙"
+        },
+        {
+          "rank": 10,
+          "name": "约定之日",
+          "category": "美少女",
+          "subcategory": "二次元、卡牌"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 74,
+          "name": "That’s My Seat – Logic Puzzle",
+          "publisher": "ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI",
+          "category": "Games",
+          "app_id": "6532601126",
+          "url": "https://apps.apple.com/us/app/thats-my-seat-logic-puzzle/id6532601126?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/fd/b0/a2fdb0d1-b74a-3291-a4a4-8f2a120384e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Can you seat them all?\nWelcome to That’s My Seat – Logic Puzzle, the hit game wh"
+        },
+        {
+          "rank": 99,
+          "name": "Clash of Critters",
+          "publisher": "Farlight Games",
+          "category": "Games",
+          "app_id": "6741567125",
+          "url": "https://apps.apple.com/us/app/clash-of-critters/id6741567125?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/dc/d1/5ddcd157-7741-1387-03d5-189d1ada8cd3/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "【Collect 100+ Unique Tataris!】\nForget generic designs! Collect them all in just "
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 79,
+          "name": "Charades - Family & Party Game",
+          "publisher": "Dmytro Cheverda",
+          "category": "Games",
+          "app_id": "1453837845",
+          "url": "https://apps.apple.com/us/app/charades-family-party-game/id1453837845?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/9d/55/fe9d5581-f94b-dedb-b343-2c539463835c/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+          "slogan": "Fun and easy to play game will cheer up your party or family gathering.\n\nGuess t"
+        },
+        {
+          "rank": 83,
+          "name": "Castle Busters",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "6746328263",
+          "url": "https://apps.apple.com/us/app/castle-busters/id6746328263?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/93/66/37936667-f9a4-be88-fea9-9a112c1b7c7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SMASH EVERY CASTLE. RULE EVERY ARENA.\n\nBuild your defenses, choose your crew, an"
+        },
+        {
+          "rank": 91,
+          "name": "Street League Football",
+          "publisher": "Hues House LLC",
+          "category": "Games",
+          "app_id": "6824124102",
+          "url": "https://apps.apple.com/us/app/street-league-football/id6824124102?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/11/9b/3c119ba3-fb47-1cb7-3424-95a8bee71668/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "Arcade American football where every catch, tackle and juke comes from physics. "
+        },
+        {
+          "rank": 96,
+          "name": "Just a Rock",
+          "publisher": "Heseri Games Inc",
+          "category": "Games",
+          "app_id": "6810886970",
+          "url": "https://apps.apple.com/us/app/just-a-rock/id6810886970?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a6/ac/2ca6ac6a-86ba-64a7-cae4-d021b17d12ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Grow a bigger rock with every run. Slingshot it downhill, smash everything in yo"
+        },
+        {
+          "rank": 98,
+          "name": "Exposed - Who's Most Likely To",
+          "publisher": "vysgames",
+          "category": "Games",
+          "app_id": "1553777064",
+          "url": "https://apps.apple.com/us/app/exposed-whos-most-likely-to/id1553777064?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/05/d0/1e05d00a-12b8-03fb-11fc-457c119243ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Exposed is the party game that finds out who in your group is the most likely to"
+        },
+        {
+          "rank": 100,
+          "name": "Police Chief",
+          "publisher": "VoyagerOne",
+          "category": "Games",
+          "app_id": "6757350661",
+          "url": "https://apps.apple.com/us/app/police-chief/id6757350661?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/cd/a7/8bcda76b-3f88-9862-f5ee-8a3c9e699e16/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+          "slogan": "The world is shrouded in crime. Cities teem with gangs, smuggling rings, and ass"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 99,
+          "name": "Clash of Critters",
+          "publisher": "Farlight Games",
+          "category": "Games",
+          "app_id": "6741567125",
+          "url": "https://apps.apple.com/us/app/clash-of-critters/id6741567125?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/dc/d1/5ddcd157-7741-1387-03d5-189d1ada8cd3/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "【Collect 100+ Unique Tataris!】\nForget generic designs! Collect them all in just "
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 6,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 74,
+          "name": "That’s My Seat – Logic Puzzle",
+          "publisher": "ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI",
+          "category": "Games",
+          "app_id": "6532601126",
+          "url": "https://apps.apple.com/us/app/thats-my-seat-logic-puzzle/id6532601126?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/fd/b0/a2fdb0d1-b74a-3291-a4a4-8f2a120384e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Can you seat them all?\nWelcome to That’s My Seat – Logic Puzzle, the hit game wh"
+        },
+        {
+          "rank": 99,
+          "name": "Clash of Critters",
+          "publisher": "Farlight Games",
+          "category": "Games",
+          "app_id": "6741567125",
+          "url": "https://apps.apple.com/us/app/clash-of-critters/id6741567125?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/dc/d1/5ddcd157-7741-1387-03d5-189d1ada8cd3/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "【Collect 100+ Unique Tataris!】\nForget generic designs! Collect them all in just "
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 93,
+          "name": "桃源深处有人家",
+          "publisher": "Tencent Technology (Chengdu) Co., Ltd.",
+          "category": "游戏",
+          "app_id": "1582427876",
+          "url": "https://apps.apple.com/cn/app/%E6%A1%83%E6%BA%90%E6%B7%B1%E5%A4%84%E6%9C%89%E4%BA%BA%E5%AE%B6/id1582427876?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/4a/75/574a757e-6560-23fb-62e7-27a124c6ed4a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.jpeg/100x100bb.png",
+          "slogan": "《桃源深处有人家》是一款悠然治愈的国风山水田园经营手游。游戏以传统文化为基础，以温暖治愈为主题，为简单质朴的田园生活赋予青绿山水的国风美学，打造了一个朴实祥和的"
+        },
+        {
+          "rank": 98,
+          "name": "大掼蛋（腾讯）",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6502691626",
+          "url": "https://apps.apple.com/cn/app/%E5%A4%A7%E6%8E%BC%E8%9B%8B-%E8%85%BE%E8%AE%AF/id6502691626?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/95/4b/59954bf6-975e-7b89-94d8-217e20d5cd36/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【正宗掼蛋】\n经典传承，原汁原味，还原正宗掼蛋玩法！\n【玩法丰富】\n不洗牌、疯狂翻倍等多种线上创新玩法，更快速的节奏，更爽快的体验，更丰富的配合策略等你体验！\n"
+        },
+        {
+          "rank": 100,
+          "name": "烹饪环游记",
+          "publisher": "Shenzhenshi Qixunxinyou Technology Co.,Ltd",
+          "category": "游戏",
+          "app_id": "6743786389",
+          "url": "https://apps.apple.com/cn/app/%E7%83%B9%E9%A5%AA%E7%8E%AF%E6%B8%B8%E8%AE%B0/id6743786389?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/56/72/6956722a-28e4-45a3-9592-c5ae7254f742/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "欢迎来到《烹饪环游记》。\n\n《烹饪环游记》是一款竖版模拟美食烹饪游戏。全新的竖屏设计，让你轻松单手握持设备进行烹饪，排队、挤公交地铁再也不会无聊啦！现在就和我们"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 52,
+          "name": "どっちが運転!? - 2人乗り自転車",
+          "publisher": "IBUKI YOSHIDA",
+          "category": "ゲーム",
+          "app_id": "6842546042",
+          "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E9%81%8B%E8%BB%A2-2%E4%BA%BA%E4%B9%97%E3%82%8A%E8%87%AA%E8%BB%A2%E8%BB%8A/id6842546042?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/96/d1/3896d194-3d59-ade9-ea47-38b23fc45e05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "自転車は1台。運転手は2人。\n\n「右！」\n「曲がってるって！」\n「じゃあなんで柵に向かってるの!?」\n\n「どっちが運転!?」は、1台の自転車を2人で操縦して、ど"
+        },
+        {
+          "rank": 87,
+          "name": "覆面パト24",
+          "publisher": "Yuya Hasegawa",
+          "category": "ゲーム",
+          "app_id": "6834148980",
+          "url": "https://apps.apple.com/jp/app/%E8%A6%86%E9%9D%A2%E3%83%91%E3%83%8824/id6834148980?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/d8/c3/58d8c326-cb5d-9c33-c52b-fddd6283983c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "あなたは高速道路を走る覆面パトカー。\n流れの中から気になる車をタップで選び、速度違反は同じ速さで追尾して確かめます。赤色灯・サイレン・パトサイン・拡声器を使って"
+        },
+        {
+          "rank": 94,
+          "name": "かめきちのフック道場 - クレーンゲーム練習",
+          "publisher": "KAMEKICHI STUDIO",
+          "category": "ゲーム",
+          "app_id": "6839634916",
+          "url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%81%E3%81%8D%E3%81%A1%E3%81%AE%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92/id6839634916?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/85/f5/f685f54a-01cb-d32d-d577-acbea5be7124/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "ゲームセンターに行く前に、フックを狙う練習をしよう！\n\n「フック道場」は、リングの揺れとボタンを押すタイミングを試せる3Dクレーンゲームです。\n\n■ 自由に練習"
+        },
+        {
+          "rank": 100,
+          "name": "ネイリスト",
+          "publisher": "atsuto omosu",
+          "category": "ゲーム",
+          "app_id": "6825803780",
+          "url": "https://apps.apple.com/jp/app/%E3%83%8D%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/id6825803780?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/e0/d6/21e0d68b-18fd-5805-0d4c-c8f4d436b096/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/100x100bb.png",
+          "slogan": "「この見本みたいにして！」\nお客さんの注文どおりに、時間内にネイルを仕上げるネイルサロンゲームです。\nデザインは 5 つの中から選べて、指でなぞって色をぬり、マ"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 82,
+          "name": "Hole.io",
+          "publisher": "Voodoo",
+          "category": "ゲーム",
+          "app_id": "1389111413",
+          "url": "https://apps.apple.com/jp/app/hole-io/id1389111413?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/a1/ca/34a1ca1c-c404-0c6e-24ad-22bed32586b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "何百万人ものプレイヤーが夢中になっている、最高に爽快な世界丸飲みゲーム「Hole.io」へようこそ！賑やかなニューヨーク、海賊の入り江、または輝くSFの巨大都市"
+        },
+        {
+          "rank": 95,
+          "name": "デジモンアリシオン",
+          "publisher": "BANDAI Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6740988190",
+          "url": "https://apps.apple.com/jp/app/%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3%E3%82%A2%E3%83%AA%E3%82%B7%E3%82%AA%E3%83%B3/id6740988190?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/5d/f0/655df06f-481e-60c0-7319-8b791ea4dc8f/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "『デジモンアリシオン』ついに始動！\n新たなデジモンの世界を「デジモンカードゲーム」とともに楽しもう！\n\n■オリジナルストーリー！\nオリジナルキャラクターが織りな"
+        },
+        {
+          "rank": 97,
+          "name": "Bulldozer Master: 壊して採掘",
+          "publisher": "Supercent, Inc.",
+          "category": "ゲーム",
+          "app_id": "6747710694",
+          "url": "https://apps.apple.com/jp/app/bulldozer-master-%E5%A3%8A%E3%81%97%E3%81%A6%E6%8E%A1%E6%8E%98/id6747710694?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/a0/4a/29a04a14-113e-6dd0-eb9e-fda5d87419b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "強力なブルドーザーのハンドルを握り、ツルハシを手に取り、採掘帝国へと掘り進もう！\nBulldozer Masterでは、豊かな採掘ゾーンを探索し、鉱石を砕き、希"
+        },
+        {
+          "rank": 99,
+          "name": "Arrow Junction: Logic Puzzle",
+          "publisher": "QBA TECH LIMITED",
+          "category": "ゲーム",
+          "app_id": "6811773139",
+          "url": "https://apps.apple.com/jp/app/arrow-junction-logic-puzzle/id6811773139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/cf/b8/37cfb85c-0331-dc32-e2fc-57ea5bcb701e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Clear the board by finding the right escape route for every arrow.\n\nIn Arrow Jun"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 87,
+          "name": "覆面パト24",
+          "publisher": "Yuya Hasegawa",
+          "category": "ゲーム",
+          "app_id": "6834148980",
+          "url": "https://apps.apple.com/jp/app/%E8%A6%86%E9%9D%A2%E3%83%91%E3%83%8824/id6834148980?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/d8/c3/58d8c326-cb5d-9c33-c52b-fddd6283983c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "あなたは高速道路を走る覆面パトカー。\n流れの中から気になる車をタップで選び、速度違反は同じ速さで追尾して確かめます。赤色灯・サイレン・パトサイン・拡声器を使って"
+        },
+        {
+          "rank": 94,
+          "name": "かめきちのフック道場 - クレーンゲーム練習",
+          "publisher": "KAMEKICHI STUDIO",
+          "category": "ゲーム",
+          "app_id": "6839634916",
+          "url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%81%E3%81%8D%E3%81%A1%E3%81%AE%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92/id6839634916?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/85/f5/f685f54a-01cb-d32d-d577-acbea5be7124/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "ゲームセンターに行く前に、フックを狙う練習をしよう！\n\n「フック道場」は、リングの揺れとボタンを押すタイミングを試せる3Dクレーンゲームです。\n\n■ 自由に練習"
+        }
+      ],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 4,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 52,
+          "name": "どっちが運転!? - 2人乗り自転車",
+          "publisher": "IBUKI YOSHIDA",
+          "category": "ゲーム",
+          "app_id": "6842546042",
+          "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E9%81%8B%E8%BB%A2-2%E4%BA%BA%E4%B9%97%E3%82%8A%E8%87%AA%E8%BB%A2%E8%BB%8A/id6842546042?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/96/d1/3896d194-3d59-ade9-ea47-38b23fc45e05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "自転車は1台。運転手は2人。\n\n「右！」\n「曲がってるって！」\n「じゃあなんで柵に向かってるの!?」\n\n「どっちが運転!?」は、1台の自転車を2人で操縦して、ど"
+        },
+        {
+          "rank": 87,
+          "name": "覆面パト24",
+          "publisher": "Yuya Hasegawa",
+          "category": "ゲーム",
+          "app_id": "6834148980",
+          "url": "https://apps.apple.com/jp/app/%E8%A6%86%E9%9D%A2%E3%83%91%E3%83%8824/id6834148980?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/d8/c3/58d8c326-cb5d-9c33-c52b-fddd6283983c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "あなたは高速道路を走る覆面パトカー。\n流れの中から気になる車をタップで選び、速度違反は同じ速さで追尾して確かめます。赤色灯・サイレン・パトサイン・拡声器を使って"
+        },
+        {
+          "rank": 94,
+          "name": "かめきちのフック道場 - クレーンゲーム練習",
+          "publisher": "KAMEKICHI STUDIO",
+          "category": "ゲーム",
+          "app_id": "6839634916",
+          "url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%81%E3%81%8D%E3%81%A1%E3%81%AE%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92/id6839634916?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/85/f5/f685f54a-01cb-d32d-d577-acbea5be7124/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "ゲームセンターに行く前に、フックを狙う練習をしよう！\n\n「フック道場」は、リングの揺れとボタンを押すタイミングを試せる3Dクレーンゲームです。\n\n■ 自由に練習"
+        },
+        {
+          "rank": 100,
+          "name": "ネイリスト",
+          "publisher": "atsuto omosu",
+          "category": "ゲーム",
+          "app_id": "6825803780",
+          "url": "https://apps.apple.com/jp/app/%E3%83%8D%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/id6825803780?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/e0/d6/21e0d68b-18fd-5805-0d4c-c8f4d436b096/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/100x100bb.png",
+          "slogan": "「この見本みたいにして！」\nお客さんの注文どおりに、時間内にネイルを仕上げるネイルサロンゲームです。\nデザインは 5 つの中から選べて、指でなぞって色をぬり、マ"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
