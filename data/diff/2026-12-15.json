@@ -1,0 +1,1094 @@
+{
+  "date": "2026-12-15",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 3,
+          "name": "火影格斗超人对战",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "套环我贼溜",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "1",
+          "change_direction": "up"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 3,
+          "name": "火影格斗超人对战",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "套环我贼溜",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "空格之境",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "江西启游互动科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 16,
+          "name": "解压超解压",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "大掼蛋（腾讯）",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "解压超解压",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 6,
+          "name": "蛇途无量",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "惠州魔锋科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 11,
+          "name": "汉字爆梗王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海石中网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 14,
+          "name": "解锁迷局",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "没那么容易",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "暴爽征途",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "我在古代有座城",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "梦回甄嬛传",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州擎迅网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 6,
+          "name": "蛇途无量",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "惠州魔锋科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 4,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 6,
+          "name": "蛇途无量",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "惠州魔锋科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 11,
+          "name": "汉字爆梗王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海石中网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 14,
+          "name": "解锁迷局",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 15,
+          "name": "四季合合",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "不服来通关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙游品科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "梦回甄嬛传",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州擎迅网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 15,
+          "name": "城市猎人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州软客网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "快乐玩盒子",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 15,
+          "name": "城市猎人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州软客网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "快乐玩盒子",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 0,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 15,
+          "name": "城市猎人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州软客网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "快乐玩盒子",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 5,
+          "name": "斗阵序列",
+          "category": "策略",
+          "subcategory": "塔防、合成"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 10,
+          "name": "狩",
+          "category": "动作",
+          "subcategory": "PVP、多人联机、吃鸡、高画质、竞技"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 5,
+          "name": "斗阵序列",
+          "category": "策略",
+          "subcategory": "塔防、合成"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 20,
+          "name": "Word Eden: Relaxing Puzzles",
+          "publisher": "GlimmerJoy Limited",
+          "category": "Games",
+          "app_id": "6813771955",
+          "url": "https://apps.apple.com/us/app/word-eden-relaxing-puzzles/id6813771955?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/bf/3c/f0bf3c70-ea49-5f97-43b4-36b6e074324d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Escape into Word Eden, where relaxing word puzzles meet a lush world of tropical"
+        },
+        {
+          "rank": 42,
+          "name": "SoPure Mahjong: Tile Match",
+          "publisher": "SOHI PTE. LTD.",
+          "category": "Games",
+          "app_id": "6762116641",
+          "url": "https://apps.apple.com/us/app/sopure-mahjong-tile-match/id6762116641?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/51/31/c7513185-1db3-7694-fac9-c100c07a637f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SoPure Mahjong: Tile Match is a relaxing triple tile puzzle game designed for ca"
+        },
+        {
+          "rank": 73,
+          "name": "Slap And Run",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "1591587100",
+          "url": "https://apps.apple.com/us/app/slap-and-run/id1591587100?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/93/9f/89939f20-dfba-046d-080a-35514058a554/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Thrilled to announce our newest game!\n\nGoal:\n-Hit pedestrians and run away witho"
+        },
+        {
+          "rank": 98,
+          "name": "Tiny Ride",
+          "publisher": "Crazy Labs",
+          "category": "Games",
+          "app_id": "6775941016",
+          "url": "https://apps.apple.com/us/app/tiny-ride/id6775941016?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/12/7c/e5127c98-153b-4d0e-3554-121acca3fd08/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "Tiny Ride is a fun miniature car driving game where you launch a tiny RC car wit"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 65,
+          "name": "Epic Plane Evolution",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "6504122823",
+          "url": "https://apps.apple.com/us/app/epic-plane-evolution/id6504122823?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f0/4a/0bf04ad8-d22f-99b8-e613-0c1bb50fec39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Launch, Upgrade, and Conquer the Skies with your plane!\n\n\nPrepare for an exhilar"
+        },
+        {
+          "rank": 85,
+          "name": "Snake Puzzle: Slither to Eat!",
+          "publisher": "Superboost Soft Limited",
+          "category": "Games",
+          "app_id": "6751537447",
+          "url": "https://apps.apple.com/us/app/snake-puzzle-slither-to-eat/id6751537447?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/43/22f94303-8512-9b21-b587-3f21bc25d91d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Guide your snake through tricky puzzles, eat apples to grow longer, and reach th"
+        },
+        {
+          "rank": 97,
+          "name": "CubeAway - 3DPuzzle",
+          "publisher": "GOODROID,Inc.",
+          "category": "Games",
+          "app_id": "6760325543",
+          "url": "https://apps.apple.com/us/app/cubeaway-3dpuzzle/id6760325543?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/bd/7c/6abd7c83-75f6-9632-998a-40a8da724c8a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "Welcome to *CubeAway - 3DPuzzle*.\nFeaturing a simple yet beautiful design, this "
+        },
+        {
+          "rank": 99,
+          "name": "Bubble Cash",
+          "publisher": "Papaya Gaming",
+          "category": "Games",
+          "app_id": "1475514684",
+          "url": "https://apps.apple.com/us/app/bubble-cash/id1475514684?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/ce/36/85ce362a-7ebf-b7af-24a3-bc34a89ab2e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Forget the ordinary games. Here you play for something bigger, where winning the"
+        },
+        {
+          "rank": 100,
+          "name": "Find The Cat 2 - Spot It!",
+          "publisher": "Agave Games",
+          "category": "Games",
+          "app_id": "6758662578",
+          "url": "https://apps.apple.com/us/app/find-the-cat-2-spot-it/id6758662578?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/ae/bf/35aebf79-f5bd-b951-c267-ae43cf2730e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to a brand-new adventure in the Find The Cat series. Get ready for a col"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "Word Eden: Relaxing Puzzles",
+          "publisher": "GlimmerJoy Limited",
+          "category": "Games",
+          "app_id": "6813771955",
+          "url": "https://apps.apple.com/us/app/word-eden-relaxing-puzzles/id6813771955?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/bf/3c/f0bf3c70-ea49-5f97-43b4-36b6e074324d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Escape into Word Eden, where relaxing word puzzles meet a lush world of tropical"
+        },
+        {
+          "rank": 42,
+          "name": "SoPure Mahjong: Tile Match",
+          "publisher": "SOHI PTE. LTD.",
+          "category": "Games",
+          "app_id": "6762116641",
+          "url": "https://apps.apple.com/us/app/sopure-mahjong-tile-match/id6762116641?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/51/31/c7513185-1db3-7694-fac9-c100c07a637f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SoPure Mahjong: Tile Match is a relaxing triple tile puzzle game designed for ca"
+        }
+      ],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 5,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "Word Eden: Relaxing Puzzles",
+          "publisher": "GlimmerJoy Limited",
+          "category": "Games",
+          "app_id": "6813771955",
+          "url": "https://apps.apple.com/us/app/word-eden-relaxing-puzzles/id6813771955?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/bf/3c/f0bf3c70-ea49-5f97-43b4-36b6e074324d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Escape into Word Eden, where relaxing word puzzles meet a lush world of tropical"
+        },
+        {
+          "rank": 42,
+          "name": "SoPure Mahjong: Tile Match",
+          "publisher": "SOHI PTE. LTD.",
+          "category": "Games",
+          "app_id": "6762116641",
+          "url": "https://apps.apple.com/us/app/sopure-mahjong-tile-match/id6762116641?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/51/31/c7513185-1db3-7694-fac9-c100c07a637f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SoPure Mahjong: Tile Match is a relaxing triple tile puzzle game designed for ca"
+        },
+        {
+          "rank": 73,
+          "name": "Slap And Run",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "1591587100",
+          "url": "https://apps.apple.com/us/app/slap-and-run/id1591587100?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/93/9f/89939f20-dfba-046d-080a-35514058a554/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Thrilled to announce our newest game!\n\nGoal:\n-Hit pedestrians and run away witho"
+        },
+        {
+          "rank": 98,
+          "name": "Tiny Ride",
+          "publisher": "Crazy Labs",
+          "category": "Games",
+          "app_id": "6775941016",
+          "url": "https://apps.apple.com/us/app/tiny-ride/id6775941016?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/12/7c/e5127c98-153b-4d0e-3554-121acca3fd08/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "Tiny Ride is a fun miniature car driving game where you launch a tiny RC car wit"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 8,
+          "name": "无尽保卫战-合金弹头联动",
+          "publisher": "Guangzhou Kuyu Culture Communication Co., Ltd.",
+          "category": "游戏",
+          "app_id": "6780331733",
+          "url": "https://apps.apple.com/cn/app/%E6%97%A0%E5%B0%BD%E4%BF%9D%E5%8D%AB%E6%88%98-%E5%90%88%E9%87%91%E5%BC%B9%E5%A4%B4%E8%81%94%E5%8A%A8/id6780331733?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/e4/e8/cce4e87f-30c8-b440-d45a-7791d655b3c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "合金弹头官方授权联动来袭\n\n《无尽保卫战》是一款制作精良、画风复古的策略塔防手游。故事背景设定在现代战场，战火突然蔓延全球，敌军军团大举入侵，城市与防线濒临失守"
+        },
+        {
+          "rank": 15,
+          "name": "奇迹：新纪元",
+          "publisher": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
+          "category": "游戏",
+          "app_id": "6785404803",
+          "url": "https://apps.apple.com/cn/app/%E5%A5%87%E8%BF%B9-%E6%96%B0%E7%BA%AA%E5%85%83/id6785404803?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《奇迹：新纪元》是二十余年奇迹MU IP正版授权的MMORPG游戏，次世代全新高品质大作震撼登场！\n无论你是叱咤勇者大陆的老玩家，还是初踏奇迹世界的新冒险者，这"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 1,
+          "name": "异人之下",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6754126913",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B/id6754126913?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": ">>纯粹极致的3D格斗竞技体验\n>>以武术道法与民间术数为根源的招式技能\n>>沉浸式的剧情体验、全网独家的角色故事\n\n《异人之下》游戏是由腾讯魔方工作室群研发的"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 94,
+          "name": "肥鹅美食街",
+          "publisher": "北京豪腾创想科技有限公司",
+          "category": "游戏",
+          "app_id": "6758614459",
+          "url": "https://apps.apple.com/cn/app/%E8%82%A5%E9%B9%85%E7%BE%8E%E9%A3%9F%E8%A1%97/id6758614459?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/25/37/40253759-ee68-2ab4-afe6-a3eeca8dc842/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "解谜合成，合成高级食材，提高烹饪技巧，探索缤纷菜谱；\n经营小店，邂逅各种Q萌可爱的肥鹅客人，聆听它们的故事；\n治愈画风，沉浸式烹饪体验，鹅来鹅往，打造热闹的市井"
+        },
+        {
+          "rank": 95,
+          "name": "向僵尸开炮-尸潮来袭",
+          "publisher": "Hainan Shengchang Network Technology Co., Ltd.",
+          "category": "游戏",
+          "app_id": "6474293468",
+          "url": "https://apps.apple.com/cn/app/%E5%90%91%E5%83%B5%E5%B0%B8%E5%BC%80%E7%82%AE-%E5%B0%B8%E6%BD%AE%E6%9D%A5%E8%A2%AD/id6474293468?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/7c/a9/677ca9e9-bab5-5931-5c61-1262e918e33a/AppIcon-1x_U007epad-0-11-0-85-220-0.png/100x100bb.png",
+          "slogan": "《向僵尸开炮》是一款制作精良、画风精美的射击Roguelike手游。故事背景设定在未来时代，某日天灾席卷地球，僵尸横行，自然资源与科技文明受到重创；为了保护人类"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 8,
+          "name": "无尽保卫战-合金弹头联动",
+          "publisher": "Guangzhou Kuyu Culture Communication Co., Ltd.",
+          "category": "游戏",
+          "app_id": "6780331733",
+          "url": "https://apps.apple.com/cn/app/%E6%97%A0%E5%B0%BD%E4%BF%9D%E5%8D%AB%E6%88%98-%E5%90%88%E9%87%91%E5%BC%B9%E5%A4%B4%E8%81%94%E5%8A%A8/id6780331733?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/e4/e8/cce4e87f-30c8-b440-d45a-7791d655b3c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "合金弹头官方授权联动来袭\n\n《无尽保卫战》是一款制作精良、画风复古的策略塔防手游。故事背景设定在现代战场，战火突然蔓延全球，敌军军团大举入侵，城市与防线濒临失守"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 1,
+          "name": "异人之下",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6754126913",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B/id6754126913?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": ">>纯粹极致的3D格斗竞技体验\n>>以武术道法与民间术数为根源的招式技能\n>>沉浸式的剧情体验、全网独家的角色故事\n\n《异人之下》游戏是由腾讯魔方工作室群研发的"
+        },
+        {
+          "rank": 8,
+          "name": "无尽保卫战-合金弹头联动",
+          "publisher": "Guangzhou Kuyu Culture Communication Co., Ltd.",
+          "category": "游戏",
+          "app_id": "6780331733",
+          "url": "https://apps.apple.com/cn/app/%E6%97%A0%E5%B0%BD%E4%BF%9D%E5%8D%AB%E6%88%98-%E5%90%88%E9%87%91%E5%BC%B9%E5%A4%B4%E8%81%94%E5%8A%A8/id6780331733?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/e4/e8/cce4e87f-30c8-b440-d45a-7791d655b3c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "合金弹头官方授权联动来袭\n\n《无尽保卫战》是一款制作精良、画风复古的策略塔防手游。故事背景设定在现代战场，战火突然蔓延全球，敌军军团大举入侵，城市与防线濒临失守"
+        },
+        {
+          "rank": 15,
+          "name": "奇迹：新纪元",
+          "publisher": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
+          "category": "游戏",
+          "app_id": "6785404803",
+          "url": "https://apps.apple.com/cn/app/%E5%A5%87%E8%BF%B9-%E6%96%B0%E7%BA%AA%E5%85%83/id6785404803?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《奇迹：新纪元》是二十余年奇迹MU IP正版授权的MMORPG游戏，次世代全新高品质大作震撼登场！\n无论你是叱咤勇者大陆的老玩家，还是初踏奇迹世界的新冒险者，这"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 39,
+          "name": "桃源暗鬼 Crimson Inferno",
+          "publisher": "Com2uS Corp.",
+          "category": "ゲーム",
+          "app_id": "6476490037",
+          "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/6e/08/8d6e08a0-a3de-7a4b-6e0d-a8969d435663/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "■ TVアニメ『桃源暗鬼』の世界観を再現した迫真のターン制RPG、桃源暗鬼 Crimson Inferno ■\n\nTVアニメ『桃源暗鬼』の世界を再現した迫真のタ"
+        },
+        {
+          "rank": 49,
+          "name": "Slap And Run",
+          "publisher": "Voodoo",
+          "category": "ゲーム",
+          "app_id": "1591587100",
+          "url": "https://apps.apple.com/jp/app/slap-and-run/id1591587100?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/93/9f/89939f20-dfba-046d-080a-35514058a554/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Thrilled to announce our newest game!\n\nGoal:\n-Hit pedestrians and run away witho"
+        },
+        {
+          "rank": 58,
+          "name": "BLAZE CROWN（ブレクラ）",
+          "publisher": "Studio Z,Inc.",
+          "category": "ゲーム",
+          "app_id": "6811797329",
+          "url": "https://apps.apple.com/jp/app/blaze-crown-%E3%83%96%E3%83%AC%E3%82%AF%E3%83%A9/id6811797329?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/46/9b/85469b97-be31-f265-2560-711f2da73cad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「バトルゲームはここまで進化した！」\n新感覚のオンライン対戦ゲーム『ブレクラ』！\n誰でも手軽に白熱の心理戦が楽しめる！\n\n＼ ブレクラのここが面白い！ ／\n\nデ"
+        },
+        {
+          "rank": 61,
+          "name": "SoPure Mahjong: Tile Match",
+          "publisher": "SOHI PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "6762116641",
+          "url": "https://apps.apple.com/jp/app/sopure-mahjong-tile-match/id6762116641?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/51/31/c7513185-1db3-7694-fac9-c100c07a637f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SoPure Mahjong: Tile Match は、穏やかな集中、ストレス解消、毎日のマインドフルネスのために作られた、リラックスできる3枚マッチのタイル"
+        },
+        {
+          "rank": 69,
+          "name": "Turn Rush - 本格3D競艇ゲーム",
+          "publisher": "ryuki kuwaoka",
+          "category": "ゲーム",
+          "app_id": "6826601586",
+          "url": "https://apps.apple.com/jp/app/turn-rush-%E6%9C%AC%E6%A0%BC3d%E7%AB%B6%E8%89%87%E3%82%B2%E3%83%BC%E3%83%A0/id6826601586?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/55/b4/5a55b46b-86cd-3a34-e525-a7fde4efd04d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "水面を読む。スタートを合わせる。旋回で勝負する。\nTurn Rushは、自分で艇を操る3D競艇ゲームです。\n\n■ 選手の目線でレースへ\nアクセルとハンドルを操作"
+        },
+        {
+          "rank": 73,
+          "name": "Sausage Smash",
+          "publisher": "Hiroto Koshida",
+          "category": "ゲーム",
+          "app_id": "6845876443",
+          "url": "https://apps.apple.com/jp/app/sausage-smash/id6845876443?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/c4/ff/51c4ffd2-f893-4c89-4f36-62cca816c435/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "ソーセージがラケットを振る、本格バドミントンゲーム。\nアプリを開いて数秒で試合が始まります。\n\n■ すぐ遊べる\nログインも登録もいりません。開いたらすぐコートへ"
+        },
+        {
+          "rank": 80,
+          "name": "フック道場 - クレーンゲーム練習シミュレーター",
+          "publisher": "shuya fukai",
+          "category": "ゲーム",
+          "app_id": "6835847825",
+          "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6835847825?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/cb/8a/2ecb8ac1-6d41-693e-3337-9a14b92f6253/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "クレーンゲームの「フック設定」を、お店で遊ぶ前に練習できる3Dシミュレーターです。\nチェーンの根元をどこに置くか、揺れをどう使うかを、何度でも試せます。\nリング"
+        },
+        {
+          "rank": 92,
+          "name": "Engine Sound Sim: Drive Stick",
+          "publisher": "Tae Hee Sohn",
+          "category": "ゲーム",
+          "app_id": "6836197507",
+          "url": "https://apps.apple.com/jp/app/engine-sound-sim-drive-stick/id6836197507?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fb/d3/1bfbd34e-e3b3-2772-2725-451ba333408f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Red light on a 17% hill. A truck 1.7 m behind your bumper. You are driving stick"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 96,
+          "name": "Just a Rock",
+          "publisher": "Heseri Games Inc",
+          "category": "ゲーム",
+          "app_id": "6810886970",
+          "url": "https://apps.apple.com/jp/app/just-a-rock/id6810886970?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a6/ac/2ca6ac6a-86ba-64a7-cae4-d021b17d12ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Grow a bigger rock with every run. Slingshot it downhill, smash everything in yo"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 63,
+          "name": "Snake Puzzle: Slither to Eat!",
+          "publisher": "Superboost Soft Limited",
+          "category": "ゲーム",
+          "app_id": "6751537447",
+          "url": "https://apps.apple.com/jp/app/snake-puzzle-slither-to-eat/id6751537447?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/43/22f94303-8512-9b21-b587-3f21bc25d91d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Snake Puzzle: Slither to Eat は、戦略的思考と計画力を試す、わくわくしながらリラックスできるパズルゲームです！\n\nヘビを操作してシン"
+        },
+        {
+          "rank": 64,
+          "name": "Mob Control",
+          "publisher": "Voodoo",
+          "category": "ゲーム",
+          "app_id": "1562817072",
+          "url": "https://apps.apple.com/jp/app/mob-control/id1562817072?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/ed/de/dbedde00-1af5-7e0b-6ce3-36acb803bb93/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "導き、増やし、征服せよ！Mob Controlは、モブを成長させ、強力なChampionsを配置し、敵の基地を粉砕する、スリリングなtower defenseア"
+        },
+        {
+          "rank": 78,
+          "name": "Coin Bounce!",
+          "publisher": "Mobsmile Games",
+          "category": "ゲーム",
+          "app_id": "6825053673",
+          "url": "https://apps.apple.com/jp/app/coin-bounce/id6825053673?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/b9/31/82b9315f-7e71-8d80-6e0d-aee63a63cfe3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Drop coins, watch them bounce, and earn cash with every single bounce!\n\nCoin Bou"
+        },
+        {
+          "rank": 93,
+          "name": "Brick Blast - ブロック崩し",
+          "publisher": "Easybrain Ltd",
+          "category": "ゲーム",
+          "app_id": "6756913359",
+          "url": "https://apps.apple.com/jp/app/brick-blast-%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97/id6756913359?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/5d/b9/395db93b-9230-6b8a-0a8e-e4953e19ab59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『Brick Blast - ブロック崩し』は、シンプルなルールとほどよい手応えが魅力のぼーるげーむ、無料で遊べる爽快なブロック崩しです。角度を決めてぼーるを発"
+        },
+        {
+          "rank": 100,
+          "name": "間違い探し - 違いを見つけよう",
+          "publisher": "LONGSEA LINK LIMITED",
+          "category": "ゲーム",
+          "app_id": "6738576262",
+          "url": "https://apps.apple.com/jp/app/%E9%96%93%E9%81%95%E3%81%84%E6%8E%A2%E3%81%97-%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%88%E3%81%86/id6738576262?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/10/d2/3410d2c4-044f-a163-62fa-892292305ead/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "間違い探し - 違いを見つけよう - いつでもどこでも目を鍛えて頭をテストしよう！違いを見つける楽しさを体験しよう！隠れた違いの世界を発見しよう！\n\n子供の頃の"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 39,
+          "name": "桃源暗鬼 Crimson Inferno",
+          "publisher": "Com2uS Corp.",
+          "category": "ゲーム",
+          "app_id": "6476490037",
+          "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/6e/08/8d6e08a0-a3de-7a4b-6e0d-a8969d435663/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "■ TVアニメ『桃源暗鬼』の世界観を再現した迫真のターン制RPG、桃源暗鬼 Crimson Inferno ■\n\nTVアニメ『桃源暗鬼』の世界を再現した迫真のタ"
+        },
+        {
+          "rank": 58,
+          "name": "BLAZE CROWN（ブレクラ）",
+          "publisher": "Studio Z,Inc.",
+          "category": "ゲーム",
+          "app_id": "6811797329",
+          "url": "https://apps.apple.com/jp/app/blaze-crown-%E3%83%96%E3%83%AC%E3%82%AF%E3%83%A9/id6811797329?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/46/9b/85469b97-be31-f265-2560-711f2da73cad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「バトルゲームはここまで進化した！」\n新感覚のオンライン対戦ゲーム『ブレクラ』！\n誰でも手軽に白熱の心理戦が楽しめる！\n\n＼ ブレクラのここが面白い！ ／\n\nデ"
+        },
+        {
+          "rank": 61,
+          "name": "SoPure Mahjong: Tile Match",
+          "publisher": "SOHI PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "6762116641",
+          "url": "https://apps.apple.com/jp/app/sopure-mahjong-tile-match/id6762116641?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/51/31/c7513185-1db3-7694-fac9-c100c07a637f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SoPure Mahjong: Tile Match は、穏やかな集中、ストレス解消、毎日のマインドフルネスのために作られた、リラックスできる3枚マッチのタイル"
+        },
+        {
+          "rank": 69,
+          "name": "Turn Rush - 本格3D競艇ゲーム",
+          "publisher": "ryuki kuwaoka",
+          "category": "ゲーム",
+          "app_id": "6826601586",
+          "url": "https://apps.apple.com/jp/app/turn-rush-%E6%9C%AC%E6%A0%BC3d%E7%AB%B6%E8%89%87%E3%82%B2%E3%83%BC%E3%83%A0/id6826601586?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/55/b4/5a55b46b-86cd-3a34-e525-a7fde4efd04d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "水面を読む。スタートを合わせる。旋回で勝負する。\nTurn Rushは、自分で艇を操る3D競艇ゲームです。\n\n■ 選手の目線でレースへ\nアクセルとハンドルを操作"
+        },
+        {
+          "rank": 73,
+          "name": "Sausage Smash",
+          "publisher": "Hiroto Koshida",
+          "category": "ゲーム",
+          "app_id": "6845876443",
+          "url": "https://apps.apple.com/jp/app/sausage-smash/id6845876443?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/c4/ff/51c4ffd2-f893-4c89-4f36-62cca816c435/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "ソーセージがラケットを振る、本格バドミントンゲーム。\nアプリを開いて数秒で試合が始まります。\n\n■ すぐ遊べる\nログインも登録もいりません。開いたらすぐコートへ"
+        },
+        {
+          "rank": 80,
+          "name": "フック道場 - クレーンゲーム練習シミュレーター",
+          "publisher": "shuya fukai",
+          "category": "ゲーム",
+          "app_id": "6835847825",
+          "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6835847825?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/cb/8a/2ecb8ac1-6d41-693e-3337-9a14b92f6253/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "クレーンゲームの「フック設定」を、お店で遊ぶ前に練習できる3Dシミュレーターです。\nチェーンの根元をどこに置くか、揺れをどう使うかを、何度でも試せます。\nリング"
+        },
+        {
+          "rank": 92,
+          "name": "Engine Sound Sim: Drive Stick",
+          "publisher": "Tae Hee Sohn",
+          "category": "ゲーム",
+          "app_id": "6836197507",
+          "url": "https://apps.apple.com/jp/app/engine-sound-sim-drive-stick/id6836197507?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fb/d3/1bfbd34e-e3b3-2772-2725-451ba333408f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Red light on a 17% hill. A truck 1.7 m behind your bumper. You are driving stick"
+        }
+      ],
+      "totals": {
+        "new_to_board": 9,
+        "returning": 5,
+        "new_publishers": 7
+      },
+      "new_to_board": [
+        {
+          "rank": 39,
+          "name": "桃源暗鬼 Crimson Inferno",
+          "publisher": "Com2uS Corp.",
+          "category": "ゲーム",
+          "app_id": "6476490037",
+          "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/6e/08/8d6e08a0-a3de-7a4b-6e0d-a8969d435663/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "■ TVアニメ『桃源暗鬼』の世界観を再現した迫真のターン制RPG、桃源暗鬼 Crimson Inferno ■\n\nTVアニメ『桃源暗鬼』の世界を再現した迫真のタ"
+        },
+        {
+          "rank": 49,
+          "name": "Slap And Run",
+          "publisher": "Voodoo",
+          "category": "ゲーム",
+          "app_id": "1591587100",
+          "url": "https://apps.apple.com/jp/app/slap-and-run/id1591587100?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/93/9f/89939f20-dfba-046d-080a-35514058a554/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Thrilled to announce our newest game!\n\nGoal:\n-Hit pedestrians and run away witho"
+        },
+        {
+          "rank": 58,
+          "name": "BLAZE CROWN（ブレクラ）",
+          "publisher": "Studio Z,Inc.",
+          "category": "ゲーム",
+          "app_id": "6811797329",
+          "url": "https://apps.apple.com/jp/app/blaze-crown-%E3%83%96%E3%83%AC%E3%82%AF%E3%83%A9/id6811797329?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/46/9b/85469b97-be31-f265-2560-711f2da73cad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「バトルゲームはここまで進化した！」\n新感覚のオンライン対戦ゲーム『ブレクラ』！\n誰でも手軽に白熱の心理戦が楽しめる！\n\n＼ ブレクラのここが面白い！ ／\n\nデ"
+        },
+        {
+          "rank": 61,
+          "name": "SoPure Mahjong: Tile Match",
+          "publisher": "SOHI PTE. LTD.",
+          "category": "ゲーム",
+          "app_id": "6762116641",
+          "url": "https://apps.apple.com/jp/app/sopure-mahjong-tile-match/id6762116641?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/51/31/c7513185-1db3-7694-fac9-c100c07a637f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "SoPure Mahjong: Tile Match は、穏やかな集中、ストレス解消、毎日のマインドフルネスのために作られた、リラックスできる3枚マッチのタイル"
+        },
+        {
+          "rank": 69,
+          "name": "Turn Rush - 本格3D競艇ゲーム",
+          "publisher": "ryuki kuwaoka",
+          "category": "ゲーム",
+          "app_id": "6826601586",
+          "url": "https://apps.apple.com/jp/app/turn-rush-%E6%9C%AC%E6%A0%BC3d%E7%AB%B6%E8%89%87%E3%82%B2%E3%83%BC%E3%83%A0/id6826601586?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/55/b4/5a55b46b-86cd-3a34-e525-a7fde4efd04d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "水面を読む。スタートを合わせる。旋回で勝負する。\nTurn Rushは、自分で艇を操る3D競艇ゲームです。\n\n■ 選手の目線でレースへ\nアクセルとハンドルを操作"
+        },
+        {
+          "rank": 73,
+          "name": "Sausage Smash",
+          "publisher": "Hiroto Koshida",
+          "category": "ゲーム",
+          "app_id": "6845876443",
+          "url": "https://apps.apple.com/jp/app/sausage-smash/id6845876443?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/c4/ff/51c4ffd2-f893-4c89-4f36-62cca816c435/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "ソーセージがラケットを振る、本格バドミントンゲーム。\nアプリを開いて数秒で試合が始まります。\n\n■ すぐ遊べる\nログインも登録もいりません。開いたらすぐコートへ"
+        },
+        {
+          "rank": 80,
+          "name": "フック道場 - クレーンゲーム練習シミュレーター",
+          "publisher": "shuya fukai",
+          "category": "ゲーム",
+          "app_id": "6835847825",
+          "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6835847825?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/cb/8a/2ecb8ac1-6d41-693e-3337-9a14b92f6253/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "クレーンゲームの「フック設定」を、お店で遊ぶ前に練習できる3Dシミュレーターです。\nチェーンの根元をどこに置くか、揺れをどう使うかを、何度でも試せます。\nリング"
+        },
+        {
+          "rank": 92,
+          "name": "Engine Sound Sim: Drive Stick",
+          "publisher": "Tae Hee Sohn",
+          "category": "ゲーム",
+          "app_id": "6836197507",
+          "url": "https://apps.apple.com/jp/app/engine-sound-sim-drive-stick/id6836197507?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fb/d3/1bfbd34e-e3b3-2772-2725-451ba333408f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Red light on a 17% hill. A truck 1.7 m behind your bumper. You are driving stick"
+        },
+        {
+          "rank": 96,
+          "name": "Just a Rock",
+          "publisher": "Heseri Games Inc",
+          "category": "ゲーム",
+          "app_id": "6810886970",
+          "url": "https://apps.apple.com/jp/app/just-a-rock/id6810886970?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a6/ac/2ca6ac6a-86ba-64a7-cae4-d021b17d12ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Grow a bigger rock with every run. Slingshot it downhill, smash everything in yo"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
