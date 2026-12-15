@@ -29,23 +29,25 @@ const STATUS_LABEL = {
 const NOTE_MAX = 200;
 const PAGE_SIZE = 50;
 
-// Fixed platform ordering for board tags: 微信 → 抖音 → iOS → 安卓 → TapTap.
-const PLATFORM_SEQ = { wx: 0, douyin: 1, ios: 2, android: 3, taptap: 4 };
+// Fixed platform ordering for board tags: 微信 → 抖音 → iOS → 安卓.
+const PLATFORM_SEQ = { wx: 0, douyin: 1, ios: 2, android: 3 };
 // Boards available under each platform (mirrors site/app.js BOARD_LABELS).
 const PLATFORM_BOARDS = {
   wx: ["畅销榜", "畅玩榜", "人气榜"],
   douyin: ["畅销榜", "热门榜", "新游榜"],
   ios: ["美区免费榜", "国区免费榜", "日区免费榜"],
   android: ["美区免费榜"],
-  taptap: ["预约榜"],
 };
 function boardSeq(key) {
   const plat = String(key).split("/")[0];
   return PLATFORM_SEQ[plat] ?? 99;
 }
 function sortBoards(boards) {
-  return [...boards].sort((a, b) => boardSeq(a) - boardSeq(b)
-    || String(a).localeCompare(String(b), "zh"));
+  // TapTap 已从前端下线：历史 board 标签里可能还带 taptap/*，渲染前滤掉。
+  return [...boards]
+    .filter((b) => !String(b).startsWith("taptap/"))
+    .sort((a, b) => boardSeq(a) - boardSeq(b)
+      || String(a).localeCompare(String(b), "zh"));
 }
 
 const state = {
@@ -53,7 +55,7 @@ const state = {
                     // games === null means debut-day games not fetched yet.
   status: {},       // { name: { status, note } }
   filter: "all",
-  platformFilter: "wx",  // wx | douyin | ios | android | taptap
+  platformFilter: "wx",  // wx | douyin | ios | android
   boardFilter: "畅销榜",  // specific board under platformFilter
   search: "",
   pending: new Set(),
@@ -309,7 +311,6 @@ function renderRows() {
     const boards = boardsShown.map(b => {
       const plat = b.startsWith("wx/") ? "wx"
         : b.startsWith("douyin/") ? "douyin"
-        : b.startsWith("taptap/") ? "taptap"
         : b.startsWith("ios/") ? "ios"
         : b.startsWith("android/") ? "android"
         : "unknown";
@@ -350,11 +351,10 @@ function renderRows() {
 }
 
 function shortBoard(key) {
-  const m = key.match(/^(wx|douyin|taptap|ios|android)\/(.+)$/);
+  const m = key.match(/^(wx|douyin|ios|android)\/(.+)$/);
   if (!m) return key;
   const plat = m[1] === "wx" ? "微"
     : m[1] === "douyin" ? "抖"
-    : m[1] === "taptap" ? "Tap"
     : m[1] === "ios" ? "iOS"
     : m[1] === "android" ? "安卓"
     : "";

@@ -154,15 +154,6 @@ nav.platform-tabs {
   color: #fff;
   font-weight: 700;
 }
-.platform-tab.platform-tab-taptap:hover {
-  background: #e0f2fe;
-  color: #0369a1;
-}
-.platform-tab.platform-tab-taptap.active {
-  background: #0284c7;
-  color: #fff;
-  font-weight: 700;
-}
 .platform-tab.platform-tab-ios:hover {
   background: #e0e7ff;
   color: #4338ca;
@@ -242,18 +233,6 @@ nav.board-tabs {
   font-weight: 600;
 }
 .board-tab.board-tab-douyin.active .tab-icon { filter: none; }
-
-/* TapTap tabs — sky-blue on hover, deep blue when active */
-.board-tab.board-tab-taptap:hover {
-  background: #e0f2fe;
-  color: #0369a1;
-}
-.board-tab.board-tab-taptap.active {
-  background: #0284c7;
-  color: #fff;
-  font-weight: 600;
-}
-.board-tab.board-tab-taptap.active .tab-icon { filter: none; }
 
 /* iOS tabs — indigo tint on hover, deep indigo when active */
 .board-tab.board-tab-ios:hover {
@@ -840,10 +819,6 @@ table#tbl-game td.gp-td-name {
 .board-tag.board-tag-douyin {
   background: #ffe4ec;
   color: #be185d;
-}
-.board-tag.board-tag-taptap {
-  background: #e0f2fe;
-  color: #0369a1;
 }
 .board-tag.board-tag-ios {
   background: #e0e7ff;

@@ -12,12 +12,10 @@ const PLATFORM_ORDER = [
   ["douyin", "抖音小游戏"],
   ["ios", "iOS App Store"],
   ["android", "Android"],
-  ["taptap", "TapTap"],
 ];
 const BOARD_LABELS = {
   wx: ["畅销榜", "畅玩榜", "人气榜"],
   douyin: ["畅销榜", "热门榜", "新游榜"],
-  taptap: ["预约榜"],
   ios: ["美区免费榜", "国区免费榜", "日区免费榜"],
   android: ["美区免费榜"],
 };
@@ -29,7 +27,6 @@ const BOARD_ICON = {
   "人气榜": "🔥",
   "热门榜": "⚡",
   "新游榜": "✨",
-  "预约榜": "📅",
   "免费榜": "🍎",
 };
 
@@ -37,7 +34,6 @@ const BOARD_ICON = {
 const PLATFORM_ICON = {
   wx: "💬",
   douyin: "🎵",
-  taptap: "📅",
   ios: "🍎",
   android: "🤖",
 };
@@ -59,7 +55,7 @@ const state = {
 function $(id) { return document.getElementById(id); }
 
 function platLabelOf(key) {
-  return ({ wx: "微信小游戏", douyin: "抖音小游戏", taptap: "TapTap",
+  return ({ wx: "微信小游戏", douyin: "抖音小游戏",
             ios: "iOS App Store", android: "Android" })[key] || key;
 }
 

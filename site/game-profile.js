@@ -19,7 +19,7 @@
     latestRankMap: {},   // name -> {"wx/人气榜": 11} 当前榜单排名
     page: 0,             // 列表当前页
     filter: "",           // 价值/放弃筛选
-    platformFilter: "wx", // wx | douyin | ios | android | taptap
+    platformFilter: "wx", // wx | douyin | ios | android
     boardFilter: "畅销榜", // specific board under platformFilter
     favOnly: false,       // 我的收藏模式
   };
@@ -32,24 +32,26 @@
     }[m]));
   }
 
-  const BOARD_PLATFORM = { wx: "微信", douyin: "抖音", taptap: "TapTap", ios: "iOS", android: "安卓" };
-  // Fixed platform ordering for board tags: 微信 → 抖音 → iOS → 安卓 → TapTap.
-  const PLATFORM_SEQ = { wx: 0, douyin: 1, ios: 2, android: 3, taptap: 4 };
+  const BOARD_PLATFORM = { wx: "微信", douyin: "抖音", ios: "iOS", android: "安卓" };
+  // Fixed platform ordering for board tags: 微信 → 抖音 → iOS → 安卓.
+  const PLATFORM_SEQ = { wx: 0, douyin: 1, ios: 2, android: 3 };
   // Boards available under each platform (mirrors site/app.js BOARD_LABELS).
   const PLATFORM_BOARDS = {
     wx: ["畅销榜", "畅玩榜", "人气榜"],
     douyin: ["畅销榜", "热门榜", "新游榜"],
     ios: ["美区免费榜", "国区免费榜", "日区免费榜"],
     android: ["美区免费榜"],
-    taptap: ["预约榜"],
   };
   function boardSeq(key) {
     const plat = String(key).split("/")[0];
     return PLATFORM_SEQ[plat] ?? 99;
   }
   function sortBoardKeys(keys) {
-    return [...keys].sort((a, b) => boardSeq(a) - boardSeq(b)
-      || String(a).localeCompare(String(b), "zh"));
+    // TapTap 已从前端下线：历史榜单里可能还残留 taptap/*，渲染前滤掉。
+    return [...keys]
+      .filter((k) => !String(k).startsWith("taptap/"))
+      .sort((a, b) => boardSeq(a) - boardSeq(b)
+        || String(a).localeCompare(String(b), "zh"));
   }
 
   function fmtBoard(key, name) {
