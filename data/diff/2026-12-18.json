@@ -1,0 +1,923 @@
+{
+  "date": "2026-12-18",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "欢乐麻将",
+          "category": "棋牌",
+          "category_rank": 3,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 11,
+          "name": "花札物语",
+          "category": "休闲",
+          "category_rank": 7,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "深圳彩苻科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 2,
+          "name": "我不是细狗",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "无敌通关高高手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 12,
+          "name": "合成挑战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门筑姚网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "再闯这一关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州小贝科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "动脑闯万关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 5,
+          "name": "闯了一关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "16",
+          "change_direction": "down"
+        },
+        {
+          "rank": 7,
+          "name": "脑洞大大开花",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 9,
+          "name": "音悦节奏球",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门真嘟假嘟网络科技有限公司",
+          "change": "66",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "向往的生活",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市必凡娱乐科技有限公司",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 5,
+          "name": "闯了一关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "16",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "动脑闯万关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 7,
+        "returning": 2,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 2,
+          "name": "我不是细狗",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "闯了一关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "16",
+          "change_direction": "down"
+        },
+        {
+          "rank": 6,
+          "name": "无敌通关高高手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "脑洞大大开花",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 12,
+          "name": "合成挑战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门筑姚网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "再闯这一关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州小贝科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "动脑闯万关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 9,
+          "name": "俱乐大玩家",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南临游科技有限公司",
+          "change": "29",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "次神光之觉醒",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京雪境科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "空格之境",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "江西启游互动科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 7,
+          "name": "还原名场面",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京米兜科技有限公司",
+          "change": "14",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "消除有一套",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "67",
+          "change_direction": "down"
+        },
+        {
+          "rank": 13,
+          "name": "神枪无敌手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市一盯科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "荒野逃离",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "初七的心跳回忆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州喜势网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "我是无敌矿工",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很棒网络科技有限公司",
+          "change": "17",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 13,
+          "name": "神枪无敌手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市一盯科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "荒野逃离",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "初七的心跳回忆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州喜势网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 6,
+        "returning": 0,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 7,
+          "name": "还原名场面",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京米兜科技有限公司",
+          "change": "14",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "消除有一套",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "67",
+          "change_direction": "down"
+        },
+        {
+          "rank": 13,
+          "name": "神枪无敌手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市一盯科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "荒野逃离",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "初七的心跳回忆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州喜势网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "我是无敌矿工",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很棒网络科技有限公司",
+          "change": "17",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 7,
+          "name": "雾海之下",
+          "category": "多人联机",
+          "subcategory": "搜打撤、冒险"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 88,
+          "name": "Base Demolish",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "6797715356",
+          "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 15,
+          "name": "Color Slide - Hexa Puzzle",
+          "publisher": "SayGames LTD",
+          "category": "Games",
+          "app_id": "6590876141",
+          "url": "https://apps.apple.com/us/app/color-slide-hexa-puzzle/id6590876141?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/44/28/ca442898-26d2-5de4-f970-1868f9b67700/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/100x100bb.png",
+          "slogan": "► Hex-traordinary Fun\n\nLooking for a simple yet difficult puzzle that will both "
+        },
+        {
+          "rank": 64,
+          "name": "Pullz: TCG Pack Opening",
+          "publisher": "Delta Two Inc",
+          "category": "Games",
+          "app_id": "6768253096",
+          "url": "https://apps.apple.com/us/app/pullz-tcg-pack-opening/id6768253096?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/50/b6/7b50b69b-9d28-dc9f-11e8-0f2dbc8d9410/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Pullz!\n\nOpen card packs, reveal real collectible cards, and choose wh"
+        },
+        {
+          "rank": 82,
+          "name": "Play Any",
+          "publisher": "CROSSAPP LP",
+          "category": "Games",
+          "app_id": "6782400986",
+          "url": "https://apps.apple.com/us/app/play-any/id6782400986?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/eb/7a/92eb7ab9-3483-ae04-0bc8-18ac1bf11639/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "Play your favorite  games across your devices with PlayAny.\n\nConnect your suppor"
+        },
+        {
+          "rank": 91,
+          "name": "Imposter Game - Party Edition",
+          "publisher": "Sven Vucak",
+          "category": "Games",
+          "app_id": "6745120053",
+          "url": "https://apps.apple.com/us/app/imposter-game-party-edition/id6745120053?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/46/f4/6846f45a-611e-9ec4-d137-80e88f9b1b0f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "One of you is the imposter. Can the rest of you tell?\n\nImposter Game is a party "
+        },
+        {
+          "rank": 99,
+          "name": "Merge Bubbles - Word Game",
+          "publisher": "Cheer Games",
+          "category": "Games",
+          "app_id": "6766297786",
+          "url": "https://apps.apple.com/us/app/merge-bubbles-word-game/id6766297786?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/d2/a2/1dd2a27a-2d79-3013-a626-f81cd35b41bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Merge Bubbles is a fresh and satisfying word puzzle game combining word associat"
+        },
+        {
+          "rank": 100,
+          "name": "Jelly Busters: Puzzle Game",
+          "publisher": "Moon Active",
+          "category": "Games",
+          "app_id": "6756058501",
+          "url": "https://apps.apple.com/us/app/jelly-busters-puzzle-game/id6756058501?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/62/47/1262472c-8b6f-fdf5-7da5-09c1c15e18fa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Drop into the smoothest skatepark in town with the Jelly Busters crew, a squad o"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 6,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 88,
+          "name": "Base Demolish",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "6797715356",
+          "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 64,
+          "name": "异环",
+          "publisher": "完美世界手游中心",
+          "category": "游戏",
+          "app_id": "6514281568",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%82%E7%8E%AF/id6514281568?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/39/16/12391608-75a5-82fb-cab6-5d4cdae3685b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "有人曾用「异象委托」定义「异象猎人」的全部，在他们看来，「异象猎人」们永远奔波在去往下一个委托的路上。然而真相是否如此，相信鉴定师能在未来的「伊波恩」生活中找到"
+        },
+        {
+          "rank": 73,
+          "name": "开心丛林冒险",
+          "publisher": "Shenzhen Weichuangxiang Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "6798096336",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%80%E5%BF%83%E4%B8%9B%E6%9E%97%E5%86%92%E9%99%A9/id6798096336?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/a2/37/08a2373b-fe16-15a4-4bdc-0d26a1436ea5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "像素画风，短时竞技——《开心丛林冒险》是一款让人拿得起就放不下的动作 RPG 手游。\n\n五十余位猎手，个个有戏\n数十位风格迥异的猎手英雄集结登场，每人自带独一无"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 80,
+          "name": "诡秘之主",
+          "publisher": "杭州弹指宇宙网络有限公司",
+          "category": "游戏",
+          "app_id": "6756961871",
+          "url": "https://apps.apple.com/cn/app/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB/id6756961871?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/fd/7e/54fd7eb4-10f4-c42d-af05-0d13548ba86a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《诡秘之主》游戏2.0新赛季「渎神者」正式开启！由UE5引擎打造的欧式古风神秘学MMO迎来海量更新：超大型主城贝克兰德、全新刺客途径、双线剧情新章、全新神弃之地"
+        },
+        {
+          "rank": 96,
+          "name": "鸣潮",
+          "publisher": "库洛游戏",
+          "category": "游戏",
+          "app_id": "6450693428",
+          "url": "https://apps.apple.com/cn/app/%E9%B8%A3%E6%BD%AE/id6450693428?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/b5/e7/21b5e794-b277-cbaa-406e-f93535bec0de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《鸣潮》是一款跨平台开放世界动作游戏，主打高自由度的动作战斗玩法与丰富多样的开放世界探索。而你，在这个世界苏醒的漂泊者，将在找回记忆、寻找自我身份的同时结识无数"
+        },
+        {
+          "rank": 100,
+          "name": "消灭星星全新版",
+          "publisher": "ZPLAY (Beijing) Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "834878585",
+          "url": "https://apps.apple.com/cn/app/%E6%B6%88%E7%81%AD%E6%98%9F%E6%98%9F%E5%85%A8%E6%96%B0%E7%89%88/id834878585?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/d3/c1/5cd3c117-7742-a202-4718-25840322be65/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "消灭星星全新版——5亿人都在玩的解压神器，经典回味，爽感加倍！\n【经典点消 回味永恒】 轻轻一点，星星爆破，经典音效瞬间迸发！简单到3岁会上手，上瘾到3小时停不"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 64,
+          "name": "异环",
+          "publisher": "完美世界手游中心",
+          "category": "游戏",
+          "app_id": "6514281568",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%82%E7%8E%AF/id6514281568?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/39/16/12391608-75a5-82fb-cab6-5d4cdae3685b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "有人曾用「异象委托」定义「异象猎人」的全部，在他们看来，「异象猎人」们永远奔波在去往下一个委托的路上。然而真相是否如此，相信鉴定师能在未来的「伊波恩」生活中找到"
+        },
+        {
+          "rank": 73,
+          "name": "开心丛林冒险",
+          "publisher": "Shenzhen Weichuangxiang Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "6798096336",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%80%E5%BF%83%E4%B8%9B%E6%9E%97%E5%86%92%E9%99%A9/id6798096336?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/a2/37/08a2373b-fe16-15a4-4bdc-0d26a1436ea5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "像素画风，短时竞技——《开心丛林冒险》是一款让人拿得起就放不下的动作 RPG 手游。\n\n五十余位猎手，个个有戏\n数十位风格迥异的猎手英雄集结登场，每人自带独一无"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 64,
+          "name": "异环",
+          "publisher": "完美世界手游中心",
+          "category": "游戏",
+          "app_id": "6514281568",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%82%E7%8E%AF/id6514281568?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/39/16/12391608-75a5-82fb-cab6-5d4cdae3685b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "有人曾用「异象委托」定义「异象猎人」的全部，在他们看来，「异象猎人」们永远奔波在去往下一个委托的路上。然而真相是否如此，相信鉴定师能在未来的「伊波恩」生活中找到"
+        },
+        {
+          "rank": 73,
+          "name": "开心丛林冒险",
+          "publisher": "Shenzhen Weichuangxiang Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "6798096336",
+          "url": "https://apps.apple.com/cn/app/%E5%BC%80%E5%BF%83%E4%B8%9B%E6%9E%97%E5%86%92%E9%99%A9/id6798096336?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/a2/37/08a2373b-fe16-15a4-4bdc-0d26a1436ea5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "像素画风，短时竞技——《开心丛林冒险》是一款让人拿得起就放不下的动作 RPG 手游。\n\n五十余位猎手，个个有戏\n数十位风格迥异的猎手英雄集结登场，每人自带独一无"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 54,
+          "name": "PLAYFIELD - 7競技のスポーツゲーム",
+          "publisher": "IBUKI YOSHIDA",
+          "category": "ゲーム",
+          "app_id": "6847426938",
+          "url": "https://apps.apple.com/jp/app/playfield-7%E7%AB%B6%E6%8A%80%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%B2%E3%83%BC%E3%83%A0/id6847426938?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/cc/a0/62cca01a-9a66-7fd9-9c4d-5d122222454c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "7つのスポーツを、ひとつのアプリで。\nバレー、バドミントン、テニス、サッカー、卓球、バスケ、野球。左手で走り、右手で狙って、指を離した瞬間に打つ。覚えやすい操作"
+        },
+        {
+          "rank": 97,
+          "name": "ふみきりず",
+          "publisher": "Seiko Aoki",
+          "category": "ゲーム",
+          "app_id": "6760018984",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B5%E3%81%BF%E3%81%8D%E3%82%8A%E3%81%9A/id6760018984?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/63/dc/a463dc76-9bcc-eeb6-1da9-6e56f63464de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "踏切り好きの子どもと毎日遊びながら、試行錯誤を重ねて作りあげたアプリです。\n\n■ こんな遊びができます\n・遮断桿を自由に上げ下げ\n・ランプを好きなタイミングで点"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 85,
+          "name": "Skate-It!",
+          "publisher": "Roman Shkredov",
+          "category": "ゲーム",
+          "app_id": "6835616314",
+          "url": "https://apps.apple.com/jp/app/skate-it/id6835616314?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/d9/46/d9d9464d-f025-8008-a103-6528fe6cfac6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Skate-It! turns your phone into a skateboard.\n\nToss your phone into the air, let"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 82,
+          "name": "LINE：ディズニー ツムツム",
+          "publisher": "LINE Corporation",
+          "category": "ゲーム",
+          "app_id": "724594093",
+          "url": "https://apps.apple.com/jp/app/line-%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%83%84%E3%83%A0%E3%83%84%E3%83%A0/id724594093?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/d0/c5/a7d0c56c-ca9f-e83a-c2e8-8f7fea80c087/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.png",
+          "slogan": "ディズニーストアで大人気のぬいぐるみTSUM TSUM(ツムツム)を集めてつなげる簡単パズルゲームがLINEに登場！\nミッキーマウスや､ドナルドダック､くまのプ"
+        },
+        {
+          "rank": 98,
+          "name": "アズールプロミリア",
+          "publisher": "YOSTAR LIMITED",
+          "category": "ゲーム",
+          "app_id": "6787982572",
+          "url": "https://apps.apple.com/jp/app/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%97%E3%83%AD%E3%83%9F%E3%83%AA%E3%82%A2/id6787982572?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/36/1b/15361bd1-4023-9342-8beb-9c6ba039912f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Manjuu GamesとYostarが贈る、星霊と旅するファンタジーワールドRPG『アズールプロミリア』。\nプレイヤーは予言された「星臨者」としてプロミリア大"
+        },
+        {
+          "rank": 99,
+          "name": "Bingo Blitz™ - ビンゴゲーム",
+          "publisher": "Playtika Santa Monica, LLC",
+          "category": "ゲーム",
+          "app_id": "529996768",
+          "url": "https://apps.apple.com/jp/app/bingo-blitz-%E3%83%93%E3%83%B3%E3%82%B4%E3%82%B2%E3%83%BC%E3%83%A0/id529996768?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/42/f5/2842f5b7-9bbe-f977-a67d-05ea93ee0f0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "BINGO BLITZで世界一周\nプレイしながら世界のいろんな場所に連れて行ってくれる最高の無料ビンゴゲームとスロットアプリ、Bingo Blitzの輪に加わろ"
+        },
+        {
+          "rank": 100,
+          "name": "三國志 戦棋版",
+          "publisher": "Qookka Entertainment Limited",
+          "category": "ゲーム",
+          "app_id": "6757841977",
+          "url": "https://apps.apple.com/jp/app/%E4%B8%89%E5%9C%8B%E5%BF%97-%E6%88%A6%E6%A3%8B%E7%89%88/id6757841977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/15/38/bd153880-22f7-bde0-04ac-a9e0938e59c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『三國志 戦棋版』好評につき、盛り上がり拡大中！リリース記念でガチャ220連分＋名将7体をプレゼント！\n『三國志 戦棋版』は、コーエーテクモゲームスの『三國志1"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 85,
+          "name": "Skate-It!",
+          "publisher": "Roman Shkredov",
+          "category": "ゲーム",
+          "app_id": "6835616314",
+          "url": "https://apps.apple.com/jp/app/skate-it/id6835616314?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/d9/46/d9d9464d-f025-8008-a103-6528fe6cfac6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Skate-It! turns your phone into a skateboard.\n\nToss your phone into the air, let"
+        },
+        {
+          "rank": 97,
+          "name": "ふみきりず",
+          "publisher": "Seiko Aoki",
+          "category": "ゲーム",
+          "app_id": "6760018984",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B5%E3%81%BF%E3%81%8D%E3%82%8A%E3%81%9A/id6760018984?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/63/dc/a463dc76-9bcc-eeb6-1da9-6e56f63464de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "踏切り好きの子どもと毎日遊びながら、試行錯誤を重ねて作りあげたアプリです。\n\n■ こんな遊びができます\n・遮断桿を自由に上げ下げ\n・ランプを好きなタイミングで点"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 4,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 54,
+          "name": "PLAYFIELD - 7競技のスポーツゲーム",
+          "publisher": "IBUKI YOSHIDA",
+          "category": "ゲーム",
+          "app_id": "6847426938",
+          "url": "https://apps.apple.com/jp/app/playfield-7%E7%AB%B6%E6%8A%80%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%B2%E3%83%BC%E3%83%A0/id6847426938?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/cc/a0/62cca01a-9a66-7fd9-9c4d-5d122222454c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "7つのスポーツを、ひとつのアプリで。\nバレー、バドミントン、テニス、サッカー、卓球、バスケ、野球。左手で走り、右手で狙って、指を離した瞬間に打つ。覚えやすい操作"
+        },
+        {
+          "rank": 85,
+          "name": "Skate-It!",
+          "publisher": "Roman Shkredov",
+          "category": "ゲーム",
+          "app_id": "6835616314",
+          "url": "https://apps.apple.com/jp/app/skate-it/id6835616314?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/d9/46/d9d9464d-f025-8008-a103-6528fe6cfac6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Skate-It! turns your phone into a skateboard.\n\nToss your phone into the air, let"
+        },
+        {
+          "rank": 97,
+          "name": "ふみきりず",
+          "publisher": "Seiko Aoki",
+          "category": "ゲーム",
+          "app_id": "6760018984",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B5%E3%81%BF%E3%81%8D%E3%82%8A%E3%81%9A/id6760018984?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/63/dc/a463dc76-9bcc-eeb6-1da9-6e56f63464de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "踏切り好きの子どもと毎日遊びながら、試行錯誤を重ねて作りあげたアプリです。\n\n■ こんな遊びができます\n・遮断桿を自由に上げ下げ\n・ランプを好きなタイミングで点"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
