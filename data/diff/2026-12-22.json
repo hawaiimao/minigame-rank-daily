@@ -1,0 +1,1072 @@
+{
+  "date": "2026-12-22",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "最强解环王",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "解局达人",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "天天斗地主真人版",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市禅游科技股份有限公司",
+          "change": "9",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "好友斗地主",
+          "category": "棋牌",
+          "category_rank": 3,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "",
+          "change": "31",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "贪吃蛇大作战",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "2",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 12,
+          "name": "我的花园世界",
+          "category": "休闲",
+          "category_rank": 8,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "厦门麟贝互娱科技有限公司",
+          "change": "13",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "保卫向日葵",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "深圳市一起梦游科技有限公司",
+          "change": "10",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "造化仙府",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "上海沛炫网络科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "4",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 10,
+          "name": "指尖狂点脑力狂飙",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都之牧互动网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "耍坏脑洞来闯关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "武器进化升级",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "合肥毛豆网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "眼急手快",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 14,
+          "name": "指尖快消",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门营火科技有限公司",
+          "change": "8",
+          "change_direction": "down"
+        },
+        {
+          "rank": 15,
+          "name": "最牛大冒险",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "64",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "向往的生活",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市必凡娱乐科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "武器进化升级",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "合肥毛豆网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 4,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "指尖狂点脑力狂飙",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都之牧互动网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "耍坏脑洞来闯关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "武器进化升级",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "合肥毛豆网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 15,
+          "name": "我的花园世界",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南途趣科技有限公司",
+          "change": "11",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "永夜起源",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南书慕网络科技有限公司",
+          "change": "47",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "三国杀",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州游卡网络技术有限公司",
+          "change": "12",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 6,
+          "name": "火锅解压馆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "火锅捞不停",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "67",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "减压趣味馆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳王子星核科技有限公司",
+          "change": "30",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "突突随机战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "46",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "地狱回声",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市石晟科技有限公司",
+          "change": "24",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 11,
+          "name": "神枪无敌手",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市一盯科技有限公司",
+          "change": "18",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 6,
+          "name": "火锅解压馆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "火锅捞不停",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "67",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "减压趣味馆",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳王子星核科技有限公司",
+          "change": "30",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "突突随机战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "46",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "地狱回声",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市石晟科技有限公司",
+          "change": "24",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "七界梦谭",
+          "category": "角色扮演",
+          "subcategory": "修仙、高画质、MMORPG、开放世界、国风、3D"
+        },
+        {
+          "rank": 7,
+          "name": "不完全燃烧",
+          "category": "二次元",
+          "subcategory": "ARPG、多人联机、动作"
+        },
+        {
+          "rank": 8,
+          "name": "千次初见",
+          "category": "角色扮演",
+          "subcategory": "古风、剧情、换装、恋爱、穿越"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 96,
+          "name": "HeadOn - Body Cam Shooter Game",
+          "publisher": "INSTA Games",
+          "category": "Games",
+          "app_id": "6504755426",
+          "url": "https://apps.apple.com/us/app/headon-body-cam-shooter-game/id6504755426?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/d4/a1/e3d4a1cf-a9a8-420d-f46d-8c6698d04dfe/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+          "slogan": "Step into the HeadOn: Bodycam Shooter – An Unmatched Realism on Mobile!\n\nPrepare"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 90,
+          "name": "Z Route: Redemption",
+          "publisher": "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",
+          "category": "Games",
+          "app_id": "6762268182",
+          "url": "https://apps.apple.com/us/app/z-route-redemption/id6762268182?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/16/ea/3116eac1-44b9-bac5-288c-36372a211563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "The world has turned to ash, dominated by zombies. Z Route—it is your final path"
+        },
+        {
+          "rank": 91,
+          "name": "Goods Puzzle: Sort Challenge™",
+          "publisher": "FALCON GAMES",
+          "category": "Games",
+          "app_id": "6482849843",
+          "url": "https://apps.apple.com/us/app/goods-puzzle-sort-challenge/id6482849843?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/9f/a4/8e9fa464-9876-7313-1eec-f784f9d59c4a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Get ready to embark on an exciting matching adventure like never before in Goods"
+        },
+        {
+          "rank": 92,
+          "name": "Daily Themed Crossword Puzzles",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "category": "Games",
+          "app_id": "1197354394",
+          "url": "https://apps.apple.com/us/app/daily-themed-crossword-puzzles/id1197354394?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/f5/20/36f5202d-7156-6e39-b284-f513e52a9f99/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Keeping your mind sharp and active these days is hard with so many distractions "
+        },
+        {
+          "rank": 93,
+          "name": "Hole.io - Original Hole Game",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "1389111413",
+          "url": "https://apps.apple.com/us/app/hole-io-original-hole-game/id1389111413?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/d7/35/84d73535-6449-8f3b-182b-f539019be6f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Hole.io, the wildly satisfying eat-the-world game played by millions!"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 96,
+          "name": "HeadOn - Body Cam Shooter Game",
+          "publisher": "INSTA Games",
+          "category": "Games",
+          "app_id": "6504755426",
+          "url": "https://apps.apple.com/us/app/headon-body-cam-shooter-game/id6504755426?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/d4/a1/e3d4a1cf-a9a8-420d-f46d-8c6698d04dfe/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+          "slogan": "Step into the HeadOn: Bodycam Shooter – An Unmatched Realism on Mobile!\n\nPrepare"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 4,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 96,
+          "name": "HeadOn - Body Cam Shooter Game",
+          "publisher": "INSTA Games",
+          "category": "Games",
+          "app_id": "6504755426",
+          "url": "https://apps.apple.com/us/app/headon-body-cam-shooter-game/id6504755426?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/d4/a1/e3d4a1cf-a9a8-420d-f46d-8c6698d04dfe/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+          "slogan": "Step into the HeadOn: Bodycam Shooter – An Unmatched Realism on Mobile!\n\nPrepare"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 14,
+          "name": "时来运满",
+          "publisher": "路阳 霍",
+          "category": "游戏",
+          "app_id": "6846915997",
+          "url": "https://apps.apple.com/cn/app/%E6%97%B6%E6%9D%A5%E8%BF%90%E6%BB%A1/id6846915997?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/6c/c3/ea6cc330-0164-f919-974b-a2d63ae16e42/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "旧岁尘絮悄悄落满庭院，福团精灵藏在每一处角落。\n化身新春童子，背起葫芦清扫尘团，扫去一冬积攒的烦扰与尘埃。\n在迎春前院、团圆堂屋、丰年厨房等一座座庭院里穿梭，捡"
+        },
+        {
+          "rank": 43,
+          "name": "明日特攻队2",
+          "publisher": "Guangzhou Zhenge Huyu Network Technology Co., Ltd",
+          "category": "游戏",
+          "app_id": "6796665456",
+          "url": "https://apps.apple.com/cn/app/%E6%98%8E%E6%97%A5%E7%89%B9%E6%94%BB%E9%98%9F2/id6796665456?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a2/8a/fca28a46-2204-a403-d3d6-cd9c5e5e4740/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "《明日特攻队2》是一款融合Roguelike随机冒险、爽快射击割草、英雄收集养成的3D卡通风格末日射击手游。你将肩负起拯救世界的唯一希望，在危机四伏的末世废土中"
+        },
+        {
+          "rank": 56,
+          "name": "动物大管家",
+          "publisher": "深圳市星糖网络科技有限公司",
+          "category": "游戏",
+          "app_id": "6787017389",
+          "url": "https://apps.apple.com/cn/app/%E5%8A%A8%E7%89%A9%E5%A4%A7%E7%AE%A1%E5%AE%B6/id6787017389?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/c8/c3/bec8c336-17f7-2faf-56e7-8063b8e69962/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+          "slogan": "在老街的尽头，藏着一间温暖的毛球屋。\n无数流浪的毛孩子在此被温柔收留，它们长大之后，会凝结出独属于自己的信物。把信物与底座拼接，就能诞生世间仅此一件的信物手办。"
+        },
+        {
+          "rank": 62,
+          "name": "鸣潮：永明的烬焰",
+          "publisher": "库洛游戏",
+          "category": "游戏",
+          "app_id": "6450693428",
+          "url": "https://apps.apple.com/cn/app/%E9%B8%A3%E6%BD%AE-%E6%B0%B8%E6%98%8E%E7%9A%84%E7%83%AC%E7%84%B0/id6450693428?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ad/4b/52ad4b09-b472-095c-9c8d-4378dc83a711/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "开放世界动作游戏《鸣潮》，于12月22日正式展开年度篇章《永明的烬焰》。\n\n◆荣获The Game Awards2025玩家之声◆\n◆提名The Game Aw"
+        },
+        {
+          "rank": 64,
+          "name": "西游奇妙冒险",
+          "publisher": "上海游卡网络技术有限公司",
+          "category": "游戏",
+          "app_id": "6823109238",
+          "url": "https://apps.apple.com/cn/app/%E8%A5%BF%E6%B8%B8%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9/id6823109238?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/00/8e/d6008e86-1848-dda4-346d-a1eeb88bdc31/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《西游奇妙冒险》是一款竖版休闲冒险手游。在这里，自由探索、策略构筑与挂机寻宝完美融合，您可以自由探索四大部洲，集结仙、圣、冥、妖神将，畅享一键零损换将，竖版摇杆"
+        },
+        {
+          "rank": 84,
+          "name": "斗战精灵谷",
+          "publisher": "EasyGame Limited",
+          "category": "游戏",
+          "app_id": "6840002058",
+          "url": "https://apps.apple.com/cn/app/%E6%96%97%E6%88%98%E7%B2%BE%E7%81%B5%E8%B0%B7/id6840002058?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/82/a2/8682a25d-9f5c-8681-101f-f17146e97636/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "等等，可爱的海狸居然拿着枪？！\n保护你的家园，击碎掉落的巨石吧！ \n\n以为这只是一款普普通通的治愈系小游戏？惊喜来了！准备好迎接这款爆爽、动作感拉满的放置射击R"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 20,
+          "name": "三国志：王道天下",
+          "publisher": "Shanghai Hode Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "6758007435",
+          "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97-%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B/id6758007435?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/20/11/7a201198-2494-1190-e448-c141da8cd741/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": ">> 光荣特库摩正版授权 沙盘策略新作 >> 经营城池，招贤配将，与盟友一同征伐天下，书写属于你的三国历史>> 公测送双橙将孙坚、乐进，一赛季更有 18888 "
+        }
+      ],
+      "returning": [
+        {
+          "rank": 89,
+          "name": "云•鸣潮",
+          "publisher": "库洛游戏",
+          "category": "游戏",
+          "app_id": "6478398975",
+          "url": "https://apps.apple.com/cn/app/%E4%BA%91-%E9%B8%A3%E6%BD%AE/id6478398975?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/3a/90/a33a90d7-bdf1-abad-0bda-f1fe044c07d8/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "《云·鸣潮》正式上线，登录即可获赠600分钟免费时长！\n\n《云·鸣潮》是跨平台开放世界动作游戏《鸣潮》的云游戏版本，仅需安装超小包体，一键下载秒启动，同时具备超"
+        },
+        {
+          "rank": 94,
+          "name": "无尽冬日",
+          "publisher": "Shanghai Qingdi Technology Company Limited",
+          "category": "游戏",
+          "app_id": "6478492012",
+          "url": "https://apps.apple.com/cn/app/%E6%97%A0%E5%B0%BD%E5%86%AC%E6%97%A5/id6478492012?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/ca/37/c8ca378e-b14b-c94b-c923-c1209a47168c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《无尽冬日》是一款将策略和放置结合的冰雪末日生存游戏，玩法独特，细节丰富，等你探索。\r\n\r\n一场突如其来的全球性气温骤降彻底地摧毁了人类文明，人类失去了赖以生存"
+        },
+        {
+          "rank": 97,
+          "name": "王牌竞速-车姬",
+          "publisher": "网易移动游戏",
+          "category": "游戏",
+          "app_id": "1570194962",
+          "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E7%89%8C%E7%AB%9E%E9%80%9F-%E8%BD%A6%E5%A7%AC/id1570194962?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/b0/83/84b0837e-90f3-e1b7-09be-a1b2ca948f28/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "【开车放大招——漂移逮虾户，不飙寻常路】\n闪现穿墙、变形凌空、狂野冲锋，每台车都拥有专属大招！大招一开，你就是王牌！\n创新不按套路的开车游戏才好玩！\n\n【全实景"
+        },
+        {
+          "rank": 98,
+          "name": "捕鱼大作战-街机打鱼游戏王者",
+          "publisher": "Tuyoo Online HK Limited",
+          "category": "游戏",
+          "app_id": "1525863146",
+          "url": "https://apps.apple.com/cn/app/%E6%8D%95%E9%B1%BC%E5%A4%A7%E4%BD%9C%E6%88%98-%E8%A1%97%E6%9C%BA%E6%89%93%E9%B1%BC%E6%B8%B8%E6%88%8F%E7%8E%8B%E8%80%85/id1525863146?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/af/06/06af0605-bba9-f1a5-3e6d-88919fbf6d5d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "欢迎来到《捕鱼大作战》！作为一款备受欢迎的捕鱼游戏，我们始终致力于为玩家提供精彩、有趣的游戏体验。现在，以全新赛季的震撼登场，休闲不肝的趣味玩法，回归用户的丰厚"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 14,
+          "name": "时来运满",
+          "publisher": "路阳 霍",
+          "category": "游戏",
+          "app_id": "6846915997",
+          "url": "https://apps.apple.com/cn/app/%E6%97%B6%E6%9D%A5%E8%BF%90%E6%BB%A1/id6846915997?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/6c/c3/ea6cc330-0164-f919-974b-a2d63ae16e42/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "旧岁尘絮悄悄落满庭院，福团精灵藏在每一处角落。\n化身新春童子，背起葫芦清扫尘团，扫去一冬积攒的烦扰与尘埃。\n在迎春前院、团圆堂屋、丰年厨房等一座座庭院里穿梭，捡"
+        },
+        {
+          "rank": 43,
+          "name": "明日特攻队2",
+          "publisher": "Guangzhou Zhenge Huyu Network Technology Co., Ltd",
+          "category": "游戏",
+          "app_id": "6796665456",
+          "url": "https://apps.apple.com/cn/app/%E6%98%8E%E6%97%A5%E7%89%B9%E6%94%BB%E9%98%9F2/id6796665456?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a2/8a/fca28a46-2204-a403-d3d6-cd9c5e5e4740/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "《明日特攻队2》是一款融合Roguelike随机冒险、爽快射击割草、英雄收集养成的3D卡通风格末日射击手游。你将肩负起拯救世界的唯一希望，在危机四伏的末世废土中"
+        },
+        {
+          "rank": 56,
+          "name": "动物大管家",
+          "publisher": "深圳市星糖网络科技有限公司",
+          "category": "游戏",
+          "app_id": "6787017389",
+          "url": "https://apps.apple.com/cn/app/%E5%8A%A8%E7%89%A9%E5%A4%A7%E7%AE%A1%E5%AE%B6/id6787017389?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/c8/c3/bec8c336-17f7-2faf-56e7-8063b8e69962/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+          "slogan": "在老街的尽头，藏着一间温暖的毛球屋。\n无数流浪的毛孩子在此被温柔收留，它们长大之后，会凝结出独属于自己的信物。把信物与底座拼接，就能诞生世间仅此一件的信物手办。"
+        },
+        {
+          "rank": 64,
+          "name": "西游奇妙冒险",
+          "publisher": "上海游卡网络技术有限公司",
+          "category": "游戏",
+          "app_id": "6823109238",
+          "url": "https://apps.apple.com/cn/app/%E8%A5%BF%E6%B8%B8%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9/id6823109238?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/00/8e/d6008e86-1848-dda4-346d-a1eeb88bdc31/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《西游奇妙冒险》是一款竖版休闲冒险手游。在这里，自由探索、策略构筑与挂机寻宝完美融合，您可以自由探索四大部洲，集结仙、圣、冥、妖神将，畅享一键零损换将，竖版摇杆"
+        }
+      ],
+      "totals": {
+        "new_to_board": 7,
+        "returning": 4,
+        "new_publishers": 4
+      },
+      "new_to_board": [
+        {
+          "rank": 14,
+          "name": "时来运满",
+          "publisher": "路阳 霍",
+          "category": "游戏",
+          "app_id": "6846915997",
+          "url": "https://apps.apple.com/cn/app/%E6%97%B6%E6%9D%A5%E8%BF%90%E6%BB%A1/id6846915997?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/6c/c3/ea6cc330-0164-f919-974b-a2d63ae16e42/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "旧岁尘絮悄悄落满庭院，福团精灵藏在每一处角落。\n化身新春童子，背起葫芦清扫尘团，扫去一冬积攒的烦扰与尘埃。\n在迎春前院、团圆堂屋、丰年厨房等一座座庭院里穿梭，捡"
+        },
+        {
+          "rank": 20,
+          "name": "三国志：王道天下",
+          "publisher": "Shanghai Hode Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "app_id": "6758007435",
+          "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97-%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B/id6758007435?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/20/11/7a201198-2494-1190-e448-c141da8cd741/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": ">> 光荣特库摩正版授权 沙盘策略新作 >> 经营城池，招贤配将，与盟友一同征伐天下，书写属于你的三国历史>> 公测送双橙将孙坚、乐进，一赛季更有 18888 "
+        },
+        {
+          "rank": 43,
+          "name": "明日特攻队2",
+          "publisher": "Guangzhou Zhenge Huyu Network Technology Co., Ltd",
+          "category": "游戏",
+          "app_id": "6796665456",
+          "url": "https://apps.apple.com/cn/app/%E6%98%8E%E6%97%A5%E7%89%B9%E6%94%BB%E9%98%9F2/id6796665456?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a2/8a/fca28a46-2204-a403-d3d6-cd9c5e5e4740/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "《明日特攻队2》是一款融合Roguelike随机冒险、爽快射击割草、英雄收集养成的3D卡通风格末日射击手游。你将肩负起拯救世界的唯一希望，在危机四伏的末世废土中"
+        },
+        {
+          "rank": 56,
+          "name": "动物大管家",
+          "publisher": "深圳市星糖网络科技有限公司",
+          "category": "游戏",
+          "app_id": "6787017389",
+          "url": "https://apps.apple.com/cn/app/%E5%8A%A8%E7%89%A9%E5%A4%A7%E7%AE%A1%E5%AE%B6/id6787017389?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/c8/c3/bec8c336-17f7-2faf-56e7-8063b8e69962/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+          "slogan": "在老街的尽头，藏着一间温暖的毛球屋。\n无数流浪的毛孩子在此被温柔收留，它们长大之后，会凝结出独属于自己的信物。把信物与底座拼接，就能诞生世间仅此一件的信物手办。"
+        },
+        {
+          "rank": 62,
+          "name": "鸣潮：永明的烬焰",
+          "publisher": "库洛游戏",
+          "category": "游戏",
+          "app_id": "6450693428",
+          "url": "https://apps.apple.com/cn/app/%E9%B8%A3%E6%BD%AE-%E6%B0%B8%E6%98%8E%E7%9A%84%E7%83%AC%E7%84%B0/id6450693428?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ad/4b/52ad4b09-b472-095c-9c8d-4378dc83a711/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "开放世界动作游戏《鸣潮》，于12月22日正式展开年度篇章《永明的烬焰》。\n\n◆荣获The Game Awards2025玩家之声◆\n◆提名The Game Aw"
+        },
+        {
+          "rank": 64,
+          "name": "西游奇妙冒险",
+          "publisher": "上海游卡网络技术有限公司",
+          "category": "游戏",
+          "app_id": "6823109238",
+          "url": "https://apps.apple.com/cn/app/%E8%A5%BF%E6%B8%B8%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9/id6823109238?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/00/8e/d6008e86-1848-dda4-346d-a1eeb88bdc31/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "《西游奇妙冒险》是一款竖版休闲冒险手游。在这里，自由探索、策略构筑与挂机寻宝完美融合，您可以自由探索四大部洲，集结仙、圣、冥、妖神将，畅享一键零损换将，竖版摇杆"
+        },
+        {
+          "rank": 84,
+          "name": "斗战精灵谷",
+          "publisher": "EasyGame Limited",
+          "category": "游戏",
+          "app_id": "6840002058",
+          "url": "https://apps.apple.com/cn/app/%E6%96%97%E6%88%98%E7%B2%BE%E7%81%B5%E8%B0%B7/id6840002058?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/82/a2/8682a25d-9f5c-8681-101f-f17146e97636/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "等等，可爱的海狸居然拿着枪？！\n保护你的家园，击碎掉落的巨石吧！ \n\n以为这只是一款普普通通的治愈系小游戏？惊喜来了！准备好迎接这款爆爽、动作感拉满的放置射击R"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 11,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "ゲーム",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/jp/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        },
+        {
+          "rank": 77,
+          "name": "どっちが運転!? - 2人で協力する自転車",
+          "publisher": "IBUKI YOSHIDA",
+          "category": "ゲーム",
+          "app_id": "6842546042",
+          "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E9%81%8B%E8%BB%A2-2%E4%BA%BA%E3%81%A7%E5%8D%94%E5%8A%9B%E3%81%99%E3%82%8B%E8%87%AA%E8%BB%A2%E8%BB%8A/id6842546042?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/e1/bf/01e1bf91-5ab2-96ff-b996-d2defc0722c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "自転車は1台。運転手は2人。\n\n「右！」\n「曲がってるって！」\n「じゃあなんで柵に向かってるの!?」\n\n「どっちが運転!?」は、1台の自転車を2人で操縦して、ど"
+        },
+        {
+          "rank": 81,
+          "name": "Tidy Room Buster: お片づけパズル",
+          "publisher": "UNICO STUDIO",
+          "category": "ゲーム",
+          "app_id": "6835926109",
+          "url": "https://apps.apple.com/jp/app/tidy-room-buster-%E3%81%8A%E7%89%87%E3%81%A5%E3%81%91%E3%83%91%E3%82%BA%E3%83%AB/id6835926109?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/ab/ee/34abee43-c26c-ba24-6386-840e398f66d1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "散らかった部屋に、山積みのアイテム。どこから始めますか？ Tidy Room Busterは、日常の散らかりを気持ちよく解ける仕分けパズルに変えるゲームです。見"
+        },
+        {
+          "rank": 90,
+          "name": "Cozy Clutter Puzzle",
+          "publisher": "EASY HESY TECHNOLOGY LIMITED",
+          "category": "ゲーム",
+          "app_id": "6841274880",
+          "url": "https://apps.apple.com/jp/app/cozy-clutter-puzzle/id6841274880?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/be/34/c9be34af-dc14-58d2-1da5-86c56bd71b6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "The last hat on your list is hiding somewhere in this room. Have you checked und"
+        },
+        {
+          "rank": 100,
+          "name": "Everyday Grids: ロジックパズル",
+          "publisher": "Fanatee",
+          "category": "ゲーム",
+          "app_id": "6742903746",
+          "url": "https://apps.apple.com/jp/app/everyday-grids-%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%83%91%E3%82%BA%E3%83%AB/id6742903746?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/e4/10/35e4107f-1f35-df80-16c1-87da3aaed9d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Everyday Grids: ロジックパズル\n\n毎日楽しむ脳トレ — プレッシャーなし、純粋な論理だけ\n\n気軽に楽しみながら頭を鍛えられるゲームを探していませ"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 83,
+          "name": "Yarn Fever! 毛糸を外すパズルゲーム",
+          "publisher": "Brave HK Limited",
+          "category": "ゲーム",
+          "app_id": "6747875092",
+          "url": "https://apps.apple.com/jp/app/yarn-fever-%E6%AF%9B%E7%B3%B8%E3%82%92%E5%A4%96%E3%81%99%E3%83%91%E3%82%BA%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0/id6747875092?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/28/77/90287712-8d61-dc60-f413-ed9cdf2608bc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Yarn Fever! 毛糸を外すパズルゲーム は、ASMRのリラクゼーションと創造性が融合した、カラフルで中毒性のあるパズルゲームです。このゲームでは、色鮮や"
+        },
+        {
+          "rank": 96,
+          "name": "みんなで早押しクイズ",
+          "publisher": "Q ONE, Inc.",
+          "category": "ゲーム",
+          "app_id": "1044039663",
+          "url": "https://apps.apple.com/jp/app/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E6%97%A9%E6%8A%BC%E3%81%97%E3%82%AF%E3%82%A4%E3%82%BA/id1044039663?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/81/13/3981134d-aa15-5e38-0c0b-4251ab799484/AppIcon-2-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "オンライン対戦早押しクイズゲームアプリが登場！\nライバルと対戦してレート上位を目指そう！\n\n選べるモードは、ランダムマッチ・フリーマッチ(フレンド対戦)の2種類"
+        },
+        {
+          "rank": 98,
+          "name": "Bingo Blitz™ - ビンゴゲーム",
+          "publisher": "Playtika Santa Monica, LLC",
+          "category": "ゲーム",
+          "app_id": "529996768",
+          "url": "https://apps.apple.com/jp/app/bingo-blitz-%E3%83%93%E3%83%B3%E3%82%B4%E3%82%B2%E3%83%BC%E3%83%A0/id529996768?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/42/f5/2842f5b7-9bbe-f977-a67d-05ea93ee0f0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "BINGO BLITZで世界一周\nプレイしながら世界のいろんな場所に連れて行ってくれる最高の無料ビンゴゲームとスロットアプリ、Bingo Blitzの輪に加わろ"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 11,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "ゲーム",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/jp/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        },
+        {
+          "rank": 12,
+          "name": "まちかどマート | コンビニ経営ゲーム",
+          "publisher": "Ferris Inc.",
+          "category": "ゲーム",
+          "app_id": "6832955562",
+          "url": "https://apps.apple.com/jp/app/%E3%81%BE%E3%81%A1%E3%81%8B%E3%81%A9%E3%83%9E%E3%83%BC%E3%83%88-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%E7%B5%8C%E5%96%B6%E3%82%B2%E3%83%BC%E3%83%A0/id6832955562?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/b2/e3/f6b2e328-77c5-fd24-7d14-2ac31fce8e28/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "まちかどの小さなコンビニの店長になって、あなたのお店を育てるゲームです。\n\n段ボールを運んで棚に商品を並べ、レジでお客さんの商品を読み取って会計。売れたお金で発"
+        },
+        {
+          "rank": 81,
+          "name": "Tidy Room Buster: お片づけパズル",
+          "publisher": "UNICO STUDIO",
+          "category": "ゲーム",
+          "app_id": "6835926109",
+          "url": "https://apps.apple.com/jp/app/tidy-room-buster-%E3%81%8A%E7%89%87%E3%81%A5%E3%81%91%E3%83%91%E3%82%BA%E3%83%AB/id6835926109?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/ab/ee/34abee43-c26c-ba24-6386-840e398f66d1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "散らかった部屋に、山積みのアイテム。どこから始めますか？ Tidy Room Busterは、日常の散らかりを気持ちよく解ける仕分けパズルに変えるゲームです。見"
+        },
+        {
+          "rank": 90,
+          "name": "Cozy Clutter Puzzle",
+          "publisher": "EASY HESY TECHNOLOGY LIMITED",
+          "category": "ゲーム",
+          "app_id": "6841274880",
+          "url": "https://apps.apple.com/jp/app/cozy-clutter-puzzle/id6841274880?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/be/34/c9be34af-dc14-58d2-1da5-86c56bd71b6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "The last hat on your list is hiding somewhere in this room. Have you checked und"
+        },
+        {
+          "rank": 100,
+          "name": "Everyday Grids: ロジックパズル",
+          "publisher": "Fanatee",
+          "category": "ゲーム",
+          "app_id": "6742903746",
+          "url": "https://apps.apple.com/jp/app/everyday-grids-%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%83%91%E3%82%BA%E3%83%AB/id6742903746?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/e4/10/35e4107f-1f35-df80-16c1-87da3aaed9d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Everyday Grids: ロジックパズル\n\n毎日楽しむ脳トレ — プレッシャーなし、純粋な論理だけ\n\n気軽に楽しみながら頭を鍛えられるゲームを探していませ"
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 3,
+        "new_publishers": 5
+      },
+      "new_to_board": [
+        {
+          "rank": 11,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "ゲーム",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/jp/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        },
+        {
+          "rank": 77,
+          "name": "どっちが運転!? - 2人で協力する自転車",
+          "publisher": "IBUKI YOSHIDA",
+          "category": "ゲーム",
+          "app_id": "6842546042",
+          "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E9%81%8B%E8%BB%A2-2%E4%BA%BA%E3%81%A7%E5%8D%94%E5%8A%9B%E3%81%99%E3%82%8B%E8%87%AA%E8%BB%A2%E8%BB%8A/id6842546042?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/e1/bf/01e1bf91-5ab2-96ff-b996-d2defc0722c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "自転車は1台。運転手は2人。\n\n「右！」\n「曲がってるって！」\n「じゃあなんで柵に向かってるの!?」\n\n「どっちが運転!?」は、1台の自転車を2人で操縦して、ど"
+        },
+        {
+          "rank": 81,
+          "name": "Tidy Room Buster: お片づけパズル",
+          "publisher": "UNICO STUDIO",
+          "category": "ゲーム",
+          "app_id": "6835926109",
+          "url": "https://apps.apple.com/jp/app/tidy-room-buster-%E3%81%8A%E7%89%87%E3%81%A5%E3%81%91%E3%83%91%E3%82%BA%E3%83%AB/id6835926109?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/ab/ee/34abee43-c26c-ba24-6386-840e398f66d1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "散らかった部屋に、山積みのアイテム。どこから始めますか？ Tidy Room Busterは、日常の散らかりを気持ちよく解ける仕分けパズルに変えるゲームです。見"
+        },
+        {
+          "rank": 90,
+          "name": "Cozy Clutter Puzzle",
+          "publisher": "EASY HESY TECHNOLOGY LIMITED",
+          "category": "ゲーム",
+          "app_id": "6841274880",
+          "url": "https://apps.apple.com/jp/app/cozy-clutter-puzzle/id6841274880?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/be/34/c9be34af-dc14-58d2-1da5-86c56bd71b6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "The last hat on your list is hiding somewhere in this room. Have you checked und"
+        },
+        {
+          "rank": 100,
+          "name": "Everyday Grids: ロジックパズル",
+          "publisher": "Fanatee",
+          "category": "ゲーム",
+          "app_id": "6742903746",
+          "url": "https://apps.apple.com/jp/app/everyday-grids-%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%83%91%E3%82%BA%E3%83%AB/id6742903746?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/e4/10/35e4107f-1f35-df80-16c1-87da3aaed9d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Everyday Grids: ロジックパズル\n\n毎日楽しむ脳トレ — プレッシャーなし、純粋な論理だけ\n\n気軽に楽しみながら頭を鍛えられるゲームを探していませ"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
