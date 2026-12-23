@@ -1,0 +1,933 @@
+{
+  "date": "2026-12-23",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "欢乐麻将",
+          "category": "棋牌",
+          "category_rank": 3,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 17,
+          "name": "好友斗地主",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "广州港游科技有限公司",
+          "change": "2",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 6,
+          "name": "青云诀之伏魔",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "海南元游信息技术有限公司",
+          "change": "21",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "仙临九界",
+          "category": "角色",
+          "category_rank": 4,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 5,
+          "name": "我要去修行",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "厦门玩兴网络科技有限公司",
+          "change": "2",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 15,
+          "name": "捞火锅咯",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "掼蛋",
+          "category": "棋牌",
+          "category_rank": 1,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "杭州边锋网络技术有限公司",
+          "change": "1",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 15,
+          "name": "捞火锅咯",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 10,
+          "name": "解压的代码",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 13,
+          "name": "天天大挑战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "安静书手工",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 17,
+          "name": "齿轮合合合",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "同学闯个关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛发掘者网络技术有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "操作真牛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "56",
+          "change_direction": "down"
+        },
+        {
+          "rank": 14,
+          "name": "这关难不难",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "12",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "谜局里藏巧思",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "62",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "滑雪大冒险",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南简晨科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "解压的代码",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 13,
+          "name": "天天大挑战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "齿轮合合合",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "安静书手工",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 12,
+          "name": "无尽冬日",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海青笛科技有限公司",
+          "change": "24",
+          "change_direction": "down"
+        },
+        {
+          "rank": 15,
+          "name": "奔奔王国",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "福州点点松禾科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 8,
+          "name": "好玩不能停",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 11,
+          "name": "斯诺克147训练营",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "10",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "又闯多一关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "小镇家园模拟器",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州易游互玩科技有限公司",
+          "change": "44",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "烧脑你不行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "一战就上头",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "6",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "跳跳闯关王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市积木互娱科技有限公司",
+          "change": "6",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 17,
+          "name": "烧脑你不行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 8,
+          "name": "好玩不能停",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 11,
+          "name": "斯诺克147训练营",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "10",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "又闯多一关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "小镇家园模拟器",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州易游互玩科技有限公司",
+          "change": "44",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "烧脑你不行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "仙境传说RO：守护永恒的爱2",
+          "category": "MMORPG",
+          "subcategory": "多人联机、冒险、角色扮演"
+        },
+        {
+          "rank": 10,
+          "name": "极限战场",
+          "category": "射击",
+          "subcategory": "竞技、高画质、多人联机、生存、动作、冒险、休闲、竞速、体育、策略、TPS、搜打撤、PVP、MMORPG、支持Steam家庭共享、合作、驾驶、MOBA、3D"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 60,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "Games",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/us/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Enter the Ultimate Shooting Battlefield!\n\nTurn your living room, bac"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 13,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "Games",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 97,
+          "name": "Charades - Family & Party Game",
+          "publisher": "Dmytro Cheverda",
+          "category": "Games",
+          "app_id": "1453837845",
+          "url": "https://apps.apple.com/us/app/charades-family-party-game/id1453837845?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/28/d7/3028d75d-697a-d9d3-e972-c9d4fe8e0626/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+          "slogan": "Bring everyone into the game. Charades - Family & Party Game is a word-guessing "
+        },
+        {
+          "rank": 98,
+          "name": "Hotel Legacy: Merge Game",
+          "publisher": "Century Games Innovation Pte. Ltd.",
+          "category": "Games",
+          "app_id": "6752886832",
+          "url": "https://apps.apple.com/us/app/hotel-legacy-merge-game/id6752886832?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/50/c3/3450c3da-73c8-2dd3-534d-083551b39bab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Merge & Renovate at Hotel Legacy!\n\nAlyssa suddenly inherited a mysterious legacy"
+        },
+        {
+          "rank": 100,
+          "name": "Arrows – Puzzle Escape",
+          "publisher": "Lessmore GmbH",
+          "category": "Games",
+          "app_id": "6748397500",
+          "url": "https://apps.apple.com/us/app/arrows-puzzle-escape/id6748397500?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/cc/73/05cc7384-4a21-2e9b-db73-4b3ab1ec5085/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Arrows – Puzzle Escape, a minimalist puzzle game that challenges your"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 13,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "Games",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        },
+        {
+          "rank": 60,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "Games",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/us/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Enter the Ultimate Shooting Battlefield!\n\nTurn your living room, bac"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 13,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "Games",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        },
+        {
+          "rank": 60,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "Games",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/us/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Enter the Ultimate Shooting Battlefield!\n\nTurn your living room, bac"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 85,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "游戏",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/cn/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 86,
+          "name": "向末日开炮",
+          "publisher": "Dod Joy Co., Ltd.",
+          "category": "游戏",
+          "app_id": "6748045272",
+          "url": "https://apps.apple.com/cn/app/%E5%90%91%E6%9C%AB%E6%97%A5%E5%BC%80%E7%82%AE/id6748045272?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/90/3b/f2903b96-b726-c110-03f1-246bc367f2d2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "“末日降临，英雄崛起”！在《向末日开炮》玩家们将化身“指挥官”，手持高爆武器，穿梭于末日废墟与移动迷宫，破解人类文明面临着崩溃边缘的难题，在最后一丝防线中，用艰"
+        },
+        {
+          "rank": 97,
+          "name": "恋与深空",
+          "publisher": "Paper Games",
+          "category": "游戏",
+          "app_id": "1618911882",
+          "url": "https://apps.apple.com/cn/app/%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA/id1618911882?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/8d/48/e38d4881-0bdf-e2b1-41e6-dd2386beb412/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《恋与深空》延续《恋与》系列世界观，是一款近未来幻想的高沉浸3D恋爱游戏。通过超沉浸的第一人称视角演出、丰富恋爱互动、多感官玩法设置提供高拟真恋爱体验， 让爱触"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 85,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "游戏",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/cn/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 85,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "游戏",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/cn/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 3,
+          "name": "Dual n-back 記憶力を鍛える脳トレゲーム",
+          "publisher": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+          "category": "ゲーム",
+          "app_id": "1578693948",
+          "url": "https://apps.apple.com/jp/app/dual-n-back-%E8%A8%98%E6%86%B6%E5%8A%9B%E3%82%92%E9%8D%9B%E3%81%88%E3%82%8B%E8%84%B3%E3%83%88%E3%83%AC%E3%82%B2%E3%83%BC%E3%83%A0/id1578693948?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『記憶力が上がる脳トレゲーム　Dual NBack』\ndual NBackで脳トレするなら『記憶力が上がる脳トレゲーム　Dual NBack』！\nゲームで楽しく"
+        },
+        {
+          "rank": 7,
+          "name": "[777Real]CR牙狼XX",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6819115807",
+          "url": "https://apps.apple.com/jp/app/777real-cr%E7%89%99%E7%8B%BCxx/id6819115807?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/1e/c8/c01ec89b-ea92-7adf-acce-f7f3bfda3398/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nCR牙狼XX\n2008年/サンセイR＆D\n------------------"
+        },
+        {
+          "rank": 25,
+          "name": "LegitLaser：ARレーザータグ",
+          "publisher": "NoMail",
+          "category": "ゲーム",
+          "app_id": "6756782953",
+          "url": "https://apps.apple.com/jp/app/legitlaser-ar%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%BF%E3%82%B0/id6756782953?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/c8/4f/f3c84fa3-8ba1-a0d8-48cb-fe45cb3588f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "iPhoneが2台あれば、目の前の空間がレーザータグの対戦フィールドに。専用のベストや追加機材、ゲームアカウントは必要ありません。\n\n友だちと対戦\n友だちと同じ"
+        },
+        {
+          "rank": 35,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "ゲーム",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/jp/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Enter the Ultimate Shooting Battlefield!\n\nTurn your living room, bac"
+        },
+        {
+          "rank": 64,
+          "name": "LINE バブル2 - シューティングパズル",
+          "publisher": "LINE Corporation",
+          "category": "ゲーム",
+          "app_id": "895761422",
+          "url": "https://apps.apple.com/jp/app/line-%E3%83%90%E3%83%96%E3%83%AB2-%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%82%BA%E3%83%AB/id895761422?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/79/31/127931aa-6bbe-7958-a273-f22d6b5f9e21/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "世界累計7,000万ダウンロード突破！大人気「LINE バブル」の続編が登場！\nコニーと一緒にバブルを狙って弾ける爽快シューティングパズル！\n簡単操作で大連鎖の"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 86,
+          "name": "LINE マジマジ：爽快魔法マージパズル",
+          "publisher": "LINE Corporation",
+          "category": "ゲーム",
+          "app_id": "6578433768",
+          "url": "https://apps.apple.com/jp/app/line-%E3%83%9E%E3%82%B8%E3%83%9E%E3%82%B8-%E7%88%BD%E5%BF%AB%E9%AD%94%E6%B3%95%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%91%E3%82%BA%E3%83%AB/id6578433768?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/b6/f8/fdb6f8a7-3cf6-bb4e-6b85-b4cf6ebc9460/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "LINE FRIENDS完全新作マージパズル！ブロックを合わせる超簡単合成ゲームで壊れた魔法の世界を修復しよう。スキマ時間に遊べる癒し系の無料マージゲーム！\n\n"
+        },
+        {
+          "rank": 88,
+          "name": "GO!GO!ネコホッピング",
+          "publisher": "ponos corporation",
+          "category": "ゲーム",
+          "app_id": "1438820170",
+          "url": "https://apps.apple.com/jp/app/go-go-%E3%83%8D%E3%82%B3%E3%83%9B%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/id1438820170?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/fe/8a/f7fe8ab7-df9f-d89d-8597-ebb2349d9f3a/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+          "slogan": "今度はネコホッピングが主人公！『にゃんこ大戦争』から飛び出した！？新たな冒険に挑戦！\n\n大人気『にゃんこ大戦争』からのスピンオフアプリ登場！\n今度の主人公は「ネ"
+        },
+        {
+          "rank": 94,
+          "name": "にゃんこ新日本",
+          "publisher": "ponos corporation",
+          "category": "ゲーム",
+          "app_id": "1539361259",
+          "url": "https://apps.apple.com/jp/app/%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E6%96%B0%E6%97%A5%E6%9C%AC/id1539361259?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/60/c1/b660c106-7c49-d475-82f0-d146ee7bda1d/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+          "slogan": "大人気『にゃんこ大戦争』の8周年を記念したスピンオフアプリが誕生！\n今度のにゃんこは日本創生！？都道府県を積みあげて新しい日本を爆誕させるにゃ！\n\n【都道府県を"
+        },
+        {
+          "rank": 98,
+          "name": "トゥーンブラスト",
+          "publisher": "Peak Games",
+          "category": "ゲーム",
+          "app_id": "1176027022",
+          "url": "https://apps.apple.com/jp/app/%E3%83%88%E3%82%A5%E3%83%BC%E3%83%B3%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88/id1176027022?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/8e/48/e68e4812-42e4-d94e-8871-d979c9eef473/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "最高にエキサイティングな爆破パズル、トゥンブラへようこそ！\n\n『Toy Blast』のクリエイターが贈る、ユニークなゲームプレイがいつまでも楽しめる究極パズルゲ"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 3,
+          "name": "Dual n-back 記憶力を鍛える脳トレゲーム",
+          "publisher": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+          "category": "ゲーム",
+          "app_id": "1578693948",
+          "url": "https://apps.apple.com/jp/app/dual-n-back-%E8%A8%98%E6%86%B6%E5%8A%9B%E3%82%92%E9%8D%9B%E3%81%88%E3%82%8B%E8%84%B3%E3%83%88%E3%83%AC%E3%82%B2%E3%83%BC%E3%83%A0/id1578693948?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『記憶力が上がる脳トレゲーム　Dual NBack』\ndual NBackで脳トレするなら『記憶力が上がる脳トレゲーム　Dual NBack』！\nゲームで楽しく"
+        },
+        {
+          "rank": 25,
+          "name": "LegitLaser：ARレーザータグ",
+          "publisher": "NoMail",
+          "category": "ゲーム",
+          "app_id": "6756782953",
+          "url": "https://apps.apple.com/jp/app/legitlaser-ar%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%BF%E3%82%B0/id6756782953?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/c8/4f/f3c84fa3-8ba1-a0d8-48cb-fe45cb3588f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "iPhoneが2台あれば、目の前の空間がレーザータグの対戦フィールドに。専用のベストや追加機材、ゲームアカウントは必要ありません。\n\n友だちと対戦\n友だちと同じ"
+        },
+        {
+          "rank": 35,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "ゲーム",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/jp/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Enter the Ultimate Shooting Battlefield!\n\nTurn your living room, bac"
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 4,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 3,
+          "name": "Dual n-back 記憶力を鍛える脳トレゲーム",
+          "publisher": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+          "category": "ゲーム",
+          "app_id": "1578693948",
+          "url": "https://apps.apple.com/jp/app/dual-n-back-%E8%A8%98%E6%86%B6%E5%8A%9B%E3%82%92%E9%8D%9B%E3%81%88%E3%82%8B%E8%84%B3%E3%83%88%E3%83%AC%E3%82%B2%E3%83%BC%E3%83%A0/id1578693948?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『記憶力が上がる脳トレゲーム　Dual NBack』\ndual NBackで脳トレするなら『記憶力が上がる脳トレゲーム　Dual NBack』！\nゲームで楽しく"
+        },
+        {
+          "rank": 7,
+          "name": "[777Real]CR牙狼XX",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6819115807",
+          "url": "https://apps.apple.com/jp/app/777real-cr%E7%89%99%E7%8B%BCxx/id6819115807?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/1e/c8/c01ec89b-ea92-7adf-acce-f7f3bfda3398/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nCR牙狼XX\n2008年/サンセイR＆D\n------------------"
+        },
+        {
+          "rank": 25,
+          "name": "LegitLaser：ARレーザータグ",
+          "publisher": "NoMail",
+          "category": "ゲーム",
+          "app_id": "6756782953",
+          "url": "https://apps.apple.com/jp/app/legitlaser-ar%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%BF%E3%82%B0/id6756782953?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/c8/4f/f3c84fa3-8ba1-a0d8-48cb-fe45cb3588f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "iPhoneが2台あれば、目の前の空間がレーザータグの対戦フィールドに。専用のベストや追加機材、ゲームアカウントは必要ありません。\n\n友だちと対戦\n友だちと同じ"
+        },
+        {
+          "rank": 35,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "ゲーム",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/jp/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Enter the Ultimate Shooting Battlefield!\n\nTurn your living room, bac"
+        },
+        {
+          "rank": 64,
+          "name": "LINE バブル2 - シューティングパズル",
+          "publisher": "LINE Corporation",
+          "category": "ゲーム",
+          "app_id": "895761422",
+          "url": "https://apps.apple.com/jp/app/line-%E3%83%90%E3%83%96%E3%83%AB2-%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%82%BA%E3%83%AB/id895761422?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/79/31/127931aa-6bbe-7958-a273-f22d6b5f9e21/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "世界累計7,000万ダウンロード突破！大人気「LINE バブル」の続編が登場！\nコニーと一緒にバブルを狙って弾ける爽快シューティングパズル！\n簡単操作で大連鎖の"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
