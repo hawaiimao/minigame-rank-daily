@@ -1,0 +1,760 @@
+{
+  "date": "2026-12-28",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "火线精英：突围",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "厦门游戏之家科技有限公司",
+          "change": "10",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 18,
+          "name": "火线精英：突围",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "厦门游戏之家科技有限公司",
+          "change": "10",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "我在古代有座城",
+          "category": "休闲",
+          "category_rank": 12,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "工匠小能手",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+          "change": "2",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "8",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 8,
+          "name": "一次玩个够",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 12,
+          "name": "这操作可真行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门弦游科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        },
+        {
+          "rank": 13,
+          "name": "这关我最牛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "寻源冲破封锁",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "开局就疯",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "向僵尸开炮",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南盛昌网络科技有限公司",
+          "change": "13",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 12,
+          "name": "这操作可真行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门弦游科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 3,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 8,
+          "name": "一次玩个够",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 12,
+          "name": "这操作可真行",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门弦游科技有限公司",
+          "change": "9",
+          "change_direction": "down"
+        },
+        {
+          "rank": 13,
+          "name": "这关我最牛",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 6,
+          "name": "速度明星",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州银辉通讯科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 12,
+          "name": "眼力迷宫",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京暗夜科技信息有限公司",
+          "change": "48",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "疾风阵线",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "6",
+          "change_direction": "down"
+        },
+        {
+          "rank": 18,
+          "name": "创意解密王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "石家庄星辰大海科技有限公司",
+          "change": "6",
+          "change_direction": "down"
+        },
+        {
+          "rank": 20,
+          "name": "世界战争模拟",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "16",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 6,
+          "name": "速度明星",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州银辉通讯科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 12,
+          "name": "眼力迷宫",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京暗夜科技信息有限公司",
+          "change": "48",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 9,
+          "name": "代号：齐天",
+          "category": "角色扮演"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 6,
+          "name": "失乐枷锁",
+          "category": "恋爱",
+          "subcategory": "乙女、剧情、养成、无限流"
+        },
+        {
+          "rank": 8,
+          "name": "虚环",
+          "category": "二次元",
+          "subcategory": "养成、卡牌"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 9,
+          "name": "代号：齐天",
+          "category": "角色扮演"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 83,
+          "name": "Royal Smash! - Physics Puzzle",
+          "publisher": "Cypher Games",
+          "category": "Games",
+          "app_id": "6780891673",
+          "url": "https://apps.apple.com/us/app/royal-smash-physics-puzzle/id6780891673?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/61/0c/bd610c1e-d8a6-e7ab-25af-dd5d56ed82ce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Royal Smash, the ultimate physics puzzle game! It takes seconds to le"
+        },
+        {
+          "rank": 89,
+          "name": "Sunday City: Life Simulator",
+          "publisher": "Kefir",
+          "category": "Games",
+          "app_id": "6450834358",
+          "url": "https://apps.apple.com/us/app/sunday-city-life-simulator/id6450834358?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/66/af/1466af9b-3eac-3c80-2dc1-a5f6c7b5221f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "May your dreams become reality in Sunday City.\n\nSunday City is an eternal summer"
+        },
+        {
+          "rank": 91,
+          "name": "Cider Casino - Real Money",
+          "publisher": "Mystic Mirror Studio Limited",
+          "category": "Games",
+          "app_id": "6744304405",
+          "url": "https://apps.apple.com/us/app/cider-casino-real-money/id6744304405?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/8f/19/8d8f1924-b603-b754-055f-34d0cf107341/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Cider Casino!\nReady for an exciting real money slots experience right"
+        },
+        {
+          "rank": 92,
+          "name": "Brawl Stars",
+          "publisher": "Supercell",
+          "category": "Games",
+          "app_id": "1229016807",
+          "url": "https://apps.apple.com/us/app/brawl-stars/id1229016807?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Fast paced 3v3 & 5v5 MOBA and Battle Royale made for mobile! Play online with fr"
+        },
+        {
+          "rank": 94,
+          "name": "Packz",
+          "publisher": "Packz",
+          "category": "Games",
+          "app_id": "6755495631",
+          "url": "https://apps.apple.com/us/app/packz/id6755495631?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/7a/a1/4a7aa1e5-2b35-dcd3-f4c5-352db4194b67/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/100x100bb.png",
+          "slogan": "Open Packs. Get Cards. Ship or Cash Out Instantly.\n\nPacks can hold cards worth u"
+        },
+        {
+          "rank": 96,
+          "name": "Coin Master",
+          "publisher": "Moon Active",
+          "category": "Games",
+          "app_id": "406889139",
+          "url": "https://apps.apple.com/us/app/coin-master/id406889139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/f0/ad/5bf0adcb-85f1-7479-b5f1-bfe69560c029/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Join your Facebook friends and millions of players around the world for prize-wi"
+        },
+        {
+          "rank": 99,
+          "name": "CubeAway - 3DPuzzle",
+          "publisher": "GOODROID,Inc.",
+          "category": "Games",
+          "app_id": "6760325543",
+          "url": "https://apps.apple.com/us/app/cubeaway-3dpuzzle/id6760325543?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/bd/7c/6abd7c83-75f6-9632-998a-40a8da724c8a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "Welcome to *CubeAway - 3DPuzzle*.\nFeaturing a simple yet beautiful design, this "
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 7,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 25,
+          "name": "轻松解个压",
+          "publisher": "朝阳 张",
+          "category": "游戏",
+          "app_id": "6850155497",
+          "url": "https://apps.apple.com/cn/app/%E8%BD%BB%E6%9D%BE%E8%A7%A3%E4%B8%AA%E5%8E%8B/id6850155497?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/52/4d/12524d4e-0675-e6d7-eb65-8629ed78f69d/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "清晨的海风轻轻吹过灯塔湾，邮局门铃叮当作响，小熊邮递员正忙着把一份份快递送往海岛各处。可今天有点特别：好多彩色小球快递被困在管道里，厚厚的胶带也把包裹缠得严严实"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 22,
+          "name": "甄嬛传",
+          "publisher": "雷霆信息",
+          "category": "游戏",
+          "app_id": "6768190026",
+          "url": "https://apps.apple.com/cn/app/%E7%94%84%E5%AC%9B%E4%BC%A0/id6768190026?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/ad/4c/6ead4cea-d6ed-9f9b-e5a5-4c6563cd5547/AppIcon1-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "经典IP，正版还原，认准《甄嬛传》同名手游，执掌六宫模拟器，熹妃日常应有尽有！\n\n电视剧《甄嬛传》IP正版授权，高度还原剧版经典名场面，滴血认亲，你开口还是沉默"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 75,
+          "name": "斗战精灵谷",
+          "publisher": "EasyGame Limited",
+          "category": "游戏",
+          "app_id": "6840002058",
+          "url": "https://apps.apple.com/cn/app/%E6%96%97%E6%88%98%E7%B2%BE%E7%81%B5%E8%B0%B7/id6840002058?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/82/a2/8682a25d-9f5c-8681-101f-f17146e97636/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "等等，可爱的海狸居然拿着枪？！\n保护你的家园，击碎掉落的巨石吧！ \n\n以为这只是一款普普通通的治愈系小游戏？惊喜来了！准备好迎接这款爆爽、动作感拉满的放置射击R"
+        },
+        {
+          "rank": 100,
+          "name": "崩坏：星穹铁道",
+          "publisher": "miHoYo Games",
+          "category": "游戏",
+          "app_id": "1523037824",
+          "url": "https://apps.apple.com/cn/app/%E5%B4%A9%E5%9D%8F-%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93/id1523037824?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/f3/ef/30f3ef58-5d14-ee27-ccfa-afa20ff6f1d5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "这片银河中有名为「星神」的存在，祂们造就现实，抹消星辰，在无数「世界」中留下祂们的痕迹。你——一名特殊的旅客，将与继承「开拓」意志的同伴一起，乘坐星穹列车穿越银"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 22,
+          "name": "甄嬛传",
+          "publisher": "雷霆信息",
+          "category": "游戏",
+          "app_id": "6768190026",
+          "url": "https://apps.apple.com/cn/app/%E7%94%84%E5%AC%9B%E4%BC%A0/id6768190026?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/ad/4c/6ead4cea-d6ed-9f9b-e5a5-4c6563cd5547/AppIcon1-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "经典IP，正版还原，认准《甄嬛传》同名手游，执掌六宫模拟器，熹妃日常应有尽有！\n\n电视剧《甄嬛传》IP正版授权，高度还原剧版经典名场面，滴血认亲，你开口还是沉默"
+        },
+        {
+          "rank": 25,
+          "name": "轻松解个压",
+          "publisher": "朝阳 张",
+          "category": "游戏",
+          "app_id": "6850155497",
+          "url": "https://apps.apple.com/cn/app/%E8%BD%BB%E6%9D%BE%E8%A7%A3%E4%B8%AA%E5%8E%8B/id6850155497?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/52/4d/12524d4e-0675-e6d7-eb65-8629ed78f69d/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "清晨的海风轻轻吹过灯塔湾，邮局门铃叮当作响，小熊邮递员正忙着把一份份快递送往海岛各处。可今天有点特别：好多彩色小球快递被困在管道里，厚厚的胶带也把包裹缠得严严实"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 2,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 22,
+          "name": "甄嬛传",
+          "publisher": "雷霆信息",
+          "category": "游戏",
+          "app_id": "6768190026",
+          "url": "https://apps.apple.com/cn/app/%E7%94%84%E5%AC%9B%E4%BC%A0/id6768190026?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/ad/4c/6ead4cea-d6ed-9f9b-e5a5-4c6563cd5547/AppIcon1-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "经典IP，正版还原，认准《甄嬛传》同名手游，执掌六宫模拟器，熹妃日常应有尽有！\n\n电视剧《甄嬛传》IP正版授权，高度还原剧版经典名场面，滴血认亲，你开口还是沉默"
+        },
+        {
+          "rank": 25,
+          "name": "轻松解个压",
+          "publisher": "朝阳 张",
+          "category": "游戏",
+          "app_id": "6850155497",
+          "url": "https://apps.apple.com/cn/app/%E8%BD%BB%E6%9D%BE%E8%A7%A3%E4%B8%AA%E5%8E%8B/id6850155497?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/52/4d/12524d4e-0675-e6d7-eb65-8629ed78f69d/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "清晨的海风轻轻吹过灯塔湾，邮局门铃叮当作响，小熊邮递员正忙着把一份份快递送往海岛各处。可今天有点特别：好多彩色小球快递被困在管道里，厚厚的胶带也把包裹缠得严严实"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 74,
+          "name": "マイキーキャップ — 癒しのクリッカーゲーム",
+          "publisher": "SayGames LTD",
+          "category": "ゲーム",
+          "app_id": "6818141625",
+          "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97-%E7%99%92%E3%81%97%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0/id6818141625?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/73/1b/45731bf7-d505-f6a5-c2ea-ec8ec4a91275/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► 最高のキーボードの世界へようこそ\n\nマイキーキャップは、メカニカルキーボードのカスタマイズと放置要素が融合したクリッカーゲームです。自分だけのデスク環境を整"
+        },
+        {
+          "rank": 88,
+          "name": "Boss Fight.",
+          "publisher": "BoomBit, Inc.",
+          "category": "ゲーム",
+          "app_id": "6466986289",
+          "url": "https://apps.apple.com/jp/app/boss-fight/id6466986289?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/07/0e/b0070e67-b54f-844d-568b-320a852a41fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Get ready for an epic journey of muscle and strategy in \"Boss Fight\" - the game "
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 91,
+          "name": "Money Sort: Merge Puzzle",
+          "publisher": "Loop Games Oyun Teknolojileri Anonim Sirketi",
+          "category": "ゲーム",
+          "app_id": "6758149135",
+          "url": "https://apps.apple.com/jp/app/money-sort-merge-puzzle/id6758149135?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/24/d5/ce24d5f6-5eb8-dec1-77ac-601317ea7487/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ORGANIZE THE MONEY CHAOS\n\nStep into a satisfying puzzle experience where scatter"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 51,
+          "name": "ネイリスト",
+          "publisher": "Ferris Inc.",
+          "category": "ゲーム",
+          "app_id": "6825803780",
+          "url": "https://apps.apple.com/jp/app/%E3%83%8D%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/id6825803780?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/35/e1/d535e11d-b285-0a5e-bdb7-4b3653b7b561/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "「この見本みたいにして！」\nお客さんの注文どおりに、時間内にネイルを仕上げるネイルサロンゲームです。\nデザインは 5 つの中から選べて、指でなぞって色をぬり、マ"
+        },
+        {
+          "rank": 71,
+          "name": "Triple Match: 3Dグッズソートマッチゲーム",
+          "publisher": "Orange One Limited",
+          "category": "ゲーム",
+          "app_id": "6473152241",
+          "url": "https://apps.apple.com/jp/app/triple-match-3d%E3%82%B0%E3%83%83%E3%82%BA%E3%82%BD%E3%83%BC%E3%83%88%E3%83%9E%E3%83%83%E3%83%81%E3%82%B2%E3%83%BC%E3%83%A0/id6473152241?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/55/d3/2b55d3ef-8af5-b5cc-6cd4-7ae723dbe947/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "スーパーでのお買い物を限られた時間内にすべてを手に入れることができたら、どんな気分でしょうか？その夢のような瞬間が、今ここで実現しました！\n\n「Goods Ma"
+        },
+        {
+          "rank": 76,
+          "name": "Car Evolve",
+          "publisher": "Heseri Games Inc",
+          "category": "ゲーム",
+          "app_id": "6754464806",
+          "url": "https://apps.apple.com/jp/app/car-evolve/id6754464806?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/cf/3c/a2cf3c5a-52e2-8636-b9ce-8235a8c240b9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Build a better car with every run. Earn cash, upgrade parts, and push your dista"
+        },
+        {
+          "rank": 92,
+          "name": "ふたりで遊べるゲーム 2人でできるゲーム 2人で遊べるげーむ",
+          "publisher": "Moreno Maio",
+          "category": "ゲーム",
+          "app_id": "1465731199",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%A7%E9%81%8A%E3%81%B9%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0-2%E4%BA%BA%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0-2%E4%BA%BA%E3%81%A7%E9%81%8A%E3%81%B9%E3%82%8B%E3%81%92%E3%83%BC%E3%82%80/id1465731199?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/50/93/db509388-c1fd-e0e9-1b8e-ad6814dd90d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "同じデバイスで友達とプレイしたいなら、このゲームがピッタリです！\r\n1 つのデバイスでマルチプレイヤーのゲームを楽しむ友達がいない場合は、AI と 1 人で対戦"
+        },
+        {
+          "rank": 97,
+          "name": "出荷ぶた-養豚場育成ゲーム！放置で癒しの牧場経営",
+          "publisher": "EAGLE, K.K.",
+          "category": "ゲーム",
+          "app_id": "991847114",
+          "url": "https://apps.apple.com/jp/app/%E5%87%BA%E8%8D%B7%E3%81%B6%E3%81%9F-%E9%A4%8A%E8%B1%9A%E5%A0%B4%E8%82%B2%E6%88%90%E3%82%B2%E3%83%BC%E3%83%A0-%E6%94%BE%E7%BD%AE%E3%81%A7%E7%99%92%E3%81%97%E3%81%AE%E7%89%A7%E5%A0%B4%E7%B5%8C%E5%96%B6/id991847114?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/91/86/42918661-a5cd-b162-f303-df5861cd0388/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.jpeg/100x100bb.png",
+          "slogan": "◆牧場放置ゲーム 出荷ぶた◆\n累計200万ダウンロード！\n\n超可愛い豚にエサをあげて出荷してゲーム内資金を増やそう！\n簡単操作で空いた時間に最適、ついついやって"
+        },
+        {
+          "rank": 99,
+          "name": "ワードウルフ決定版【新・人狼ゲーム】ワード人狼アプリ",
+          "publisher": "Qdan Inc.",
+          "category": "ゲーム",
+          "app_id": "1222278363",
+          "url": "https://apps.apple.com/jp/app/%E3%83%AF%E3%83%BC%E3%83%89%E3%82%A6%E3%83%AB%E3%83%95%E6%B1%BA%E5%AE%9A%E7%89%88-%E6%96%B0-%E4%BA%BA%E7%8B%BC%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%AF%E3%83%BC%E3%83%89%E4%BA%BA%E7%8B%BC%E3%82%A2%E3%83%97%E3%83%AA/id1222278363?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/26/6e/02266e97-e3d9-13b3-bfca-357673d12f86/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "お題を全刷新！1400問以上（約230時間分！）\n\n初めての人も、すぐに遊べる安心の機能の搭載！\n\n「約5分」で遊べる緊迫の心理・推理ゲーム！\n\nもちろん「無料"
+        },
+        {
+          "rank": 100,
+          "name": "Pokémon TCG Pocket",
+          "publisher": "The Pokemon Company",
+          "category": "ゲーム",
+          "app_id": "6479970832",
+          "url": "https://apps.apple.com/jp/app/pok%C3%A9mon-tcg-pocket/id6479970832?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/36/be/cc36be7e-34a8-367e-5ebb-343175027e2a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『ポケポケ』は世界150の国と地域で遊ばれているアプリです。\nいつでもどこでもスマホで『ポケモンカード』を気軽に楽しもう！\n\n■毎日パックを開封してカードを手に"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 88,
+          "name": "Boss Fight.",
+          "publisher": "BoomBit, Inc.",
+          "category": "ゲーム",
+          "app_id": "6466986289",
+          "url": "https://apps.apple.com/jp/app/boss-fight/id6466986289?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/07/0e/b0070e67-b54f-844d-568b-320a852a41fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Get ready for an epic journey of muscle and strategy in \"Boss Fight\" - the game "
+        }
+      ],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 7,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 74,
+          "name": "マイキーキャップ — 癒しのクリッカーゲーム",
+          "publisher": "SayGames LTD",
+          "category": "ゲーム",
+          "app_id": "6818141625",
+          "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97-%E7%99%92%E3%81%97%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0/id6818141625?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/73/1b/45731bf7-d505-f6a5-c2ea-ec8ec4a91275/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► 最高のキーボードの世界へようこそ\n\nマイキーキャップは、メカニカルキーボードのカスタマイズと放置要素が融合したクリッカーゲームです。自分だけのデスク環境を整"
+        },
+        {
+          "rank": 88,
+          "name": "Boss Fight.",
+          "publisher": "BoomBit, Inc.",
+          "category": "ゲーム",
+          "app_id": "6466986289",
+          "url": "https://apps.apple.com/jp/app/boss-fight/id6466986289?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/07/0e/b0070e67-b54f-844d-568b-320a852a41fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Get ready for an epic journey of muscle and strategy in \"Boss Fight\" - the game "
+        },
+        {
+          "rank": 91,
+          "name": "Money Sort: Merge Puzzle",
+          "publisher": "Loop Games Oyun Teknolojileri Anonim Sirketi",
+          "category": "ゲーム",
+          "app_id": "6758149135",
+          "url": "https://apps.apple.com/jp/app/money-sort-merge-puzzle/id6758149135?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/24/d5/ce24d5f6-5eb8-dec1-77ac-601317ea7487/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ORGANIZE THE MONEY CHAOS\n\nStep into a satisfying puzzle experience where scatter"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
