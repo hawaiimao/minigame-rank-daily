@@ -1,0 +1,1036 @@
+{
+  "date": "2026-12-31",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "五子棋",
+          "category": "棋牌",
+          "category_rank": 3,
+          "subcategory": "棋类",
+          "slogan": "",
+          "publisher": "武汉市多比特信息科技有限公司",
+          "change": "3",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "天天象棋",
+          "category": "棋牌",
+          "category_rank": 4,
+          "subcategory": "棋类",
+          "slogan": "",
+          "publisher": "深圳市腾讯天游科技有限公司",
+          "change": "5",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 7,
+          "name": "灵画师",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "ARPG",
+          "slogan": "",
+          "publisher": "广州光游网络科技有限公司",
+          "change": "15",
+          "change_direction": "down"
+        },
+        {
+          "rank": 12,
+          "name": "保卫向日葵",
+          "category": "休闲",
+          "category_rank": 9,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "深圳市一起梦游科技有限公司",
+          "change": "11",
+          "change_direction": "down"
+        },
+        {
+          "rank": 19,
+          "name": "跃动小子",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "波克科技集团有限公司",
+          "change": "2",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 15,
+          "name": "猪了个猪",
+          "category": "动作",
+          "category_rank": 1,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "6",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 2,
+          "name": "这数有点大",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛汇研互娱网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "顶级折磨",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "92",
+          "change_direction": "down"
+        },
+        {
+          "rank": 7,
+          "name": "不轻松闯关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "超级雷电舰队",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门做一些好玩的游戏有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 5,
+          "name": "番茄先生",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京安思科技发展有限公司",
+          "change": "19",
+          "change_direction": "down"
+        },
+        {
+          "rank": 16,
+          "name": "我不是细狗",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 18,
+          "name": "超级雷电舰队",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门做一些好玩的游戏有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 2,
+          "name": "这数有点大",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛汇研互娱网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "顶级折磨",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "92",
+          "change_direction": "down"
+        },
+        {
+          "rank": 7,
+          "name": "不轻松闯关",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "超级雷电舰队",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门做一些好玩的游戏有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 1,
+          "name": "狱国争霸",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京智诚互娱科技有限公司",
+          "change": "22",
+          "change_direction": "down"
+        },
+        {
+          "rank": 14,
+          "name": "勇者乱斗",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州电梦网络科技有限公司",
+          "change": "14",
+          "change_direction": "down"
+        },
+        {
+          "rank": 17,
+          "name": "神器传说",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司",
+          "change": "52",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 12,
+          "name": "小怪乱冲",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "35",
+          "change_direction": "down"
+        },
+        {
+          "rank": 15,
+          "name": "水晶挖挖乐",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门喵帕鲁科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "治愈心动小镇",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "点点就上头",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "疯狂冲关王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州奇冀网络信息有限公司",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "速度明星",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州银辉通讯科技有限公司",
+          "change": "7",
+          "change_direction": "down"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 12,
+          "name": "小怪乱冲",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "35",
+          "change_direction": "down"
+        },
+        {
+          "rank": 15,
+          "name": "水晶挖挖乐",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门喵帕鲁科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "治愈心动小镇",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "点点就上头",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "新进榜",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "疯狂冲关王",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州奇冀网络信息有限公司",
+          "change": "3",
+          "change_direction": "down"
+        }
+      ]
+    },
+    "douyin/发行人热度榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "发行人热度榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 1,
+          "name": "羊了个羊：星球",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京简游科技有限公司天津分公司",
+          "change": "霸榜27天",
+          "change_direction": "top"
+        },
+        {
+          "rank": 2,
+          "name": "三国杀",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州游卡网络技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 3,
+          "name": "多乐升级",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 4,
+          "name": "天天台球",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京喜云网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 5,
+          "name": "掼蛋",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州边锋网络技术有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 6,
+          "name": "贪吃蛇大作战",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 7,
+          "name": "象棋达人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市一锋科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 8,
+          "name": "多乐掼蛋",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 9,
+          "name": "抓大鹅",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 10,
+          "name": "赵云与阿斗",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蜜獾兄弟科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 11,
+          "name": "多乐够级",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 12,
+          "name": "浪漫餐厅",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京柠檬曲奇科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 13,
+          "name": "躺平发育",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 14,
+          "name": "猪了个猪",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 15,
+          "name": "疯狂水世界",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "益世界网络科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 16,
+          "name": "肥鹅美食街",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 17,
+          "name": "多乐中国象棋",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 18,
+          "name": "狙击外星人",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门营火科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 19,
+          "name": "黑洞入侵",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "邯郸太空船信息科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        },
+        {
+          "rank": 20,
+          "name": "富豪麻将",
+          "category": "",
+          "category_rank": null,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "在线途游（北京）科技有限公司",
+          "change": "- 稳定",
+          "change_direction": "flat"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 20,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 10,
+          "name": "仙境传说RO：守护永恒的爱2",
+          "category": "MMORPG",
+          "subcategory": "多人联机、冒险、角色扮演"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 54,
+          "name": "Mahjong 10: Make Ten",
+          "publisher": "Sofish Game",
+          "category": "Games",
+          "app_id": "6842303568",
+          "url": "https://apps.apple.com/us/app/mahjong-10-make-ten/id6842303568?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/d4/96/34d496c6-275e-94e9-a63c-d9c13650ba53/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "A tile-matching puzzle with a number twist: pair what looks the same, or add two"
+        },
+        {
+          "rank": 76,
+          "name": "Cozy Repair™",
+          "publisher": "CONE LIMITED",
+          "category": "Games",
+          "app_id": "6832409156",
+          "url": "https://apps.apple.com/us/app/cozy-repair/id6832409156?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Got a broken gadget and a workbench with your name on it? Cozy Repair™ puts you "
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 78,
+          "name": "Merge Bubbles - Word Game",
+          "publisher": "Cheer Games",
+          "category": "Games",
+          "app_id": "6766297786",
+          "url": "https://apps.apple.com/us/app/merge-bubbles-word-game/id6766297786?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/3f/d5/b53fd5f6-19f1-7e91-857d-bc16dd20e5e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Merge Bubbles is a fresh and satisfying word puzzle game combining word associat"
+        },
+        {
+          "rank": 98,
+          "name": "Clash Royale",
+          "publisher": "Supercell",
+          "category": "Games",
+          "app_id": "1053012308",
+          "url": "https://apps.apple.com/us/app/clash-royale/id1053012308?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/e2/e1/e5e2e193-18fb-db1b-8004-31b741ea1fc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Enter the Arena! Build your Battle Deck and outsmart the enemy in fast real-time"
+        },
+        {
+          "rank": 100,
+          "name": "Happy Tidy Room",
+          "publisher": "Brave HK Limited",
+          "category": "Games",
+          "app_id": "6833767677",
+          "url": "https://apps.apple.com/us/app/happy-tidy-room/id6833767677?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/0f/83/690f83b1-b683-4ee2-c0af-7e3dad940e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Step into rooms full of cozy clutter: clothes piled on the bed, toys tucked unde"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 54,
+          "name": "Mahjong 10: Make Ten",
+          "publisher": "Sofish Game",
+          "category": "Games",
+          "app_id": "6842303568",
+          "url": "https://apps.apple.com/us/app/mahjong-10-make-ten/id6842303568?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/d4/96/34d496c6-275e-94e9-a63c-d9c13650ba53/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "A tile-matching puzzle with a number twist: pair what looks the same, or add two"
+        },
+        {
+          "rank": 76,
+          "name": "Cozy Repair™",
+          "publisher": "CONE LIMITED",
+          "category": "Games",
+          "app_id": "6832409156",
+          "url": "https://apps.apple.com/us/app/cozy-repair/id6832409156?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Got a broken gadget and a workbench with your name on it? Cozy Repair™ puts you "
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 54,
+          "name": "Mahjong 10: Make Ten",
+          "publisher": "Sofish Game",
+          "category": "Games",
+          "app_id": "6842303568",
+          "url": "https://apps.apple.com/us/app/mahjong-10-make-ten/id6842303568?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/d4/96/34d496c6-275e-94e9-a63c-d9c13650ba53/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "A tile-matching puzzle with a number twist: pair what looks the same, or add two"
+        },
+        {
+          "rank": 76,
+          "name": "Cozy Repair™",
+          "publisher": "CONE LIMITED",
+          "category": "Games",
+          "app_id": "6832409156",
+          "url": "https://apps.apple.com/us/app/cozy-repair/id6832409156?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Got a broken gadget and a workbench with your name on it? Cozy Repair™ puts you "
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 40,
+          "name": "胡胡乐-轻松牌局",
+          "publisher": "思宇 国",
+          "category": "游戏",
+          "app_id": "6851684314",
+          "url": "https://apps.apple.com/cn/app/%E8%83%A1%E8%83%A1%E4%B9%90-%E8%BD%BB%E6%9D%BE%E7%89%8C%E5%B1%80/id6851684314?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/5c/e2/025ce2c3-e88d-057f-78a6-e70337679b7d/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "在闲暇的时光里，有一套奇妙的小纸牌，藏着几种不一样的趣味玩法。不必紧张思考，挑选一种喜欢的方式，开启轻松的一局。\n弹胡胡，按住底牌向后拉动，松手之后卡牌反向弹出"
+        },
+        {
+          "rank": 87,
+          "name": "鸭有钱途",
+          "publisher": "思毅 佟",
+          "category": "游戏",
+          "app_id": "6848030686",
+          "url": "https://apps.apple.com/cn/app/%E9%B8%AD%E6%9C%89%E9%92%B1%E9%80%94/id6848030686?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/89/6e/7e896ea3-c8db-a8c4-9e7d-b3883b21b754/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "田园里有一只爱忙活的小鸭，正等着你来帮忙闯关\n\n菜园的蔬果散落在草丛之间，滑动小鸭推动果蔬归篮！\n可别大意，篱笆把小路切得弯弯绕绕，一不小心就会把果子卡进死角。"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 79,
+          "name": "洛克王国：世界",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6478654994",
+          "url": "https://apps.apple.com/cn/app/%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BD-%E4%B8%96%E7%95%8C/id6478654994?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/43/48/ff434842-cf40-176d-e475-9a3fc0d7487d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "《洛克王国：世界》是腾讯魔方工作室群自主研发的精灵大世界游戏。基于童年回忆“洛克王国”IP，集精灵收集对战、开放世界探索与自由轻松社交于一体，打造充满回忆与美好"
+        },
+        {
+          "rank": 88,
+          "name": "敲个锤子-关不住我",
+          "publisher": "光彬 牛",
+          "category": "游戏",
+          "app_id": "6739198146",
+          "url": "https://apps.apple.com/cn/app/%E6%95%B2%E4%B8%AA%E9%94%A4%E5%AD%90-%E5%85%B3%E4%B8%8D%E4%BD%8F%E6%88%91/id6739198146?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/2d/97/e12d972b-0c12-153e-309c-1969d8481b30/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+          "slogan": "游戏背景\n在一个寒冷的冬季，冰面覆盖了整个湖泊。你作为一名滑冰高手，受邀参加一场特殊的比赛。比赛的规则很简单：通过方向盘控制滑冰方向，用冰刀在冰面上切割出冰窟窿"
+        },
+        {
+          "rank": 100,
+          "name": "部落冲突：皇室战争（CR）",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1595603720",
+          "url": "https://apps.apple.com/cn/app/%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81-%E7%9A%87%E5%AE%A4%E6%88%98%E4%BA%89-cr/id1595603720?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/cd/25/84cd2581-085b-c6e8-3b77-ffb25e8a524d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "欢迎加入皇室竞技场！配置卡组，智取对手，体验实时对战！\n\n《部落冲突:皇室战争》是由风靡全球的手游《部落冲突》主创成员打造的又一力作。在这里，您可以看到您所钟爱"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 40,
+          "name": "胡胡乐-轻松牌局",
+          "publisher": "思宇 国",
+          "category": "游戏",
+          "app_id": "6851684314",
+          "url": "https://apps.apple.com/cn/app/%E8%83%A1%E8%83%A1%E4%B9%90-%E8%BD%BB%E6%9D%BE%E7%89%8C%E5%B1%80/id6851684314?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/5c/e2/025ce2c3-e88d-057f-78a6-e70337679b7d/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "在闲暇的时光里，有一套奇妙的小纸牌，藏着几种不一样的趣味玩法。不必紧张思考，挑选一种喜欢的方式，开启轻松的一局。\n弹胡胡，按住底牌向后拉动，松手之后卡牌反向弹出"
+        },
+        {
+          "rank": 87,
+          "name": "鸭有钱途",
+          "publisher": "思毅 佟",
+          "category": "游戏",
+          "app_id": "6848030686",
+          "url": "https://apps.apple.com/cn/app/%E9%B8%AD%E6%9C%89%E9%92%B1%E9%80%94/id6848030686?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/89/6e/7e896ea3-c8db-a8c4-9e7d-b3883b21b754/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "田园里有一只爱忙活的小鸭，正等着你来帮忙闯关\n\n菜园的蔬果散落在草丛之间，滑动小鸭推动果蔬归篮！\n可别大意，篱笆把小路切得弯弯绕绕，一不小心就会把果子卡进死角。"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 40,
+          "name": "胡胡乐-轻松牌局",
+          "publisher": "思宇 国",
+          "category": "游戏",
+          "app_id": "6851684314",
+          "url": "https://apps.apple.com/cn/app/%E8%83%A1%E8%83%A1%E4%B9%90-%E8%BD%BB%E6%9D%BE%E7%89%8C%E5%B1%80/id6851684314?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/5c/e2/025ce2c3-e88d-057f-78a6-e70337679b7d/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "在闲暇的时光里，有一套奇妙的小纸牌，藏着几种不一样的趣味玩法。不必紧张思考，挑选一种喜欢的方式，开启轻松的一局。\n弹胡胡，按住底牌向后拉动，松手之后卡牌反向弹出"
+        },
+        {
+          "rank": 87,
+          "name": "鸭有钱途",
+          "publisher": "思毅 佟",
+          "category": "游戏",
+          "app_id": "6848030686",
+          "url": "https://apps.apple.com/cn/app/%E9%B8%AD%E6%9C%89%E9%92%B1%E9%80%94/id6848030686?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/89/6e/7e896ea3-c8db-a8c4-9e7d-b3883b21b754/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "田园里有一只爱忙活的小鸭，正等着你来帮忙闯关\n\n菜园的蔬果散落在草丛之间，滑动小鸭推动果蔬归篮！\n可别大意，篱笆把小路切得弯弯绕绕，一不小心就会把果子卡进死角。"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 83,
+          "name": "コージーリペア：癒しの修理屋さん",
+          "publisher": "CONE LIMITED",
+          "category": "ゲーム",
+          "app_id": "6832409156",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B3%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%AA%E3%83%9A%E3%82%A2-%E7%99%92%E3%81%97%E3%81%AE%E4%BF%AE%E7%90%86%E5%B1%8B%E3%81%95%E3%82%93/id6832409156?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "壊れたガジェットと、あなたの名前が入った作業台はありますか？「Cozy Repair™」では、居心地のいい小さな修理ショップのカウンターに立てます。\n\nお客さん"
+        },
+        {
+          "rank": 89,
+          "name": "キノコ伝説：勇者と魔法のランプ",
+          "publisher": "Joy Net Games",
+          "category": "ゲーム",
+          "app_id": "6473767344",
+          "url": "https://apps.apple.com/jp/app/%E3%82%AD%E3%83%8E%E3%82%B3%E4%BC%9D%E8%AA%AC-%E5%8B%87%E8%80%85%E3%81%A8%E9%AD%94%E6%B3%95%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%97/id6473767344?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/f5/91/d8f5919e-6e19-de0a-dfab-c548c1e12671/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "DLで4000連ガチャGet！全世界で3000万ダウンロードを突破した超人気冒険RPG『キノコ伝説：勇者と魔法のランプ』、ついに日本上陸！\n\n100年前、キノコ"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 90,
+          "name": "パワプロアドベンチャーズ",
+          "publisher": "KONAMI",
+          "category": "ゲーム",
+          "app_id": "6742132674",
+          "url": "https://apps.apple.com/jp/app/%E3%83%91%E3%83%AF%E3%83%97%E3%83%AD%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6742132674?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/60/c3/0860c3a7-88ce-59ed-e5f2-07edbf394094/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "パワアドで理想の冒険者を育成しよう！\n\n『パワプロアドベンチャーズ』は、様々な学園(アカデミー)で冒険者を育成する学園育成シミュレーションゲームです。\n剣と魔法"
+        },
+        {
+          "rank": 91,
+          "name": "Bus Rush: パーキングゲーム",
+          "publisher": "Longwind Studio",
+          "category": "ゲーム",
+          "app_id": "6737542739",
+          "url": "https://apps.apple.com/jp/app/bus-rush-%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B2%E3%83%BC%E3%83%A0/id6737542739?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/1b/a2/b61ba292-40d0-b087-44c7-fbd1cc218779/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "カラフルな駐車チャレンジの世界へようこそ！「Car Escape：駐車場 パーキングジャム」で遊ぼう！超刺激的なゲームでは、さまざまな車と同じ色の乗客をマッチン"
+        },
+        {
+          "rank": 99,
+          "name": "Sort Streak: 色分けパズル",
+          "publisher": "Oakever Games",
+          "category": "ゲーム",
+          "app_id": "6812166638",
+          "url": "https://apps.apple.com/jp/app/sort-streak-%E8%89%B2%E5%88%86%E3%81%91%E3%83%91%E3%82%BA%E3%83%AB/id6812166638?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/44/93/b24493b2-5c6e-cf8f-34a6-99800eafbeab/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "SORT STREAK：色分けパズル\n\nカラフルな花を色分けし、同じ色を集めて並べる、達成感のあるパズルアドベンチャー。\n\nSort Streakは、シンプルな"
+        },
+        {
+          "rank": 100,
+          "name": "みんなで早押しクイズ",
+          "publisher": "Q ONE, Inc.",
+          "category": "ゲーム",
+          "app_id": "1044039663",
+          "url": "https://apps.apple.com/jp/app/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E6%97%A9%E6%8A%BC%E3%81%97%E3%82%AF%E3%82%A4%E3%82%BA/id1044039663?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/81/13/3981134d-aa15-5e38-0c0b-4251ab799484/AppIcon-2-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "オンライン対戦早押しクイズゲームアプリが登場！\nライバルと対戦してレート上位を目指そう！\n\n選べるモードは、ランダムマッチ・フリーマッチ(フレンド対戦)の2種類"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 83,
+          "name": "コージーリペア：癒しの修理屋さん",
+          "publisher": "CONE LIMITED",
+          "category": "ゲーム",
+          "app_id": "6832409156",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B3%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%AA%E3%83%9A%E3%82%A2-%E7%99%92%E3%81%97%E3%81%AE%E4%BF%AE%E7%90%86%E5%B1%8B%E3%81%95%E3%82%93/id6832409156?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "壊れたガジェットと、あなたの名前が入った作業台はありますか？「Cozy Repair™」では、居心地のいい小さな修理ショップのカウンターに立てます。\n\nお客さん"
+        },
+        {
+          "rank": 89,
+          "name": "キノコ伝説：勇者と魔法のランプ",
+          "publisher": "Joy Net Games",
+          "category": "ゲーム",
+          "app_id": "6473767344",
+          "url": "https://apps.apple.com/jp/app/%E3%82%AD%E3%83%8E%E3%82%B3%E4%BC%9D%E8%AA%AC-%E5%8B%87%E8%80%85%E3%81%A8%E9%AD%94%E6%B3%95%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%97/id6473767344?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/f5/91/d8f5919e-6e19-de0a-dfab-c548c1e12671/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "DLで4000連ガチャGet！全世界で3000万ダウンロードを突破した超人気冒険RPG『キノコ伝説：勇者と魔法のランプ』、ついに日本上陸！\n\n100年前、キノコ"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
