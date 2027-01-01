@@ -1,0 +1,3134 @@
+{
+  "scraped_at": "2027-01-01T10:01:11",
+  "period": "日榜",
+  "logged_in": true,
+  "top_n_target": 100,
+  "source": "https://rank.gravity-engine.com/#/",
+  "platforms": {
+    "wx": {
+      "label": "微信小游戏",
+      "boards": [
+        {
+          "label": "人气榜",
+          "rows": []
+        },
+        {
+          "label": "畅销榜",
+          "rows": []
+        },
+        {
+          "label": "畅玩榜",
+          "rows": []
+        }
+      ]
+    },
+    "douyin": {
+      "label": "抖音小游戏",
+      "boards": [],
+      "error": "tab switch failed"
+    },
+    "taptap": {
+      "label": "TapTap",
+      "boards": [
+        {
+          "label": "预约榜",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "明日方舟：终末地-1周年庆",
+              "category": "角色扮演"
+            },
+            {
+              "rank": 2,
+              "name": "千次初见",
+              "category": "角色扮演",
+              "subcategory": "古风、剧情、换装、恋爱、穿越"
+            },
+            {
+              "rank": 3,
+              "name": "他予回声",
+              "category": "偶像",
+              "subcategory": "女性向、二次元"
+            },
+            {
+              "rank": 4,
+              "name": "无限大",
+              "category": "开放世界",
+              "subcategory": "角色扮演、高自由度、都市、二次元、动作、高画质、3D"
+            },
+            {
+              "rank": 5,
+              "name": "七界梦谭",
+              "category": "角色扮演",
+              "subcategory": "修仙、高画质、MMORPG、开放世界、国风、3D"
+            },
+            {
+              "rank": 6,
+              "name": "赤潮：零纪元",
+              "category": "二次元",
+              "subcategory": "卡牌"
+            },
+            {
+              "rank": 7,
+              "name": "纵横修仙界",
+              "category": "修仙",
+              "subcategory": "养成、放置、多人联机、角色扮演、国风"
+            },
+            {
+              "rank": 8,
+              "name": "我的心愿农场",
+              "category": "经营",
+              "subcategory": "放置"
+            },
+            {
+              "rank": 9,
+              "name": "龙岛异兽起源",
+              "category": "生存",
+              "subcategory": "开放世界、冒险、恐龙"
+            },
+            {
+              "rank": 10,
+              "name": "应征入伍",
+              "category": "射击",
+              "subcategory": "FPS、竞技"
+            }
+          ]
+        }
+      ]
+    },
+    "ios": {
+      "label": "iOS",
+      "boards": [
+        {
+          "label": "美区免费榜",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Tidy Room!",
+              "publisher": "Circle Games",
+              "category": "Games",
+              "app_id": "6831317859",
+              "url": "https://apps.apple.com/us/app/tidy-room/id6831317859?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "A bedroom floor full of stray things. A kitchen counter lost under mugs. A study"
+            },
+            {
+              "rank": 2,
+              "name": "Meowdoku!",
+              "publisher": "Oakever Games",
+              "category": "Games",
+              "app_id": "6761760135",
+              "url": "https://apps.apple.com/us/app/meowdoku/id6761760135?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/1a/2f/cc1a2f64-b4d7-bfe8-3f32-eba771163c15/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "Looking for a game that soothes the soul but keeps your brain spinning? Welcome "
+            },
+            {
+              "rank": 3,
+              "name": "Vita Mahjong",
+              "publisher": "Vita Studio",
+              "category": "Games",
+              "app_id": "6468921495",
+              "url": "https://apps.apple.com/us/app/vita-mahjong/id6468921495?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/8d/70/0c8d705c-fe3d-cc29-3faa-22e408e4b5c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Vita Mahjong – Free Mahjong Solitaire & Brain Game for Seniors! \nRelax, Train Yo"
+            },
+            {
+              "rank": 4,
+              "name": "Roblox",
+              "publisher": "Roblox Corporation",
+              "category": "Games",
+              "app_id": "431946152",
+              "url": "https://apps.apple.com/us/app/roblox/id431946152?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/78/36/6b783672-cb80-8caa-54d7-2def83f5d14c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "ROBLOX – MILLIONS OF GAMES ACROSS EVERY GENRE. PLAY FREE.\n\nRoblox is home to eve"
+            },
+            {
+              "rank": 5,
+              "name": "Chess.com - Play and Learn",
+              "publisher": "Chess.com",
+              "category": "Games",
+              "app_id": "329218549",
+              "url": "https://apps.apple.com/us/app/chess-com-play-and-learn/id329218549?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/78/42/c3784262-0910-24b4-6889-3559bbedbdab/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+              "slogan": "Play chess lessons online with over 300 million players from around the world!\n\n"
+            },
+            {
+              "rank": 6,
+              "name": "Sort Streak: Color Puzzle",
+              "publisher": "Oakever Games",
+              "category": "Games",
+              "app_id": "6812166638",
+              "url": "https://apps.apple.com/us/app/sort-streak-color-puzzle/id6812166638?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/44/93/b24493b2-5c6e-cf8f-34a6-99800eafbeab/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "SORT STREAK: COLOR PUZZLE\n\nSort, match, and arrange colorful flowers in a satisf"
+            },
+            {
+              "rank": 7,
+              "name": "Block Out! - Color Sort Puzzle",
+              "publisher": "Grand Games A.Ş.",
+              "category": "Games",
+              "app_id": "6752672568",
+              "url": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/a7/0a/38a70aab-bd60-6591-3dd0-ef4034e3010f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Get ready for Block Out!, a block puzzle game where every level feels alive. Sli"
+            },
+            {
+              "rank": 8,
+              "name": "Magic Sort!",
+              "publisher": "Grand Games A.Ş.",
+              "category": "Games",
+              "app_id": "6499209744",
+              "url": "https://apps.apple.com/us/app/magic-sort/id6499209744?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a9/63/9da9638a-f4d7-f2e5-4f64-6b0ad4984d9a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Discover Magic Sort! Mix colors in a world where every splash of water is a step"
+            },
+            {
+              "rank": 9,
+              "name": "Charades Guess Game · Guessly",
+              "publisher": "smak apps",
+              "category": "Games",
+              "app_id": "6473058122",
+              "url": "https://apps.apple.com/us/app/charades-guess-game-guessly/id6473058122?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/9d/b7/ec9db724-6b62-5652-acbd-ca6aae4f7980/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Ready to turn ordinary hangouts into unforgettable moments? Meet Guessly — a cha"
+            },
+            {
+              "rank": 10,
+              "name": "Block Blast！",
+              "publisher": "Hungry Studio",
+              "category": "Games",
+              "app_id": "1617391485",
+              "url": "https://apps.apple.com/us/app/block-blast/id1617391485?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/01/a3/be01a347-4637-76da-4b8b-c2672f753380/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+              "slogan": "Block Blast: A Colorful Block Puzzle Adventure\n\nEnter the world of Block Blast, "
+            },
+            {
+              "rank": 11,
+              "name": "Imposter Game - Party Edition",
+              "publisher": "Sven Vucak",
+              "category": "Games",
+              "app_id": "6745120053",
+              "url": "https://apps.apple.com/us/app/imposter-game-party-edition/id6745120053?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/46/f4/6846f45a-611e-9ec4-d137-80e88f9b1b0f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "One of you is the imposter. Can the rest of you tell?\n\nImposter Game is a party "
+            },
+            {
+              "rank": 12,
+              "name": "Tidy House: Clean Room Sort",
+              "publisher": "Shycheese",
+              "category": "Games",
+              "app_id": "6829605223",
+              "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/b9/08/7fb90883-ba1c-6977-0adb-25dda9165546/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Is your desk a mess? Spend ten minutes tidying with your fingertips and regain t"
+            },
+            {
+              "rank": 13,
+              "name": "Magic Tiles 3™: Piano Game",
+              "publisher": "Amanotes Pte. Ltd.",
+              "category": "Games",
+              "app_id": "1443446174",
+              "url": "https://apps.apple.com/us/app/magic-tiles-3-piano-game/id1443446174?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/02/18/5b0218e5-8caa-f9c9-0d94-b9e9b92a4ad4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "How fun is it to capture the most precious moments of the year with a wink of rh"
+            },
+            {
+              "rank": 14,
+              "name": "Paper.io 2",
+              "publisher": "Voodoo",
+              "category": "Games",
+              "app_id": "1423046460",
+              "url": "https://apps.apple.com/us/app/paper-io-2/id1423046460?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/27/5e/a1275efb-3217-0fb4-d71a-0b1da66cdfeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Join millions of players in the world's most satisfying .io game! Move around th"
+            },
+            {
+              "rank": 15,
+              "name": "HITSTER",
+              "publisher": "Koninklijke Jumbo B.V",
+              "category": "Games",
+              "app_id": "1621483628",
+              "url": "https://apps.apple.com/us/app/hitster/id1621483628?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/21/1a/bd211ab8-d48f-e752-7ea4-5f262c53e52f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "YOU NEED THE HITSTER CARD GAME TO USE THIS APP.\n\n\nCreate an instant party with H"
+            },
+            {
+              "rank": 16,
+              "name": "Township",
+              "publisher": "Playrix",
+              "category": "Games",
+              "app_id": "638689075",
+              "url": "https://apps.apple.com/us/app/township/id638689075?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/20/7e/df207eb8-50ed-9c49-7e46-c35de6e3f1a6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "BUILD YOUR DREAM TOWN!\n\nWelcome to Township, a thrilling city-building and farmi"
+            },
+            {
+              "rank": 17,
+              "name": "Word Tiles - Relaxing Puzzle",
+              "publisher": "Agave Games",
+              "category": "Games",
+              "app_id": "6783815362",
+              "url": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/ab/7d/6cab7d88-2a17-060a-dce4-34bc5bdaa65c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Word Tiles is a relaxing word game designed for everyone!\n\nConnect the letter ti"
+            },
+            {
+              "rank": 18,
+              "name": "Sled Surfers",
+              "publisher": "Crazy Labs",
+              "category": "Games",
+              "app_id": "6744975195",
+              "url": "https://apps.apple.com/us/app/sled-surfers/id6744975195?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Sled Surfers is a fast-paced winter sledding game where you race down snowy slop"
+            },
+            {
+              "rank": 19,
+              "name": "Hexa Word!",
+              "publisher": "Agave Plus",
+              "category": "Games",
+              "app_id": "6820968108",
+              "url": "https://apps.apple.com/us/app/hexa-word/id6820968108?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Words don't have to run in straight lines.\n\nHexa Word puts the letters on a grid"
+            },
+            {
+              "rank": 20,
+              "name": "Bus Fever Party!",
+              "publisher": "Lumi Games",
+              "category": "Games",
+              "app_id": "6746743297",
+              "url": "https://apps.apple.com/us/app/bus-fever-party/id6746743297?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Bus Fever Party! is a 3D parking puzzle and passenger color-matching game. Untan"
+            },
+            {
+              "rank": 21,
+              "name": "Top Lords",
+              "publisher": "GAME SPARK PTE. LTD.",
+              "category": "Games",
+              "app_id": "6767834940",
+              "url": "https://apps.apple.com/us/app/top-lords/id6767834940?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/20/41/8b20416d-0866-0798-dfbd-de3954e9de41/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Rise to the Throne with just a Few Taps!\nDownload for Free and Jump Right in!\n\nT"
+            },
+            {
+              "rank": 22,
+              "name": "Charades - Family & Party Game",
+              "publisher": "Dmytro Cheverda",
+              "category": "Games",
+              "app_id": "1453837845",
+              "url": "https://apps.apple.com/us/app/charades-family-party-game/id1453837845?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/28/d7/3028d75d-697a-d9d3-e972-c9d4fe8e0626/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+              "slogan": "Bring everyone into the game. Charades - Family & Party Game is a word-guessing "
+            },
+            {
+              "rank": 23,
+              "name": "Base Demolish",
+              "publisher": "Voodoo",
+              "category": "Games",
+              "app_id": "6797715356",
+              "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/f1/68/46f16804-afe4-74dc-c083-20b0311ea4cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+            },
+            {
+              "rank": 24,
+              "name": "Mahjong Clash: Win Real Cash",
+              "publisher": "Aviagames Inc.",
+              "category": "Games",
+              "app_id": "6760530627",
+              "url": "https://apps.apple.com/us/app/mahjong-clash-win-real-cash/id6760530627?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/9b/4a/269b4ab6-f7ad-edef-41fb-d1d5654e46c0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Mahjong Clash – Play Mahjong & Compete for Real Cash\nMahjong Clash brings classi"
+            },
+            {
+              "rank": 25,
+              "name": "Shoot & Hide",
+              "publisher": "Crazy Labs",
+              "category": "Games",
+              "app_id": "6747033069",
+              "url": "https://apps.apple.com/us/app/shoot-hide/id6747033069?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Test your timing and reflexes in a fast, satisfying game of risk and precision. "
+            },
+            {
+              "rank": 26,
+              "name": "Fortnite",
+              "publisher": "Epic Games Inc.",
+              "category": "Games",
+              "app_id": "6483539426",
+              "url": "https://apps.apple.com/us/app/fortnite/id6483539426?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Play and battle with friends in Fortnite. Be the last player standing in Battle "
+            },
+            {
+              "rank": 27,
+              "name": "Hole It 3D",
+              "publisher": "SUPERSONIC STUDIOS LTD",
+              "category": "Games",
+              "app_id": "6740699102",
+              "url": "https://apps.apple.com/us/app/hole-it-3d/id6740699102?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/de/9b/28de9b5f-edd3-ad2d-ac57-3872c07570c8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
+            },
+            {
+              "rank": 28,
+              "name": "Pullz: TCG Pack Opening",
+              "publisher": "Delta Two Inc",
+              "category": "Games",
+              "app_id": "6768253096",
+              "url": "https://apps.apple.com/us/app/pullz-tcg-pack-opening/id6768253096?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/68/a4/2068a46b-cf36-45ec-cbea-5cc28f35cb7d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Pullz!\n\nOpen card packs, reveal real collectible cards, and choose wh"
+            },
+            {
+              "rank": 29,
+              "name": "Slice Away! - Physics Puzzle",
+              "publisher": "Pickcel Games",
+              "category": "Games",
+              "app_id": "6818054527",
+              "url": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/37/74/4637740c-76d0-9b4b-025d-461a4f58118a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "In Slice Away! - Physics Puzzle, swipe to cut objects and make the pieces fall i"
+            },
+            {
+              "rank": 30,
+              "name": "Light Wars AR: Paintball",
+              "publisher": "Sunbird Creative Labs LLC",
+              "category": "Games",
+              "app_id": "6850826004",
+              "url": "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/55/00/ac5500f2-e724-adfb-0143-f319624a933e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "For adults 18+. Light Wars AR: Paintball turns your phone into a paintball marke"
+            },
+            {
+              "rank": 31,
+              "name": "MONOPOLY GO!",
+              "publisher": "Scopely, Inc.",
+              "category": "Games",
+              "app_id": "1621328561",
+              "url": "https://apps.apple.com/us/app/monopoly-go/id1621328561?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/2b/62/a42b62a6-e3a5-4279-a627-2a5bf59b2f48/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Marvel Super Heroes and Villains are here! Inspired by Marvel Studios Avengers D"
+            },
+            {
+              "rank": 32,
+              "name": "Meta Horizon",
+              "publisher": "Meta Platforms, Inc.",
+              "category": "Games",
+              "app_id": "1366478176",
+              "url": "https://apps.apple.com/us/app/meta-horizon/id1366478176?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Discover Meta Horizon - where play, connection, and creativity come together.\n\nJ"
+            },
+            {
+              "rank": 33,
+              "name": "Colorever: Gem Art Puzzle",
+              "publisher": "Oakever Games",
+              "category": "Games",
+              "app_id": "6761757565",
+              "url": "https://apps.apple.com/us/app/colorever-gem-art-puzzle/id6761757565?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/ea/1f/0cea1f00-6a4d-4319-0ea9-0d4cc5826900/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Colorever: a relaxing gem sorting puzzle where every tap reveals sparkling pixel"
+            },
+            {
+              "rank": 34,
+              "name": "Foodstars: Merge & Cook",
+              "publisher": "Happibits",
+              "category": "Games",
+              "app_id": "6753862216",
+              "url": "https://apps.apple.com/us/app/foodstars-merge-cook/id6753862216?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/51/d6/9b51d6a9-f268-253d-0ea1-a35e3e0c2653/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Dream of becoming a Star Chef? Now’s your chance!\nEver imagined learning the sec"
+            },
+            {
+              "rank": 35,
+              "name": "Tidy Room Buster: Clean Puzzle",
+              "publisher": "UNICO STUDIO",
+              "category": "Games",
+              "app_id": "6835926109",
+              "url": "https://apps.apple.com/us/app/tidy-room-buster-clean-puzzle/id6835926109?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/09/9d/fd099d2d-1976-a427-50d5-0ba88e354674/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "A messy room. A mountain of objects. Where will you start?\n \n Welcome to Tidy Ro"
+            },
+            {
+              "rank": 36,
+              "name": "Mahjong Blast",
+              "publisher": "Nebula Studio",
+              "category": "Games",
+              "app_id": "6747492600",
+              "url": "https://apps.apple.com/us/app/mahjong-blast/id6747492600?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/b3/93/88b393de-e114-042a-2c88-c380b8ee3638/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "Mahjong Blast is the best free mahjong tiles puzzle game for seniors and adults "
+            },
+            {
+              "rank": 37,
+              "name": "Glow Fashion Idol",
+              "publisher": "Crazy Labs",
+              "category": "Games",
+              "app_id": "6446197181",
+              "url": "https://apps.apple.com/us/app/glow-fashion-idol/id6446197181?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/b7/75/11b77503-409e-a872-5d2e-80258a9ff5e3/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "Welcome to Glow Fashion Idol — a fashion makeover and dress-up game where every "
+            },
+            {
+              "rank": 38,
+              "name": "Among Us!",
+              "publisher": "InnerSloth LLC",
+              "category": "Games",
+              "app_id": "1351168404",
+              "url": "https://apps.apple.com/us/app/among-us/id1351168404?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/48/aa/2e48aacf-c312-dd8a-94f8-b772ed4d5a73/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "A game of teamwork and betrayal ...in space! Play online with 4-15 players as yo"
+            },
+            {
+              "rank": 39,
+              "name": "Royal Match",
+              "publisher": "Dream Games",
+              "category": "Games",
+              "app_id": "1482155847",
+              "url": "https://apps.apple.com/us/app/royal-match/id1482155847?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/c3/f7/89c3f737-d36b-105c-a5ac-a07291c5742d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "King Robert needs your help to restore Royal Castle’s former glory. Break the ob"
+            },
+            {
+              "rank": 40,
+              "name": "Subway Surfers",
+              "publisher": "Sybo Games ApS",
+              "category": "Games",
+              "app_id": "512939461",
+              "url": "https://apps.apple.com/us/app/subway-surfers/id512939461?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/bf/10/4cbf1024-3a28-cb55-3074-910201b14456/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "DASH as fast as you can!\nDODGE the oncoming trains!\n\nHelp Jake, Tricky & Fresh e"
+            },
+            {
+              "rank": 41,
+              "name": "I Am Cat: Vacation",
+              "publisher": "Estoty",
+              "category": "Games",
+              "app_id": "6838753465",
+              "url": "https://apps.apple.com/us/app/i-am-cat-vacation/id6838753465?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/02/0c/8a020cad-04ad-74d9-7baa-f6602be6d08b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Your favorite cat is back, and this time it's going on vacation! Get ready for a"
+            },
+            {
+              "rank": 42,
+              "name": "Gossip Harbor®: Merge & Story",
+              "publisher": "Microfun Limited",
+              "category": "Games",
+              "app_id": "1623318294",
+              "url": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/06/08/1d0608da-4fb9-898d-80b0-a2f205938f5c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Gossip Harbor \nFollow Quinn Castillo as her picture perfect life on B"
+            },
+            {
+              "rank": 43,
+              "name": "Tiny Ride",
+              "publisher": "Crazy Labs",
+              "category": "Games",
+              "app_id": "6775941016",
+              "url": "https://apps.apple.com/us/app/tiny-ride/id6775941016?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/12/7c/e5127c98-153b-4d0e-3554-121acca3fd08/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "Tiny Ride is a fun miniature car driving game where you launch a tiny RC car wit"
+            },
+            {
+              "rank": 44,
+              "name": "Mahjong Rumble: Win Real Cash",
+              "publisher": "Aviagames Inc.",
+              "category": "Games",
+              "app_id": "6760377931",
+              "url": "https://apps.apple.com/us/app/mahjong-rumble-win-real-cash/id6760377931?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/df/b0/8cdfb07d-1da8-6b34-785d-f28690647d38/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Mahjong Rumble - Match Tiles, Challenge Players, Win Real Cash\n\nWelcome to Mahjo"
+            },
+            {
+              "rank": 45,
+              "name": "Royal Kingdom",
+              "publisher": "Dream Games",
+              "category": "Games",
+              "app_id": "1606549505",
+              "url": "https://apps.apple.com/us/app/royal-kingdom/id1606549505?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/2b/7a/e52b7ae1-854a-b74f-5cb6-e71f03d8ad1c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "From the creators of Royal Match comes a brand new match 3 puzzle adventure in R"
+            },
+            {
+              "rank": 46,
+              "name": "Food Hunt: Pixel Puzzle",
+              "publisher": "FUNFINITY PTE. LTD",
+              "category": "Games",
+              "app_id": "6769314786",
+              "url": "https://apps.apple.com/us/app/food-hunt-pixel-puzzle/id6769314786?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/a8/c7/59a8c7c4-87b8-8bfd-1283-ae87d3e39ebe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Every level is a pixel art masterpiece. Your ants will devour it - one color at "
+            },
+            {
+              "rank": 47,
+              "name": "Manhunt: Hide and Seek",
+              "publisher": "Integrated Reality Labs Inc.",
+              "category": "Games",
+              "app_id": "6560107504",
+              "url": "https://apps.apple.com/us/app/manhunt-hide-and-seek/id6560107504?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/59/ed/8659ed54-5e4b-ebef-54bd-0c8654cc769c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Play Manhunt and Hide & Seek anywhere in the world. With extensive location find"
+            },
+            {
+              "rank": 48,
+              "name": "Yarn Loop: Knit Puzzle",
+              "publisher": "Combo Games",
+              "category": "Games",
+              "app_id": "6755183085",
+              "url": "https://apps.apple.com/us/app/yarn-loop-knit-puzzle/id6755183085?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/3a/86/1d3a8605-27f2-1c9d-7998-43fb304d7a4d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Yarn Loop is a relaxing and satisfying puzzle game featuring colorful yarn bobbi"
+            },
+            {
+              "rank": 49,
+              "name": "Word Search Explorer®",
+              "publisher": "PlaySimple Games Pte Ltd",
+              "category": "Games",
+              "app_id": "1602508478",
+              "url": "https://apps.apple.com/us/app/word-search-explorer/id1602508478?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c9/f7/2cc9f74f-87ad-e5d3-5bd9-fa8d0a07f01e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "With Word Search Explorer embark on a wondrous quest of adventure and wisdom, wh"
+            },
+            {
+              "rank": 50,
+              "name": "Amaze GO!™",
+              "publisher": "Oakever Games",
+              "category": "Games",
+              "app_id": "6758326278",
+              "url": "https://apps.apple.com/us/app/amaze-go/id6758326278?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/1b/9b/ad1b9b85-dd11-8c89-9330-c8f720f91bbb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Amaze GO! A clean arrow puzzle game built to calm a busy mind. Every "
+            },
+            {
+              "rank": 51,
+              "name": "Sand Blocks: Drop Puzzle",
+              "publisher": "Rollic Games",
+              "category": "Games",
+              "app_id": "6757140488",
+              "url": "https://apps.apple.com/us/app/sand-blocks-drop-puzzle/id6757140488?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/f6/27/e4f627dd-4d60-9c04-d39a-792c61fcb607/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Pull the sand. Fill the pits. Clear the board.\n\nDive into a satisfying puzzle ex"
+            },
+            {
+              "rank": 52,
+              "name": "Spin The Wheel - GK Random",
+              "publisher": "Godlikeaid",
+              "category": "Games",
+              "app_id": "6749498589",
+              "url": "https://apps.apple.com/us/app/spin-the-wheel-gk-random/id6749498589?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/97/42/f5974253-13fa-a976-ea52-9ff8d51d28ef/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "Spin the Wheel - Wheel Spinner helps you make random selections in these ways:\n-"
+            },
+            {
+              "rank": 53,
+              "name": "Wavelength",
+              "publisher": "Palm Court LLC",
+              "category": "Games",
+              "app_id": "1512834505",
+              "url": "https://apps.apple.com/us/app/wavelength/id1512834505?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/4d/42/be4d4298-6b0a-3503-8b79-28491c8ac333/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Hot or cold. Soft or hard. Wizard or…not a wizard? Work together to decide where"
+            },
+            {
+              "rank": 54,
+              "name": "Cube Smash - Puzzle Game",
+              "publisher": "Combo Games",
+              "category": "Games",
+              "app_id": "6786206777",
+              "url": "https://apps.apple.com/us/app/cube-smash-puzzle-game/id6786206777?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/56/97/f25697b5-23b7-6ead-9eee-dab0ce7ffa24/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Cube Smash is a satisfying 3D puzzle game where every tap removes matching cubes"
+            },
+            {
+              "rank": 55,
+              "name": "Find The Cat 2 - Spot It!",
+              "publisher": "Agave Games",
+              "category": "Games",
+              "app_id": "6758662578",
+              "url": "https://apps.apple.com/us/app/find-the-cat-2-spot-it/id6758662578?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/d5/48/5ed5488b-6914-58e6-f31d-80319bfc7761/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to a brand-new adventure in the Find The Cat series. Get ready for a col"
+            },
+            {
+              "rank": 56,
+              "name": "Tang Luck: Casino Slots",
+              "publisher": "SpinShift Limited",
+              "category": "Games",
+              "app_id": "6746437378",
+              "url": "https://apps.apple.com/us/app/tang-luck-casino-slots/id6746437378?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/a3/43/cea34370-ac77-4488-8905-0eb58b3ce19d/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Tang Luck: Casino Slots – the Premium Online Casino for Real Money, w"
+            },
+            {
+              "rank": 57,
+              "name": "Time Surfer Evolution",
+              "publisher": "Crazy Labs",
+              "category": "Games",
+              "app_id": "6757154702",
+              "url": "https://apps.apple.com/us/app/time-surfer-evolution/id6757154702?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/c7/6f/4dc76f6d-895c-93e8-81ed-ebd752f556cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Time Surfer Evolution is a fast-paced idle physics game set in a thrilling Juras"
+            },
+            {
+              "rank": 58,
+              "name": "Hollywood Merge",
+              "publisher": "VoyagerOne",
+              "category": "Games",
+              "app_id": "6755455500",
+              "url": "https://apps.apple.com/us/app/hollywood-merge/id6755455500?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/c9/77/78c977e1-a555-5c81-56e0-7297f10e851c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Breaking News: You are a Hollywood Heiress! \r\nJust yesterday, you were strugglin"
+            },
+            {
+              "rank": 59,
+              "name": "82-0.com™",
+              "publisher": "Vaulty Studios Inc.",
+              "category": "Games",
+              "app_id": "6780195090",
+              "url": "https://apps.apple.com/us/app/82-0-com/id6780195090?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/40/b3/5240b31c-b2cd-981e-d792-84b766181b74/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Can you build the perfect lineup and go 82-0?\n\n82-0 is the viral basketball rost"
+            },
+            {
+              "rank": 60,
+              "name": "Maze Out! - Tap Puzzle",
+              "publisher": "Grand Games A.Ş.",
+              "category": "Games",
+              "app_id": "6762192889",
+              "url": "https://apps.apple.com/us/app/maze-out-tap-puzzle/id6762192889?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/cf/fe/cacffe0e-7918-22c3-a4ae-ea326c342e40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Maze Out!\n\nA satisfying arrow puzzle escape that makes every challeng"
+            },
+            {
+              "rank": 61,
+              "name": "Police Chief",
+              "publisher": "VoyagerOne",
+              "category": "Games",
+              "app_id": "6757350661",
+              "url": "https://apps.apple.com/us/app/police-chief/id6757350661?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/4d/5a/534d5afd-d3f5-6ed9-faee-1c5c01a7f759/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+              "slogan": "The world is shrouded in crime. Cities teem with gangs, smuggling rings, and ass"
+            },
+            {
+              "rank": 62,
+              "name": "Bus Crowd - Traffic Jam",
+              "publisher": "Hyper Surfer Games",
+              "category": "Games",
+              "app_id": "6754059516",
+              "url": "https://apps.apple.com/us/app/bus-crowd-traffic-jam/id6754059516?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/75/ea/3275ea28-694d-04bc-f682-746f28e9653d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Bus Crowd, a colorful bus puzzle game built around traffic jam strate"
+            },
+            {
+              "rank": 63,
+              "name": "8 Ball Pool™",
+              "publisher": "Miniclip.com",
+              "category": "Games",
+              "app_id": "543186831",
+              "url": "https://apps.apple.com/us/app/8-ball-pool/id543186831?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/8f/ec/fa8fec19-3556-8f90-eb74-9f02b3b92215/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Do you want to play in the world of pool games? 8 Ball Pool is an addictive chal"
+            },
+            {
+              "rank": 64,
+              "name": "Warline: Sniper Squad",
+              "publisher": "Powerfantasy",
+              "category": "Games",
+              "app_id": "6742809194",
+              "url": "https://apps.apple.com/us/app/warline-sniper-squad/id6742809194?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/f9/88/c3f98860-71f7-7130-8025-d0c64cea71b5/AppIcon-Global-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Take the Shot, Win the War.\n\nFight on the front line as an elite sniper while co"
+            },
+            {
+              "rank": 65,
+              "name": "Pixel Flow!",
+              "publisher": "Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi",
+              "category": "Games",
+              "app_id": "6751056652",
+              "url": "https://apps.apple.com/us/app/pixel-flow/id6751056652?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/a5/7e/06a57e84-7d53-84d3-4a6d-4c33962986a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Conveyor’s ready, pigs are on standby. Tap to send a pig onto the conveyor so it"
+            },
+            {
+              "rank": 66,
+              "name": "Bus Traffic Fever!",
+              "publisher": "GOODROID,Inc.",
+              "category": "Games",
+              "app_id": "6759763476",
+              "url": "https://apps.apple.com/us/app/bus-traffic-fever/id6759763476?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/4a/69/474a6946-bc13-2241-b87c-4e7dc52753e6/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "Do you love solving challenging yet satisfying puzzles?\nStep into the world of B"
+            },
+            {
+              "rank": 67,
+              "name": "All Dubs: 17-0™",
+              "publisher": "Vaulty Studios Inc.",
+              "category": "Games",
+              "app_id": "6797929772",
+              "url": "https://apps.apple.com/us/app/all-dubs-17-0/id6797929772?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/29/4c/14294c87-d2e9-6243-f6d9-f4ecaa6da338/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Can you build the perfect team and finish the season undefeated? \n\nALL DUBS is t"
+            },
+            {
+              "rank": 68,
+              "name": "Imposter Game — Fakeit",
+              "publisher": "smak apps",
+              "category": "Games",
+              "app_id": "6749012623",
+              "url": "https://apps.apple.com/us/app/imposter-game-fakeit/id6749012623?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/0b/14/290b14e8-b94e-30be-3b19-54ded7c4d0e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Who’s faking among your friends? Fakeit is a fast-paced imposter game built arou"
+            },
+            {
+              "rank": 69,
+              "name": "CrownCoins Casino",
+              "publisher": "Sunflower",
+              "category": "Games",
+              "app_id": "6450413462",
+              "url": "https://apps.apple.com/us/app/crowncoins-casino/id6450413462?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/2c/1e/092c1e8b-3dbe-4fda-90ae-aca57317f597/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "CROWN COINS CASINO. America loves it. You will too! \nPLAY. WIN. REDEEM. REPEAT. "
+            },
+            {
+              "rank": 70,
+              "name": "Sudoku.com - Number Games",
+              "publisher": "Easybrain Ltd",
+              "category": "Games",
+              "app_id": "1193508329",
+              "url": "https://apps.apple.com/us/app/sudoku-com-number-games/id1193508329?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/7c/4e/1d7c4e8f-37a3-a9ec-0545-5218738c34c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Have fun and train your brain with one of the most downloaded sudoku apps in the"
+            },
+            {
+              "rank": 71,
+              "name": "Triumph Arcade",
+              "publisher": "Triumph Arcade",
+              "category": "Games",
+              "app_id": "1608987929",
+              "url": "https://apps.apple.com/us/app/triumph-arcade/id1608987929?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/32/e3/0032e3de-7839-fd46-9ca8-395261ee7057/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+              "slogan": "Play Games. Win Cash. Challenge Real Players.\n\nDive into 18+ exciting skill-base"
+            },
+            {
+              "rank": 72,
+              "name": "Call of Duty®: Mobile",
+              "publisher": "Activision Publishing, Inc.",
+              "category": "Games",
+              "app_id": "1287282214",
+              "url": "https://apps.apple.com/us/app/call-of-duty-mobile/id1287282214?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/4c/30/2d4c300d-738d-a754-60aa-5e75e22f1e1a/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+              "slogan": "Call of Duty®: Mobile FPS is the definitive online multiplayer FPS shooter and b"
+            },
+            {
+              "rank": 73,
+              "name": "Disney Solitaire",
+              "publisher": "SuperPlay",
+              "category": "Games",
+              "app_id": "6475757306",
+              "url": "https://apps.apple.com/us/app/disney-solitaire/id6475757306?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/57/c9/9257c976-0bf2-f0f6-cf71-b7895f12fa87/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Disney Solitaire, the ultimate card game that transforms classic trip"
+            },
+            {
+              "rank": 74,
+              "name": "Yarn Sort Craze!",
+              "publisher": "Brave HK Limited",
+              "category": "Games",
+              "app_id": "6838203800",
+              "url": "https://apps.apple.com/us/app/yarn-sort-craze/id6838203800?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/60/5f/9d605f28-f2c7-daff-5a6b-0c3ab6a1a2b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Yarn Sort Puzzle! is a satisfying yarn puzzle where every level hides a colorful"
+            },
+            {
+              "rank": 75,
+              "name": "Brawl Stars",
+              "publisher": "Supercell",
+              "category": "Games",
+              "app_id": "1229016807",
+              "url": "https://apps.apple.com/us/app/brawl-stars/id1229016807?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Fast paced 3v3 & 5v5 MOBA and Battle Royale made for mobile! Play online with fr"
+            },
+            {
+              "rank": 76,
+              "name": "Solitaire Cash: Win Real Money",
+              "publisher": "Papaya Gaming",
+              "category": "Games",
+              "app_id": "1446254576",
+              "url": "https://apps.apple.com/us/app/solitaire-cash-win-real-money/id1446254576?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/de/f2/1bdef286-788c-3960-adef-cdc79ba544df/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Forget the ordinary games. Here you play for something bigger, where winning the"
+            },
+            {
+              "rank": 77,
+              "name": "Merge Bubbles - Word Game",
+              "publisher": "Cheer Games",
+              "category": "Games",
+              "app_id": "6766297786",
+              "url": "https://apps.apple.com/us/app/merge-bubbles-word-game/id6766297786?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/3f/d5/b53fd5f6-19f1-7e91-857d-bc16dd20e5e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Merge Bubbles is a fresh and satisfying word puzzle game combining word associat"
+            },
+            {
+              "rank": 78,
+              "name": "Kingshot",
+              "publisher": "Century Games Pte. Ltd.",
+              "category": "Games",
+              "app_id": "6739554056",
+              "url": "https://apps.apple.com/us/app/kingshot/id6739554056?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/80/53/748053e5-44ce-e158-4b4e-c00365704325/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Kingshot is an innovative idle medieval survival game that combines strategic ga"
+            },
+            {
+              "rank": 79,
+              "name": "Gardenscapes",
+              "publisher": "Playrix",
+              "category": "Games",
+              "app_id": "1105855019",
+              "url": "https://apps.apple.com/us/app/gardenscapes/id1105855019?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/49/68/7d496824-4c7f-1a12-2c0a-cfdc0324ce22/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Gardenscapes, the first game from the Playrix Scapes™ series! Make ma"
+            },
+            {
+              "rank": 80,
+              "name": "Woodoku Blast: Block Puzzle",
+              "publisher": "Tripledot Studios",
+              "category": "Games",
+              "app_id": "6608975929",
+              "url": "https://apps.apple.com/us/app/woodoku-blast-block-puzzle/id6608975929?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/11/62/781162c2-bfe8-0e07-8861-8b9afd0a342b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Woodoku Blast: The Mesmerizing Colorful Block Puzzle Game!\nPrepare yo"
+            },
+            {
+              "rank": 81,
+              "name": "GOGO! Blast",
+              "publisher": "Nebula Studio",
+              "category": "Games",
+              "app_id": "6776522053",
+              "url": "https://apps.apple.com/us/app/gogo-blast/id6776522053?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/a3/1d/05a31d7b-b302-667c-3d97-bee0cdf9213b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "GOGO! Blast is a satisfying arrow puzzle game where you tap arrows in the correc"
+            },
+            {
+              "rank": 82,
+              "name": "Cozy Repair™",
+              "publisher": "CONE LIMITED",
+              "category": "Games",
+              "app_id": "6832409156",
+              "url": "https://apps.apple.com/us/app/cozy-repair/id6832409156?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Got a broken gadget and a workbench with your name on it? Cozy Repair™ puts you "
+            },
+            {
+              "rank": 83,
+              "name": "Exposed - Who's Most Likely To",
+              "publisher": "vysgames",
+              "category": "Games",
+              "app_id": "1553777064",
+              "url": "https://apps.apple.com/us/app/exposed-whos-most-likely-to/id1553777064?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/05/d0/1e05d00a-12b8-03fb-11fc-457c119243ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Exposed is the party game that finds out who in your group is the most likely to"
+            },
+            {
+              "rank": 84,
+              "name": "Rotate Rings",
+              "publisher": "Nebula Studio",
+              "category": "Games",
+              "app_id": "6793924927",
+              "url": "https://apps.apple.com/us/app/rotate-rings/id6793924927?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/96/9b/45969b3a-1baa-8668-1a6e-2c7dda5a4d71/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "Spin, align, and unlock! Welcome to Rotate Rings — an addictive offline logic pu"
+            },
+            {
+              "rank": 85,
+              "name": "Block Blast Lite",
+              "publisher": "Hungry Studio",
+              "category": "Games",
+              "app_id": "6839875988",
+              "url": "https://apps.apple.com/us/app/block-blast-lite/id6839875988?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/80/95/8480954d-f7e2-246f-dd37-046bc5a2eca9/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/100x100bb.png",
+              "slogan": "The Original Block Blast, Now Lighter.\n\nBlock Blast Lite is the official lightwe"
+            },
+            {
+              "rank": 86,
+              "name": "NYT Games: Wordle & Crossword",
+              "publisher": "The New York Times Company",
+              "category": "Games",
+              "app_id": "307569751",
+              "url": "https://apps.apple.com/us/app/nyt-games-wordle-crossword/id307569751?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/b3/dc/70b3dcd8-bb47-7040-2ce1-3c5dd055d00e/Release-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+              "slogan": "New York Times Games is the essential app for anyone who loves word, logic and n"
+            },
+            {
+              "rank": 87,
+              "name": "Smash Fest!",
+              "publisher": "Flow Games Bilisim Yazilim ve Pazarlama Anonim Sirketi",
+              "category": "Games",
+              "app_id": "6748084174",
+              "url": "https://apps.apple.com/us/app/smash-fest/id6748084174?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/9e/41/f19e41e0-0e7e-4265-0b33-adb39c516e88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Smash Fest!\nGet ready for the most explosive festival in town! Step i"
+            },
+            {
+              "rank": 88,
+              "name": "Hole.io - Original Hole Game",
+              "publisher": "Voodoo",
+              "category": "Games",
+              "app_id": "1389111413",
+              "url": "https://apps.apple.com/us/app/hole-io-original-hole-game/id1389111413?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/d7/35/84d73535-6449-8f3b-182b-f539019be6f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Hole.io, the wildly satisfying eat-the-world game played by millions!"
+            },
+            {
+              "rank": 89,
+              "name": "Cider Casino - Real Money",
+              "publisher": "Mystic Mirror Studio Limited",
+              "category": "Games",
+              "app_id": "6744304405",
+              "url": "https://apps.apple.com/us/app/cider-casino-real-money/id6744304405?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/8f/19/8d8f1924-b603-b754-055f-34d0cf107341/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Cider Casino!\nReady for an exciting real money slots experience right"
+            },
+            {
+              "rank": 90,
+              "name": "2 Player Games : Offline Games",
+              "publisher": "Moreno Maio",
+              "category": "Games",
+              "app_id": "1465731199",
+              "url": "https://apps.apple.com/us/app/2-player-games-offline-games/id1465731199?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/50/93/db509388-c1fd-e0e9-1b8e-ad6814dd90d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "If you want to play with your friend on the same device, this is the right game!"
+            },
+            {
+              "rank": 91,
+              "name": "Whiteout Survival",
+              "publisher": "Century Games Pte. Ltd.",
+              "category": "Games",
+              "app_id": "6443575749",
+              "url": "https://apps.apple.com/us/app/whiteout-survival/id6443575749?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/13/0c/b9130c65-b9a4-c9e3-539f-c2a2e0cc70ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "The world's original winter-themed mobile game! Over 600M players!\n\nThe blizzard"
+            },
+            {
+              "rank": 92,
+              "name": "Clash Royale",
+              "publisher": "Supercell",
+              "category": "Games",
+              "app_id": "1053012308",
+              "url": "https://apps.apple.com/us/app/clash-royale/id1053012308?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/e2/e1/e5e2e193-18fb-db1b-8004-31b741ea1fc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Enter the Arena! Build your Battle Deck and outsmart the enemy in fast real-time"
+            },
+            {
+              "rank": 93,
+              "name": "Tasty Travels: Merge Game",
+              "publisher": "Century Games Pte. Ltd.",
+              "category": "Games",
+              "app_id": "6471045672",
+              "url": "https://apps.apple.com/us/app/tasty-travels-merge-game/id6471045672?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/b7/16/bfb7166e-1a70-fe5e-f6a5-9d58ec884c33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Embark on a culinary journey in Tasty Travels: Merge Game, where your passion fo"
+            },
+            {
+              "rank": 94,
+              "name": "Weekend Games",
+              "publisher": "Volley Inc.",
+              "category": "Games",
+              "app_id": "1345558380",
+              "url": "https://apps.apple.com/us/app/weekend-games/id1345558380?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/d6/bf/d8d6bf00-ff70-0a8c-0d13-fbacb527372a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "Game Night, Every Night. Leading creator of TV games. \nWeekend turns your smart "
+            },
+            {
+              "rank": 95,
+              "name": "Just a Rock",
+              "publisher": "Heseri Games Inc",
+              "category": "Games",
+              "app_id": "6810886970",
+              "url": "https://apps.apple.com/us/app/just-a-rock/id6810886970?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/a5/35/11a53592-5424-336d-5478-90b1c87236ea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Grow a bigger rock with every run. Slingshot it downhill, smash everything in yo"
+            },
+            {
+              "rank": 96,
+              "name": "Royal Smash! - Physics Puzzle",
+              "publisher": "Cypher Games",
+              "category": "Games",
+              "app_id": "6780891673",
+              "url": "https://apps.apple.com/us/app/royal-smash-physics-puzzle/id6780891673?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/61/0c/bd610c1e-d8a6-e7ab-25af-dd5d56ed82ce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Royal Smash, the ultimate physics puzzle game! It takes seconds to le"
+            },
+            {
+              "rank": 97,
+              "name": "Packz",
+              "publisher": "Packz",
+              "category": "Games",
+              "app_id": "6755495631",
+              "url": "https://apps.apple.com/us/app/packz/id6755495631?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/7a/a1/4a7aa1e5-2b35-dcd3-f4c5-352db4194b67/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/100x100bb.png",
+              "slogan": "Open Packs. Get Cards. Ship or Cash Out Instantly.\n\nPacks can hold cards worth u"
+            },
+            {
+              "rank": 98,
+              "name": "UNO!™",
+              "publisher": "Mattel Game Studios HK Limited",
+              "category": "Games",
+              "app_id": "1344700142",
+              "url": "https://apps.apple.com/us/app/uno/id1344700142?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/e2/c4/1fe2c41e-d86f-81a6-6559-c7a54f786ff6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "UNO!™ is now mobile! Take the classic card game from the kitchen table anywhere!"
+            },
+            {
+              "rank": 99,
+              "name": "Candy Crush Saga",
+              "publisher": "King",
+              "category": "Games",
+              "app_id": "553834731",
+              "url": "https://apps.apple.com/us/app/candy-crush-saga/id553834731?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/52/76/7652761b-c6e0-26f6-fde5-6e1b05f54929/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Explore a world full of delicious match-3 puzzles and endless fun! Blast through"
+            },
+            {
+              "rank": 100,
+              "name": "Arrows – Puzzle Escape",
+              "publisher": "Lessmore GmbH",
+              "category": "Games",
+              "app_id": "6748397500",
+              "url": "https://apps.apple.com/us/app/arrows-puzzle-escape/id6748397500?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/cc/73/05cc7384-4a21-2e9b-db73-4b3ab1ec5085/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Arrows – Puzzle Escape, a minimalist puzzle game that challenges your"
+            }
+          ]
+        },
+        {
+          "label": "国区免费榜",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "愤怒的小鸟：经典归来",
+              "publisher": "Chengdu Kingsoft Shiyou Zhuoli Technology Co., Ltd.",
+              "category": "游戏",
+              "app_id": "6780719132",
+              "url": "https://apps.apple.com/cn/app/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F-%E7%BB%8F%E5%85%B8%E5%BD%92%E6%9D%A5/id6780719132?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/5e/9a/365e9ae1-6103-a253-cc11-75751787222a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟2》的重续新篇，即将重回中国市场！\n\n游戏由Rovio官方原班团队打造，中国大陆地区由金山世游代理发行，"
+            },
+            {
+              "rank": 2,
+              "name": "王者荣耀",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "989673964",
+              "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/id989673964?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/df/10/addf1026-8fc7-29f1-f50f-625913fdc85d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "王者荣耀：5v5团队公平竞技游戏\r\n【游戏介绍】\r\n《王者荣耀》是腾讯第一5V5团队公平竞技手游，国民MOBA手游大作！5V5王者峡谷、公平对战，还原MOBA经"
+            },
+            {
+              "rank": 3,
+              "name": "漫画群星：大集结",
+              "publisher": "Shanghai Wapu Network Technology Co,. Ltd.",
+              "category": "游戏",
+              "app_id": "6746104931",
+              "url": "https://apps.apple.com/cn/app/%E6%BC%AB%E7%94%BB%E7%BE%A4%E6%98%9F-%E5%A4%A7%E9%9B%86%E7%BB%93/id6746104931?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/26/b8/4d26b8de-b63c-b2a9-bb8f-686942a30168/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《周刊少年JUMP》正版授权全明星休闲乱斗宇宙来了！集英社正版授权，龙珠、航海王、猎人、火影忍者、境界、鬼灭之刃、咒术回战、不死不幸、物理魔法使马修九大IP多番"
+            },
+            {
+              "rank": 4,
+              "name": "和平精英",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1321803705",
+              "url": "https://apps.apple.com/cn/app/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1/id1321803705?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
+              "slogan": "【游戏介绍】\n《和平精英》是腾讯光子工作室群自研打造的战术竞技手游。虚幻引擎4研发，次世代完美画质，极致视听感受；超大实景地图，打造指尖战场，全方面自由施展战术"
+            },
+            {
+              "rank": 5,
+              "name": "房东模拟器",
+              "publisher": "Shimmer Games Co., Ltd.",
+              "category": "游戏",
+              "app_id": "6443746197",
+              "url": "https://apps.apple.com/cn/app/%E6%88%BF%E4%B8%9C%E6%A8%A1%E6%8B%9F%E5%99%A8/id6443746197?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/1d/37/601d37c5-fe41-33af-40cf-36d3ef880d94/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "终于不用交房租了！回到海滨小镇，继承家业，开启每天收租、开店、装修的悠闲房东生活！\n《房东模拟器》是一款集模拟经营、放置收租、租客养成与自由装修于一体的休闲治愈"
+            },
+            {
+              "rank": 6,
+              "name": "三角洲行动",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1642894547",
+              "url": "https://apps.apple.com/cn/app/%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8/id1642894547?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/1d/af/621dafcb-fc87-4c2a-0f78-e2a89843e08d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《三角洲行动》是一款由琳琅天上团队研发运营的新一代战术射击品质标杆游戏。PC及移动端版本在9月正式上线！未来将继续登录主机平台。拥有25年历史的经典射击鼻祖再次"
+            },
+            {
+              "rank": 7,
+              "name": "蛋仔派对",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "1544884479",
+              "url": "https://apps.apple.com/cn/app/%E8%9B%8B%E4%BB%94%E6%B4%BE%E5%AF%B9/id1544884479?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/66/47/e466470d-98d8-e490-26ae-7717adbe413a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "欢迎光临蛋仔岛！《蛋仔派对》是一款拥有5亿玩家的国民原创乐园游戏。在这里，你将化身Q萌的蛋仔，在盲盒机背后的神秘世界——蛋仔岛，展开一段奇妙的闯关之旅。游戏内含"
+            },
+            {
+              "rank": 8,
+              "name": "异人之下",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "6754126913",
+              "url": "https://apps.apple.com/cn/app/%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B/id6754126913?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": ">>纯粹极致的3D格斗竞技体验\n>>以武术道法与民间术数为根源的招式技能\n>>沉浸式的剧情体验、全网独家的角色故事\n\n《异人之下》游戏是由腾讯魔方工作室群研发的"
+            },
+            {
+              "rank": 9,
+              "name": "无畏契约：源能行动",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "6535673811",
+              "url": "https://apps.apple.com/cn/app/%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6-%E6%BA%90%E8%83%BD%E8%A1%8C%E5%8A%A8/id6535673811?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《无畏契约：源能行动》，即“无畏契约手游”，是全球流行的潮流射击竞技网游《无畏契约》的唯一正版移动射击手游。产品还原端游经典英雄技能与射击体验，风格潮流前卫，游"
+            },
+            {
+              "rank": 10,
+              "name": "开心消消乐",
+              "publisher": "乐元素",
+              "category": "游戏",
+              "app_id": "791532221",
+              "url": "https://apps.apple.com/cn/app/%E5%BC%80%E5%BF%83%E6%B6%88%E6%B6%88%E4%B9%90/id791532221?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/c2/cb/c0c2cba6-8993-72d3-c76c-806b131e9cee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "《开心消消乐》，以三消游戏的方式，让国民连接在一起！2025年，8亿玩家的共同选择！\n\n【App Store下载量名列前茅，多次精选推荐】\n全民级三消游戏《开心"
+            },
+            {
+              "rank": 11,
+              "name": "我的世界：移动版",
+              "publisher": "网易移动游戏(MC)",
+              "category": "游戏",
+              "app_id": "1243986797",
+              "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C-%E7%A7%BB%E5%8A%A8%E7%89%88/id1243986797?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/c1/c6/ecc1c6e1-da06-172b-593f-3fffb9f3efcb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《我的世界》– 群骑纷争\n\n【游戏介绍】 \n《我的世界》（Minecraft）是一款风靡全球的3D沙盒游戏，由网易游戏代理运营的中国版手游，现在已开放官方正版的"
+            },
+            {
+              "rank": 12,
+              "name": "胡胡乐-轻松牌局",
+              "publisher": "思宇 国",
+              "category": "游戏",
+              "app_id": "6851684314",
+              "url": "https://apps.apple.com/cn/app/%E8%83%A1%E8%83%A1%E4%B9%90-%E8%BD%BB%E6%9D%BE%E7%89%8C%E5%B1%80/id6851684314?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/5c/e2/025ce2c3-e88d-057f-78a6-e70337679b7d/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+              "slogan": "在闲暇的时光里，有一套奇妙的小纸牌，藏着几种不一样的趣味玩法。不必紧张思考，挑选一种喜欢的方式，开启轻松的一局。\n弹胡胡，按住底牌向后拉动，松手之后卡牌反向弹出"
+            },
+            {
+              "rank": 13,
+              "name": "金铲铲之战",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1478101301",
+              "url": "https://apps.apple.com/cn/app/%E9%87%91%E9%93%B2%E9%93%B2%E4%B9%8B%E6%88%98/id1478101301?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "全新赛季“棱彩音乐盛典”上线，打造你的专属音乐！\n【棱彩盛典 视听盛宴】\nK/DA、心之钢、真实伤害、离子火花等音乐组合加入对局，带来20多种音乐流派，每个羁绊"
+            },
+            {
+              "rank": 14,
+              "name": "腾讯欢乐斗地主",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "446324234",
+              "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E6%AC%A2%E4%B9%90%E6%96%97%E5%9C%B0%E4%B8%BB/id446324234?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/46/6f/8e466f37-4120-88af-7c0c-132f30ee8a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "一站式休闲游戏平台，想玩的都在这里！\n不论是经典棋牌、排位竞技还是好友开黑，这里都能满足你的竞技与社交愿望。对局之余，更有休闲小游戏与解压农场家园等你体验。一键"
+            },
+            {
+              "rank": 15,
+              "name": "贪吃蛇大作战®",
+              "publisher": "Wuhan Weipai Network Technology Co., Ltd.",
+              "category": "游戏",
+              "app_id": "1120536875",
+              "url": "https://apps.apple.com/cn/app/%E8%B4%AA%E5%90%83%E8%9B%87%E5%A4%A7%E4%BD%9C%E6%88%98/id1120536875?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/0f/a5/7b0fa543-26ed-5022-700e-b6b111151241/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "这是一款超好玩的休闲竞技游戏，不仅比拼手速，更考验你的策略！在贪吃蛇大作战的世界中，每个人在初始都化身为一条小蛇，通过不断努力变得越来越长，最终制霸一方！\n\n游"
+            },
+            {
+              "rank": 16,
+              "name": "火影忍者",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "955396648",
+              "url": "https://apps.apple.com/cn/app/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85/id955396648?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/da/84/f2da845c-6a58-a983-28fa-4b3501f58380/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "火影忍者-疾风传登场，百忍集结，强力降临\n【游戏介绍】\n《火影忍者》手游100%正统还原原著剧情，全新疾风传篇章登场，十年百忍强力降临，玩家可以任意扮演鸣人、佐"
+            },
+            {
+              "rank": 17,
+              "name": "地铁跑酷 - 冬日奇缘",
+              "publisher": "iDreamSky Technology Limited",
+              "category": "游戏",
+              "app_id": "995122577",
+              "url": "https://apps.apple.com/cn/app/%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7-%E5%86%AC%E6%97%A5%E5%A5%87%E7%BC%98/id995122577?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "【游戏特色】\n《地铁跑酷》哈尔滨版本开启！探索冰雪奇观，邂逅全新角色，参与哈尔滨联动挖宝，赢取角色冰雕杰克！无尽积分礼惊喜上线，同时首充最低1元解锁七日好礼，更"
+            },
+            {
+              "rank": 18,
+              "name": "鸭有钱途",
+              "publisher": "思毅 佟",
+              "category": "游戏",
+              "app_id": "6848030686",
+              "url": "https://apps.apple.com/cn/app/%E9%B8%AD%E6%9C%89%E9%92%B1%E9%80%94/id6848030686?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/89/6e/7e896ea3-c8db-a8c4-9e7d-b3883b21b754/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+              "slogan": "田园里有一只爱忙活的小鸭，正等着你来帮忙闯关\n\n菜园的蔬果散落在草丛之间，滑动小鸭推动果蔬归篮！\n可别大意，篱笆把小路切得弯弯绕绕，一不小心就会把果子卡进死角。"
+            },
+            {
+              "rank": 19,
+              "name": "我叫MT：崛起",
+              "publisher": "Guangzhou Wulin Interactive Technology Co., Ltd.",
+              "category": "游戏",
+              "app_id": "6808532104",
+              "url": "https://apps.apple.com/cn/app/%E6%88%91%E5%8F%ABmt-%E5%B4%9B%E8%B5%B7/id6808532104?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/a2/c5/7aa2c5f1-8b57-39b7-336c-bc01f5c750bf/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《我叫MT：崛起》是一款以魔幻世界为背景的卡牌放置类手游，在MT的世界里，你将作为一位异世大陆冒险者，与哀木涕以及菊爆大队的一众伙伴并肩同行，重温原汁原味的大陆"
+            },
+            {
+              "rank": 20,
+              "name": "超自然行动组",
+              "publisher": "巨人网络科技有限公司",
+              "category": "游戏",
+              "app_id": "6544797261",
+              "url": "https://apps.apple.com/cn/app/%E8%B6%85%E8%87%AA%E7%84%B6%E8%A1%8C%E5%8A%A8%E7%BB%84/id6544797261?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/ed/0c/f1ed0cd1-89a3-1486-74f9-2266a23c6d75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，四个人玩是搞笑游戏， 《超自然行动组》作为首款多人组队欢乐恐怖游戏，为你和你的朋友带来多种多样的游戏"
+            },
+            {
+              "rank": 21,
+              "name": "迷你世界",
+              "publisher": "Miniwan Tech",
+              "category": "游戏",
+              "app_id": "1170455562",
+              "url": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E4%B8%96%E7%95%8C/id1170455562?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/81/35/2b81352e-d41d-d3e6-98a8-560db451e88b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "【游戏介绍】\r\n《迷你世界》是一款高自由的精美3D沙盒游戏。\r\n这里没有规则限制，也没有特定的玩法，只有破坏和创造、生存与冒险的乐趣。\r\n可以通过双手和智慧完成"
+            },
+            {
+              "rank": 22,
+              "name": "部落冲突（Clash of Clans）",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1595603316",
+              "url": "https://apps.apple.com/cn/app/%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81-clash-of-clans/id1595603316?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/8e/c7/b78ec73f-c7f8-183f-ebd5-4fdae3ffde26/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Supercell公司作为原创手游的领航者，旗下有多款风靡全球的独创手游。《部落冲突》是Supercell旗下的一款风靡全球的休闲策略养成引领手游，开创了全新C"
+            },
+            {
+              "rank": 23,
+              "name": "QQ飞车",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1235504705",
+              "url": "https://apps.apple.com/cn/app/qq%E9%A3%9E%E8%BD%A6/id1235504705?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/80/71/a9807128-2f0e-d542-d1e7-0d328295f8e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "腾讯十年经典，唯一官方正版《QQ飞车手游》，全球累计注册用户突破2亿，全民竞速手游不可不玩！\n\n《QQ飞车手游》由端游原班人马倾情打造，采用最新的渲染方式，为玩"
+            },
+            {
+              "rank": 24,
+              "name": "植物大战僵尸2-新手狂欢季",
+              "publisher": "PopCap",
+              "category": "游戏",
+              "app_id": "639516529",
+              "url": "https://apps.apple.com/cn/app/%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B82-%E6%96%B0%E6%89%8B%E7%8B%82%E6%AC%A2%E5%AD%A3/id639516529?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/3f/9a/f13f9a6c-2852-cf7d-ff22-af4d2478b3c1/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+              "slogan": "《植物大战僵尸 2》经典塔防策略手游，奇妙时空之旅正式开启！植物与僵尸的史诗对决跨越多重时空维度，全新植物阵容、特色僵尸与创新玩法重磅登场。依托触屏操作革新传统"
+            },
+            {
+              "rank": 25,
+              "name": "燕云十六声",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "6475668638",
+              "url": "https://apps.apple.com/cn/app/%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0/id6475668638?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/67/69/79676919-98ee-c7f4-49b1-a0e13d62fdef/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《燕云十六声》首次实现了“中国特色武功”与开放世界品类的融合，玩家将在充满谜题的无缝地图中，众揽天下风光，探秘海量地宫，同时偷师百家武学，身兼十八般武器，学遍太"
+            },
+            {
+              "rank": 26,
+              "name": "天天爱数独-这关我不会数独大师",
+              "publisher": "贺涛 周",
+              "category": "游戏",
+              "app_id": "1470558945",
+              "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E7%88%B1%E6%95%B0%E7%8B%AC-%E8%BF%99%E5%85%B3%E6%88%91%E4%B8%8D%E4%BC%9A%E6%95%B0%E7%8B%AC%E5%A4%A7%E5%B8%88/id1470558945?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/c6/30/1ac6300d-1b46-f794-45e7-f737fe4e9cd3/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《天天爱数独》是一款猫咪主题的休闲益智解谜小游戏，把传统数独逻辑与消除闯关玩法结合，不用数字，改用放置萌猫来解谜，上手轻松，主打逻辑推理解压。\n核心规则\n1. "
+            },
+            {
+              "rank": 27,
+              "name": "第五人格",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "1330863325",
+              "url": "https://apps.apple.com/cn/app/%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC/id1330863325?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/0e/68/2b0e68b1-d877-3ebe-c24f-676ac80ffbbd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "第五人格：亲眼所见 亦非真实\n\n\n【游戏介绍】\n《第五人格》是网易首款非对称性对抗竞技手游。荒诞哥特画风，悬疑烧脑剧情，刺激的1V4“猫鼠追逃游戏”的对抗玩法，"
+            },
+            {
+              "rank": 28,
+              "name": "饥困荒野",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "6479747214",
+              "url": "https://apps.apple.com/cn/app/%E9%A5%A5%E5%9B%B0%E8%8D%92%E9%87%8E/id6479747214?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/04/2b/91042b5f-f899-e437-2dd9-7dd8e69aa7be/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《饥困荒野》获得Klei正版授权，是以经典PC游戏“饥荒：联机版”为基础开发的全新沙盒生存类手游，冒险家们将从这里进入一个未经探索的奇幻世界，开启一段超高自由度"
+            },
+            {
+              "rank": 29,
+              "name": "穿越火线-枪战王者",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1042545880",
+              "url": "https://apps.apple.com/cn/app/%E7%A9%BF%E8%B6%8A%E7%81%AB%E7%BA%BF-%E6%9E%AA%E6%88%98%E7%8E%8B%E8%80%85/id1042545880?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "三亿手机枪战梦想。\n《穿越火线：枪战王者》是腾讯游戏出品的CF正版第一人称射击手游，作为一款国民级竞技手游，游戏完美传承了PC端的品质和玩法，同时还针对手机端的"
+            },
+            {
+              "rank": 30,
+              "name": "英雄联盟手游",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1455054000",
+              "url": "https://apps.apple.com/cn/app/%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E6%89%8B%E6%B8%B8/id1455054000?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/f3/0d/03f30d12-99a7-e415-f4fc-525be8942231/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《英雄联盟手游》聚光时刻来临！彗、塞拉斯、雷克塞三位强者陆续集结峡谷，各展绝技！S23新赛季即将启幕，全新传奇S评分登场，排位禁用机制升级，开启你的聚光时刻！射"
+            },
+            {
+              "rank": 31,
+              "name": "三国志：王道天下",
+              "publisher": "Shanghai Hode Information Technology Co.,Ltd.",
+              "category": "游戏",
+              "app_id": "6758007435",
+              "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97-%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B/id6758007435?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/20/11/7a201198-2494-1190-e448-c141da8cd741/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": ">> 光荣特库摩正版授权 沙盘策略新作 >> 经营城池，招贤配将，与盟友一同征伐天下，书写属于你的三国历史>> 公测送双橙将孙坚、乐进，一赛季更有 18888 "
+            },
+            {
+              "rank": 32,
+              "name": "超级整理师 - 找一找隐藏的物品",
+              "publisher": "AkerSun Technology Co.,Ltd.",
+              "category": "游戏",
+              "app_id": "6824357074",
+              "url": "https://apps.apple.com/cn/app/%E8%B6%85%E7%BA%A7%E6%95%B4%E7%90%86%E5%B8%88-%E6%89%BE%E4%B8%80%E6%89%BE%E9%9A%90%E8%97%8F%E7%9A%84%E7%89%A9%E5%93%81/id6824357074?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/66/e0/b566e00e-51fb-b9cb-6543-0243212d6c2f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "房间乱成小山？用指尖把散落的物品一件件收回上方的物品栏，体验那种从凌乱到有序的满足感。\n\n把注意力放回当下：用手指点选房间中的各类物品，将它们整理到上方的目标栏"
+            },
+            {
+              "rank": 33,
+              "name": "斗罗大陆：第十魂环",
+              "publisher": "Anhui Leihu Network Technology Co., Ltd.",
+              "category": "游戏",
+              "app_id": "6838277558",
+              "url": "https://apps.apple.com/cn/app/%E6%96%97%E7%BD%97%E5%A4%A7%E9%99%86-%E7%AC%AC%E5%8D%81%E9%AD%82%E7%8E%AF/id6838277558?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/60/70/f16070a7-9dc8-7fe6-dd15-9f7efdf6fbca/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "九环封号，十环成神！斗罗大陆正版IP授权卡牌RPG——《斗罗大陆：第十魂环》正式上线！从零开始构筑第十魂环，缔造你的专属成神传说！\n斗罗大陆的故事，始于武魂觉醒"
+            },
+            {
+              "rank": 34,
+              "name": "光·遇",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "1344733855",
+              "url": "https://apps.apple.com/cn/app/%E5%85%89-%E9%81%87/id1344733855?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/97/9b/f1979b56-f06a-faa3-3ec1-159ed68ac208/AppIcon_Netease-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+              "slogan": "这是一场拥抱自由和温暖的云端之旅。与你心爱的人们携手，在这座旷世的天空王国中翱翔，爱的力量将支持你一路前行。\n\n\n【旷世云海 天地之大随心翱翔】\n见证一个宏大而"
+            },
+            {
+              "rank": 35,
+              "name": "植物大战僵尸3",
+              "publisher": "Hainan Mengxing Technology Co.,Ltd",
+              "category": "游戏",
+              "app_id": "6742597160",
+              "url": "https://apps.apple.com/cn/app/%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B83/id6742597160?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/ef/30/c5ef30c6-044f-e7a7-a943-47a6e846e6c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "EA正版授权新作《植物大战僵尸3》，时隔12年，重磅来袭！\n游戏不仅延续了广受喜爱的经典塔防玩法与幽默风格，更创新引入“元素系统”，大幅拓展策略维度，带来全新对"
+            },
+            {
+              "rank": 36,
+              "name": "星布谷地",
+              "publisher": "miHoYo Games",
+              "category": "游戏",
+              "app_id": "6776623426",
+              "url": "https://apps.apple.com/cn/app/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0/id6776623426?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/fd/b6/a6fdb63a-3737-74ad-523f-e8a0673db9a2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《星布谷地》是米哈游自主研发的生活模拟游戏。\n在这里，你将拥有一颗属于自己的星球，自由搭建家园、探索星海，与毛茸茸的友邻们缔结友谊，漫步星空街市感受欢声笑语。在"
+            },
+            {
+              "rank": 37,
+              "name": "甄嬛传",
+              "publisher": "雷霆信息",
+              "category": "游戏",
+              "app_id": "6768190026",
+              "url": "https://apps.apple.com/cn/app/%E7%94%84%E5%AC%9B%E4%BC%A0/id6768190026?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/ad/4c/6ead4cea-d6ed-9f9b-e5a5-4c6563cd5547/AppIcon1-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "经典IP，正版还原，认准《甄嬛传》同名手游，执掌六宫模拟器，熹妃日常应有尽有！\n\n电视剧《甄嬛传》IP正版授权，高度还原剧版经典名场面，滴血认亲，你开口还是沉默"
+            },
+            {
+              "rank": 38,
+              "name": "钢琴块2",
+              "publisher": "Forward Vision Corporation Limited",
+              "category": "游戏",
+              "app_id": "6448847085",
+              "url": "https://apps.apple.com/cn/app/%E9%92%A2%E7%90%B4%E5%9D%972/id6448847085?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/3f/85/843f851c-e30d-55b7-b9c7-13a239f5be6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "为了更好地符合区域政策，由猎豹游戏研发运营的《钢琴块2™》中国大陆地区官方版本已正式上线，游戏内容与国际版保持一致，并优化了广告上的体验，期待您的下载与体验！\n"
+            },
+            {
+              "rank": 39,
+              "name": "Dream Road: Online",
+              "publisher": "Bellum Games LLC",
+              "category": "游戏",
+              "app_id": "6741928115",
+              "url": "https://apps.apple.com/cn/app/dream-road-online/id6741928115?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/21/22/0c2122a8-c275-01a0-3d9d-ad6131895d60/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "在《Dream Road：Online》游戏中，你将沉浸在一个超写实的世界中，体验真正的街头赛车手的感觉，尽享自由与肾上腺素飙升的快感。与好友一起在城市街道和高"
+            },
+            {
+              "rank": 40,
+              "name": "疯狂水世界",
+              "publisher": "益世界网络科技(上海)有限公司",
+              "category": "游戏",
+              "app_id": "6757172630",
+              "url": "https://apps.apple.com/cn/app/%E7%96%AF%E7%8B%82%E6%B0%B4%E4%B8%96%E7%95%8C/id6757172630?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/46/6f/34466fd8-9352-e4d9-3f6d-df916801b8b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《疯狂水世界》是一款沉浸式海上末日模拟生存手游！在环境崩坏，陆地被淹没的未来，您将作为一位被命运选中的领袖，驾驶孤舟，探索海域，搜集残存物资，接纳四方的接纳者，"
+            },
+            {
+              "rank": 41,
+              "name": "原神",
+              "publisher": "miHoYo Games",
+              "category": "游戏",
+              "app_id": "1467190251",
+              "url": "https://apps.apple.com/cn/app/%E5%8E%9F%E7%A5%9E/id1467190251?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/7c/9b/507c9b46-ac86-b078-ac1c-13f6ed66f01a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "陌生的天空下，少年少女立于尘沙。\n你们是一对旅行中的双子，从世界之外漂流而来。你的血亲被陌生的神灵带走，而你也被神封印，陷入沉眠。\n再度醒来，天地间风景已变……"
+            },
+            {
+              "rank": 42,
+              "name": "欢乐麻将",
+              "publisher": "Tencent Mobile Games",
+              "category": "游戏",
+              "app_id": "689180123",
+              "url": "https://apps.apple.com/cn/app/%E6%AC%A2%E4%B9%90%E9%BA%BB%E5%B0%86/id689180123?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/a9/70/5ca970e2-062d-bce8-cf8d-1b551ac53268/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.jpeg/100x100bb.png",
+              "slogan": "《欢乐麻将全集》是腾讯首款经典3D免费麻将游戏！5亿用户都在玩的麻将全集游戏，真人实时对战，地方玩法应有尽有。\n\n【各地玩法 全民搓麻】\n覆盖全国所有地方麻将玩"
+            },
+            {
+              "rank": 43,
+              "name": "王者万象棋",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1614798032",
+              "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E4%B8%87%E8%B1%A1%E6%A3%8B/id1614798032?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/a8/e7/cca8e7c2-188f-0621-eb20-d3e3fee35566/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《王者万象棋》由王者荣耀项目原班人马开发，是一款《王者荣耀》英雄策略对战新游。王者万象棋全面创新突破了“王者模拟战”的玩法体验，延续了玩家最熟悉的英雄阵容，节奏"
+            },
+            {
+              "rank": 44,
+              "name": "Phigros",
+              "publisher": "Xiamen Pigeon Games Network Co., Ltd.",
+              "category": "游戏",
+              "app_id": "1454809109",
+              "url": "https://apps.apple.com/cn/app/phigros/id1454809109?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/f5/d1/52f5d1f5-c27e-36d0-f928-eeed13394036/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《Phigros》是由Pigeon Games（鸽游）开发的节奏类游戏。\nPigeon Games是由初创通过bilibili视频网站发起的、由众多节奏类游戏爱"
+            },
+            {
+              "rank": 45,
+              "name": "白银之城",
+              "publisher": "乐元素游戏",
+              "category": "游戏",
+              "app_id": "6758292180",
+              "url": "https://apps.apple.com/cn/app/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E/id6758292180?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/50/2d/82502dad-2243-65cb-c7de-3e82806f658c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+              "slogan": "菲莉亚娜3年，侦探回归此处。\n白银城处于繁华与衰落的交界点，\n现实与寓言在此混淆。\n交际、侦察、判断、战斗，\n找到射出那一颗子弹的源头，\n你将决定自己——以及他"
+            },
+            {
+              "rank": 46,
+              "name": "暗区突围",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1505445106",
+              "url": "https://apps.apple.com/cn/app/%E6%9A%97%E5%8C%BA%E7%AA%81%E5%9B%B4/id1505445106?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/03/aa/c703aa83-5625-b4dd-6249-370f65bd2aee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《暗区突围》是一款由腾讯魔方工作室自研的硬核搜打撤射击手游，打造了全新的沉浸式暗区战场体验！这是一个充满未知危险的战场，有高自由度的战术策略性，成功携带物资从暗"
+            },
+            {
+              "rank": 47,
+              "name": "捞火锅啊 - 闯了一关 美食消除匹配大师",
+              "publisher": "AkerSun Technology Co.,Ltd.",
+              "category": "游戏",
+              "app_id": "6841350240",
+              "url": "https://apps.apple.com/cn/app/%E6%8D%9E%E7%81%AB%E9%94%85%E5%95%8A-%E9%97%AF%E4%BA%86%E4%B8%80%E5%85%B3-%E7%BE%8E%E9%A3%9F%E6%B6%88%E9%99%A4%E5%8C%B9%E9%85%8D%E5%A4%A7%E5%B8%88/id6841350240?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/f2/c2/82f2c2d1-c896-e45a-b165-62df17166d09/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "热气腾腾的火锅开席啦！在《捞火锅啊》中，从满桌食材里找出目标食材，按每口锅的订单要求逐一捞取上桌。\n\n蔬菜、菌菇、肉卷、海鲜、丸子与更多火锅食材散落在不同盘子中"
+            },
+            {
+              "rank": 48,
+              "name": "梦幻西游",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "940547441",
+              "url": "https://apps.apple.com/cn/app/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8/id940547441?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/29/8c/17298c96-8e9b-0151-bf9e-216efd0082bc/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+              "slogan": "【游戏介绍】\n贞观二十四年，历经九九八十一难，\n孙悟空伴唐玄奘西天取得真经，于灵山加封“斗战胜佛”。\n未曾想到，本已殒命的六耳猕猴突然现身，打断了孙悟空的成佛仪"
+            },
+            {
+              "rank": 49,
+              "name": "Curfew: 多人联机恐怖游戏",
+              "publisher": "Shreyan Narula",
+              "category": "游戏",
+              "app_id": "6827351694",
+              "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/96/f9/b296f90d-10ae-0f67-fc13-f2a2b6d65e47/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了"
+            },
+            {
+              "rank": 50,
+              "name": "王牌竞速-车姬",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "1570194962",
+              "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E7%89%8C%E7%AB%9E%E9%80%9F-%E8%BD%A6%E5%A7%AC/id1570194962?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/b0/83/84b0837e-90f3-e1b7-09be-a1b2ca948f28/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "【开车放大招——漂移逮虾户，不飙寻常路】\n闪现穿墙、变形凌空、狂野冲锋，每台车都拥有专属大招！大招一开，你就是王牌！\n创新不按套路的开车游戏才好玩！\n\n【全实景"
+            },
+            {
+              "rank": 51,
+              "name": "飞机大厨：空中烹饪",
+              "publisher": "Nordcurrent UAB",
+              "category": "游戏",
+              "app_id": "6738345439",
+              "url": "https://apps.apple.com/cn/app/%E9%A3%9E%E6%9C%BA%E5%A4%A7%E5%8E%A8-%E7%A9%BA%E4%B8%AD%E7%83%B9%E9%A5%AA/id6738345439?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/4e/aa/b44eaa9f-84e3-275c-4673-9c1c1d62cdcb/AppIconCNRID-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "在《飞机大厨》中，让你作为烹饪发烧友的热度再创新高！在这款让人欲罢不能的免费时间管理烹饪游戏中，在商业航班上烹饪并供应美味的饭菜和甜点！\n\n让你的梦想起飞，体验"
+            },
+            {
+              "rank": 52,
+              "name": "汤姆猫跑酷-猫拉松：传奇冒险",
+              "publisher": "Outfit7 Limited",
+              "category": "游戏",
+              "app_id": "1089336971",
+              "url": "https://apps.apple.com/cn/app/%E6%B1%A4%E5%A7%86%E7%8C%AB%E8%B7%91%E9%85%B7-%E7%8C%AB%E6%8B%89%E6%9D%BE-%E4%BC%A0%E5%A5%87%E5%86%92%E9%99%A9/id1089336971?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/34/e3/ce34e3bd-1ff0-371c-a4ec-541f5eaaf7d2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "与会说话的汤姆猫和他的朋友们一起奔跑、冲刺、追逐浣熊派，体验无限跑酷大冒险！帮助会说话的汤姆猫穿越多彩世界、闪避刺激障碍，夺回被盗金条！还有会说话的安吉拉、金杰"
+            },
+            {
+              "rank": 53,
+              "name": "节奏大师",
+              "publisher": "Tencent Mobile Games",
+              "category": "游戏",
+              "app_id": "493901993",
+              "url": "https://apps.apple.com/cn/app/%E8%8A%82%E5%A5%8F%E5%A4%A7%E5%B8%88/id493901993?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/ba/1b/72ba1b3b-4a5e-245d-f049-d55161653693/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《节奏大师》是款老少皆宜的绿色音乐游戏，保持了经典下落式操作玩法，传统敲击音符加上滑动屏幕操作方式。让你在游戏过程中伴随节奏鼓点尽情演奏，体会到指尖随着旋律跳舞"
+            },
+            {
+              "rank": 54,
+              "name": "奇迹：新纪元",
+              "publisher": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
+              "category": "游戏",
+              "app_id": "6785404803",
+              "url": "https://apps.apple.com/cn/app/%E5%A5%87%E8%BF%B9-%E6%96%B0%E7%BA%AA%E5%85%83/id6785404803?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "《奇迹：新纪元》是二十余年奇迹MU IP正版授权的MMORPG游戏，次世代全新高品质大作震撼登场！\n无论你是叱咤勇者大陆的老玩家，还是初踏奇迹世界的新冒险者，这"
+            },
+            {
+              "rank": 55,
+              "name": "皇冠斗地主-小团团力荐",
+              "publisher": "弈趣玩科技(北京)有限公司",
+              "category": "游戏",
+              "app_id": "6746925059",
+              "url": "https://apps.apple.com/cn/app/%E7%9A%87%E5%86%A0%E6%96%97%E5%9C%B0%E4%B8%BB-%E5%B0%8F%E5%9B%A2%E5%9B%A2%E5%8A%9B%E8%8D%90/id6746925059?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/d2/d1/54d2d19e-4251-58bc-a645-284080d78a7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《皇冠斗地主》人气伙伴小团团欢乐助阵！一起畅玩比牌斗地主、皇冠杠8杠、红中血流等特色玩法，斗地主与麻将乐趣一次集齐，随时开局，欢乐不停！\n\n【小团团陪你欢乐开局"
+            },
+            {
+              "rank": 56,
+              "name": "巅峰极速",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "1498874997",
+              "url": "https://apps.apple.com/cn/app/%E5%B7%85%E5%B3%B0%E6%9E%81%E9%80%9F/id1498874997?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/57/10/425710f4-b614-5153-f7cd-97e901c374bd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《巅峰极速》是Codemasters®深度合作，网易游戏自研的巅峰品质赛车游戏，取得了全球40多个主流车厂的正版授权，得到了包括法拉利、兰博基尼、保时捷在内的超"
+            },
+            {
+              "rank": 57,
+              "name": "神庙逃亡2",
+              "publisher": "iDreamSky Technology Limited",
+              "category": "游戏",
+              "app_id": "1014227673",
+              "url": "https://apps.apple.com/cn/app/%E7%A5%9E%E5%BA%99%E9%80%83%E4%BA%A12/id1014227673?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/5e/48/2b5e4853-e26f-e8da-ae02-525c245607a4/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《神庙逃亡2》是一款3D建模写实风格的跑酷类休闲手游。《神庙逃亡2》游戏背景设定在神庙里，玩家要逃脱恶魔守卫的追赶，穿越神庙夺取神像。是由Imangi Stud"
+            },
+            {
+              "rank": 58,
+              "name": "云•王者荣耀",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "6468988672",
+              "url": "https://apps.apple.com/cn/app/%E4%BA%91-%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/id6468988672?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/46/25/ca4625d5-342c-5c37-c127-49e2d6af42d3/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《云•王者荣耀》是由腾讯先锋云游戏和《王者荣耀》联合发布的云游戏版本。约30M的超小包体即可体验游戏完整内容，免更新、不发热、低耗电、一键下载，立即体验!\n\n王"
+            },
+            {
+              "rank": 59,
+              "name": "洛克王国：世界",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "6478654994",
+              "url": "https://apps.apple.com/cn/app/%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BD-%E4%B8%96%E7%95%8C/id6478654994?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/43/48/ff434842-cf40-176d-e475-9a3fc0d7487d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《洛克王国：世界》是腾讯魔方工作室群自主研发的精灵大世界游戏。基于童年回忆“洛克王国”IP，集精灵收集对战、开放世界探索与自由轻松社交于一体，打造充满回忆与美好"
+            },
+            {
+              "rank": 60,
+              "name": "羊了个羊：星球",
+              "publisher": "Beijing Jianyou Technology Co., Ltd.",
+              "category": "游戏",
+              "app_id": "1644374326",
+              "url": "https://apps.apple.com/cn/app/%E7%BE%8A%E4%BA%86%E4%B8%AA%E7%BE%8A-%E6%98%9F%E7%90%83/id1644374326?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/f8/2d/cff82daf-d527-24d5-0d18-47d703c68494/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "新年“星”玩法！\\^o^/ 超火的正版消除游戏焕新登场啦！还记得被绵羊支配的恐惧吗？现在，全新玩法震撼来袭，带你开启不一样的羊羊之旅。\r\n\r\n认准这只羊，官方正"
+            },
+            {
+              "rank": 61,
+              "name": "滑雪大冒险 - 空翻才是灵魂",
+              "publisher": "Yodo1, LTD",
+              "category": "游戏",
+              "app_id": "564672254",
+              "url": "https://apps.apple.com/cn/app/%E6%BB%91%E9%9B%AA%E5%A4%A7%E5%86%92%E9%99%A9-%E7%A9%BA%E7%BF%BB%E6%89%8D%E6%98%AF%E7%81%B5%E9%AD%82/id564672254?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/52/2f/83522f6c-1ce3-0714-aff8-a769af0f6cfd/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "*正版官方授权免费版本*\n\n雪崩来啦！快点跑呀！\n还在做美梦的小摔哥在雪崩中惊醒，展开滑雪大逃亡。换上酷炫技能套装、骑上战车，加速躲避障碍，勇往直前！一路上，唐"
+            },
+            {
+              "rank": 62,
+              "name": "竞技联盟德州扑克",
+              "publisher": "Sohoo Limited",
+              "category": "游戏",
+              "app_id": "1450136725",
+              "url": "https://apps.apple.com/cn/app/%E7%AB%9E%E6%8A%80%E8%81%94%E7%9B%9F%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B/id1450136725?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/53/ee/f053eef8-0c57-d0bf-ebaf-d651e764a62c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "真实还原，真人竞技对抗的超人气poker游戏！\n欢乐火爆活动不停迭代，超多世界级poker玩法不断更新，快来竞技联盟，show出你的牌技！\n\n竞技联盟德州扑克是"
+            },
+            {
+              "rank": 63,
+              "name": "元气骑士",
+              "publisher": "泽阳 李",
+              "category": "游戏",
+              "app_id": "1184159988",
+              "url": "https://apps.apple.com/cn/app/%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB/id1184159988?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/ba/63/c7ba63c9-d96e-3b1e-fff9-8d0110e43a73/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "“世界危在旦夕，时间处于剑与魔法的时代，维持世界平衡的魔法石被拥有高科技的外星生物夺走了，你能否夺回魔法石拯救这个世界？”\n\n故事我们实在编不下去了，就是想做一"
+            },
+            {
+              "rank": 64,
+              "name": "美职篮巅峰对决",
+              "publisher": "Gala Sports Technology Limited",
+              "category": "游戏",
+              "app_id": "6498993861",
+              "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E8%81%8C%E7%AF%AE%E5%B7%85%E5%B3%B0%E5%AF%B9%E5%86%B3/id6498993861?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/a6/75/e3a67570-427b-169f-5c84-dc71bfa4b0f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "超千万真实玩家选择，NBA正版授权，全民篮球竞技手游！\n\n【真爽手感，大幅简化操作，极致篮球轻松体验】\n操作要爽，不要手指打架的复杂操作！\n手机端最好的篮球操控"
+            },
+            {
+              "rank": 65,
+              "name": "球球大作战-送专属定制嘉年华",
+              "publisher": "巨人网络科技有限公司",
+              "category": "游戏",
+              "app_id": "996509117",
+              "url": "https://apps.apple.com/cn/app/%E7%90%83%E7%90%83%E5%A4%A7%E4%BD%9C%E6%88%98-%E9%80%81%E4%B8%93%E5%B1%9E%E5%AE%9A%E5%88%B6%E5%98%89%E5%B9%B4%E5%8D%8E/id996509117?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/7e/1b/597e1b31-355d-c059-33ec-8c01d2d7f04d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《球球大作战》（Battle of Balls）是轻松有趣的休闲竞技手游大作，年轻玩家的共同选择！\n这是一款好玩、萌酷、有挑战性的实时对战休闲竞技游戏。在这个球"
+            },
+            {
+              "rank": 66,
+              "name": "恋与深空",
+              "publisher": "Paper Games",
+              "category": "游戏",
+              "app_id": "1618911882",
+              "url": "https://apps.apple.com/cn/app/%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA/id1618911882?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/e2/11/91e21132-e0a3-954f-82e6-cca1039eedc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《恋与深空》延续《恋与》系列世界观，是一款近未来幻想的高沉浸3D恋爱游戏。通过超沉浸的第一人称视角演出、丰富恋爱互动、多感官玩法设置提供高拟真恋爱体验， 让爱触"
+            },
+            {
+              "rank": 67,
+              "name": "使命召唤手游",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1488410151",
+              "url": "https://apps.apple.com/cn/app/%E4%BD%BF%E5%91%BD%E5%8F%AC%E5%94%A4%E6%89%8B%E6%B8%B8/id1488410151?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/7f/2a/0f7f2a5b-bf29-1cc3-3608-5cb2bc5754c7/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+              "slogan": "● 使命召唤IP移动端正版授权，3A级枪战手游大作\n● 历代经典角色云集，玩法手感完美还原\n● 游戏界奥斯卡TGA“最佳移动游戏”得主，亿万玩家口碑认证\n游戏将"
+            },
+            {
+              "rank": 68,
+              "name": "掌上穿越火线",
+              "publisher": "Tencent Technology (Shenzhen) Company Limited",
+              "category": "游戏",
+              "app_id": "945598289",
+              "url": "https://apps.apple.com/cn/app/%E6%8E%8C%E4%B8%8A%E7%A9%BF%E8%B6%8A%E7%81%AB%E7%BA%BF/id945598289?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/07/f0/7607f098-6422-5c5d-2150-7d0c9dbc4e18/CFGroupAppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
+              "slogan": "《掌上穿越火线》由腾讯公司出品，官方认证竞技类游戏社区APP，覆盖CFIP下的所有游戏，为亿万CF玩家提供游戏资讯、游戏社区、赛事直播、游戏数据查询及分享等特色"
+            },
+            {
+              "rank": 69,
+              "name": "云·恋与深空",
+              "publisher": "Paper Games",
+              "category": "游戏",
+              "app_id": "6747174061",
+              "url": "https://apps.apple.com/cn/app/%E4%BA%91-%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA/id6747174061?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/7e/13/e47e13de-a636-8a53-0a24-e32ecb76513f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "《云·恋与深空》是《恋与深空》官方云游戏版本。通过云端加载，实现游戏秒启动、免更新，超小包体即可畅享超高画质！\n\n“心动无需下载，相见不再等待”，首次登录可获6"
+            },
+            {
+              "rank": 70,
+              "name": "JJ斗地主-专业棋牌合集",
+              "publisher": "JJWorld(Beijing) Network Technology Company Limited",
+              "category": "游戏",
+              "app_id": "472885640",
+              "url": "https://apps.apple.com/cn/app/jj%E6%96%97%E5%9C%B0%E4%B8%BB-%E4%B8%93%E4%B8%9A%E6%A3%8B%E7%89%8C%E5%90%88%E9%9B%86/id472885640?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/95/e9/3195e9e9-94d7-94d5-1da6-94865fe43962/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "JJ斗地主，专业棋牌平台，赛制严谨，竞技公平。每一局都凭实力说话，斗得过瘾，赢得畅快。24小时赛事不间断，各路高手都在这儿，等你同台过招！\n\n游戏特色介绍：\n【"
+            },
+            {
+              "rank": 71,
+              "name": "斗战精灵谷",
+              "publisher": "EasyGame Limited",
+              "category": "游戏",
+              "app_id": "6840002058",
+              "url": "https://apps.apple.com/cn/app/%E6%96%97%E6%88%98%E7%B2%BE%E7%81%B5%E8%B0%B7/id6840002058?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/82/a2/8682a25d-9f5c-8681-101f-f17146e97636/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "等等，可爱的海狸居然拿着枪？！\n保护你的家园，击碎掉落的巨石吧！ \n\n以为这只是一款普普通通的治愈系小游戏？惊喜来了！准备好迎接这款爆爽、动作感拉满的放置射击R"
+            },
+            {
+              "rank": 72,
+              "name": "鹅鸭杀",
+              "publisher": "Chengdu Kingsoft Shiyou Zhuoli Technology Co., Ltd.",
+              "category": "游戏",
+              "app_id": "6740756173",
+              "url": "https://apps.apple.com/cn/app/%E9%B9%85%E9%B8%AD%E6%9D%80/id6740756173?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/fa/6e/99fa6e2a-c5da-18f2-8dab-a1ca9702e8de/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "好戏上演 公测启程！\r\n《鹅鸭杀手游》现已正式上线！游戏由《Goose Goose Duck》官方正版授权。完整复刻经典阵营对抗玩法，地图与角色均原滋原味呈现。"
+            },
+            {
+              "rank": 73,
+              "name": "包吃住模拟器 - 升级建造 经营安保公司成为大亨",
+              "publisher": "AkerSun Technology Co.,Ltd.",
+              "category": "游戏",
+              "app_id": "6763196556",
+              "url": "https://apps.apple.com/cn/app/%E5%8C%85%E5%90%83%E4%BD%8F%E6%A8%A1%E6%8B%9F%E5%99%A8-%E5%8D%87%E7%BA%A7%E5%BB%BA%E9%80%A0-%E7%BB%8F%E8%90%A5%E5%AE%89%E4%BF%9D%E5%85%AC%E5%8F%B8%E6%88%90%E4%B8%BA%E5%A4%A7%E4%BA%A8/id6763196556?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/4a/cd/884acd28-b8ca-a7aa-d217-b9629b35a181/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+              "slogan": "一座沉寂已久的山地基地，一份等待你实现的经营蓝图！\n\n大学期间成绩优异的你，毕业后迎来了第一项挑战：担任山地研学基地的负责人，让这片闲置多年的园区重新焕发生机。"
+            },
+            {
+              "rank": 74,
+              "name": "途游斗地主（比赛版）",
+              "publisher": "Tuyoo Online HK Limited",
+              "category": "游戏",
+              "app_id": "1501314785",
+              "url": "https://apps.apple.com/cn/app/%E9%80%94%E6%B8%B8%E6%96%97%E5%9C%B0%E4%B8%BB-%E6%AF%94%E8%B5%9B%E7%89%88/id1501314785?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/63/bb/8063bb88-c998-c2e6-b14e-6faade56b7e2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "斗地主玩法大成之作，真人秒匹配，主播同款爽局！全国牌友实时对战，发牌公平，牌局专业。斗得过瘾，赢得畅快！\n\n游戏特色：\n【主播力荐】暗牌斗地主、连炸、炸瞪眼、炸"
+            },
+            {
+              "rank": 75,
+              "name": "三国杀",
+              "publisher": "杭州游卡网络技术有限公司",
+              "category": "游戏",
+              "app_id": "407413403",
+              "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E6%9D%80/id407413403?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/66/e7/3866e7ca-9cff-7ae1-e7a2-8b6dca53d8f1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "【官方正版， 经典续作】3亿玩家的策略首选！集历史、美术、卡牌与智谋博弈于一体的国民级游戏。\n \n【玩法丰富， 随时开局】 经典身份局、排位赛、国战、斗地主，三"
+            },
+            {
+              "rank": 76,
+              "name": "我在古代有座城",
+              "publisher": "安徽盈趣网络科技有限公司",
+              "category": "游戏",
+              "app_id": "6821266319",
+              "url": "https://apps.apple.com/cn/app/%E6%88%91%E5%9C%A8%E5%8F%A4%E4%BB%A3%E6%9C%89%E5%BA%A7%E5%9F%8E/id6821266319?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/a3/fd/31a3fd83-591d-e97b-ea3b-3d3353e04389/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "乱世开局，别人忙着打仗，你却开起了医馆！\n\n《我在古代有座城》是一款休闲医馆经营游戏。你将从一间破败医馆起步，救治百姓、妙手回春，面对各种疑难杂症，想方设法救活"
+            },
+            {
+              "rank": 77,
+              "name": "FC足球世界-Next",
+              "publisher": "Tencent Mobile Games",
+              "category": "游戏",
+              "app_id": "1305599559",
+              "url": "https://apps.apple.com/cn/app/fc%E8%B6%B3%E7%90%83%E4%B8%96%E7%95%8C-next/id1305599559?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/33/b9/0433b9ad-9dd1-3b42-9215-b8a9f27af536/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《FC足球世界》是由EA SPORTS研发、腾讯游戏发行的新世代足球手游，汇聚超19,000名真实球星、690支球队与35个联赛，从现役巨星到传奇名宿全面收录；"
+            },
+            {
+              "rank": 78,
+              "name": "我还没上车",
+              "publisher": "Supersasa Games",
+              "category": "游戏",
+              "app_id": "6822675581",
+              "url": "https://apps.apple.com/cn/app/%E6%88%91%E8%BF%98%E6%B2%A1%E4%B8%8A%E8%BD%A6/id6822675581?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/d4/c5/5cd4c50e-71a6-53b6-a411-5b37a40bb71f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "一款轻松上头的消除闯关小游戏！特色小人上车玩法趣味十足，消除方块同时调度小人有序登车，规划路线、精准卡位，兼顾消除策略与排队调度。关卡丰富多变，障碍机关层层升级"
+            },
+            {
+              "rank": 79,
+              "name": "猫咪整理师 - 房间造景布置小屋小游戏 超级整理解压收纳达人",
+              "publisher": "Togother Many Information Technology Co, Ltd.",
+              "category": "游戏",
+              "app_id": "6752363458",
+              "url": "https://apps.apple.com/cn/app/%E7%8C%AB%E5%92%AA%E6%95%B4%E7%90%86%E5%B8%88-%E6%88%BF%E9%97%B4%E9%80%A0%E6%99%AF%E5%B8%83%E7%BD%AE%E5%B0%8F%E5%B1%8B%E5%B0%8F%E6%B8%B8%E6%88%8F-%E8%B6%85%E7%BA%A7%E6%95%B4%E7%90%86%E8%A7%A3%E5%8E%8B%E6%94%B6%E7%BA%B3%E8%BE%BE%E4%BA%BA/id6752363458?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/36/a6/3836a64c-42ed-a112-b803-1e7ce04200dd/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+              "slogan": "欢迎来到你的专属解压小天地！在这里，动动手指，像玩贴纸一样，就能DIY出独一无二的可爱场景。\n\n拿起你的小镊子，把各种各样的家具和物品贴到它们该去的地方。看着乱"
+            },
+            {
+              "rank": 80,
+              "name": "天天酷跑",
+              "publisher": "Tencent Mobile Games",
+              "category": "游戏",
+              "app_id": "653350791",
+              "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E9%85%B7%E8%B7%91/id653350791?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/10/91/fb10912e-fff7-b952-6f84-1b0c84e975cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "---限时兑换、积分抽奖，好运不停步！---\n\n“积分兑换”隆重开幕，现在可以用积分兑换无法在商城中购买的稀有角色、稀有坐骑和稀有宠物！“积分抽奖”惊喜连连，卡"
+            },
+            {
+              "rank": 81,
+              "name": "天天台球-AR桌球斯诺克",
+              "publisher": "北京鲜趣互娱科技有限公司",
+              "category": "游戏",
+              "app_id": "1589930623",
+              "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E5%8F%B0%E7%90%83-ar%E6%A1%8C%E7%90%83%E6%96%AF%E8%AF%BA%E5%85%8B/id1589930623?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/09/75/8509759f-bd9d-ed17-c685-4af01a129e10/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "【设计手记】台球爱好者团队精心设计打磨的桌球游戏，我们希望给喜爱台球的爱好者一个发挥的平台！\n【游戏特色】\n《天天台球》是一款拥有优秀击打体验台球竞技手游！1V"
+            },
+            {
+              "rank": 82,
+              "name": "保卫萝卜4",
+              "publisher": "Beijing Kai Luo Tian Xia Technology Co., Ltd.",
+              "category": "游戏",
+              "app_id": "1123876959",
+              "url": "https://apps.apple.com/cn/app/%E4%BF%9D%E5%8D%AB%E8%90%9D%E5%8D%9C4/id1123876959?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/5c/fb/b65cfb7b-5511-4d85-0c6c-0d3473042d32/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《保卫萝卜4》是备受国民喜爱的休闲塔防游戏《保卫萝卜》的全新续作！画风Q萌可爱，玩法休闲有趣，上手简单，带你畅享指尖塔防新体验！\r\n\r\n【塔防创新，海量关卡】\r"
+            },
+            {
+              "rank": 83,
+              "name": "JJ象棋-经典中国象棋游戏",
+              "publisher": "JJWorld(Beijing) Network Technology Company Limited",
+              "category": "游戏",
+              "app_id": "979859989",
+              "url": "https://apps.apple.com/cn/app/jj%E8%B1%A1%E6%A3%8B-%E7%BB%8F%E5%85%B8%E4%B8%AD%E5%9B%BD%E8%B1%A1%E6%A3%8B%E6%B8%B8%E6%88%8F/id979859989?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/02/c3/3402c33f-9ed6-3755-a118-64f4e0c14bc5/AppIcon_chess-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "《JJ象棋》汇聚经典象棋、趣味揭棋、残局闯关、人机对战等多种玩法。无论是休闲切磋、赛事竞技，还是学棋练棋，都能找到适合自己的对局体验。\n【精彩赛事，参与赛季赢奖"
+            },
+            {
+              "rank": 84,
+              "name": "西游奇妙冒险",
+              "publisher": "上海游卡网络技术有限公司",
+              "category": "游戏",
+              "app_id": "6823109238",
+              "url": "https://apps.apple.com/cn/app/%E8%A5%BF%E6%B8%B8%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9/id6823109238?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/4d/66/bd4d6626-a61a-ea81-78cb-63ae7b7f9377/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "《西游奇妙冒险》是一款竖版休闲冒险手游。在这里，自由探索、策略构筑与挂机寻宝完美融合，您可以自由探索四大部洲，集结仙、圣、冥、妖神将，畅享一键零损换将，竖版摇杆"
+            },
+            {
+              "rank": 85,
+              "name": "台球世界-桌球斯诺克竞技游戏",
+              "publisher": "Douglas (Hangzhou) Technology Co., LTD",
+              "category": "游戏",
+              "app_id": "548592311",
+              "url": "https://apps.apple.com/cn/app/%E5%8F%B0%E7%90%83%E4%B8%96%E7%95%8C-%E6%A1%8C%E7%90%83%E6%96%AF%E8%AF%BA%E5%85%8B%E7%AB%9E%E6%8A%80%E6%B8%B8%E6%88%8F/id548592311?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/3c/21/353c2162-1fb9-9f96-a145-705a8b70bac2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "【设计者手记】\n我自己就是一个台球爱好者，在没做这个台球游戏之前，曾在网上一遍一遍地搜寻逼真的2D台球游戏，但始终不能如愿。\n不可否认，期间有遇到不错的3D台球"
+            },
+            {
+              "rank": 86,
+              "name": "鸣潮：永明的烬焰",
+              "publisher": "库洛游戏",
+              "category": "游戏",
+              "app_id": "6450693428",
+              "url": "https://apps.apple.com/cn/app/%E9%B8%A3%E6%BD%AE-%E6%B0%B8%E6%98%8E%E7%9A%84%E7%83%AC%E7%84%B0/id6450693428?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/1a/75/1a1a7539-aae7-9ce9-2598-98d89a6ea26a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "开放世界动作游戏《鸣潮》，于12月22日正式展开年度篇章《永明的烬焰》。\n\n◆荣获The Game Awards2025玩家之声◆\n◆提名The Game Aw"
+            },
+            {
+              "rank": 87,
+              "name": "元梦之星",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1632344522",
+              "url": "https://apps.apple.com/cn/app/%E5%85%83%E6%A2%A6%E4%B9%8B%E6%98%9F/id1632344522?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/a7/8c/93a78c40-7a4d-5fd3-1918-3719debebf0d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "《元梦之星》是一款轻松社交派对游戏，玩家们可以化身星宝，体验纯粹的游玩乐趣，收获简单的快乐。无论i人e人，都能轻松找到属于自己的社交方式。\n\n《元梦之星》的快乐"
+            },
+            {
+              "rank": 88,
+              "name": "永劫无间",
+              "publisher": "网易移动游戏",
+              "category": "游戏",
+              "app_id": "1580500427",
+              "url": "https://apps.apple.com/cn/app/%E6%B0%B8%E5%8A%AB%E6%97%A0%E9%97%B4/id1580500427?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/fe/41/cafe416a-08fd-97c5-5c3d-6ecdae281a0b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《永劫无间》手游是由网易24工作室开发的多人动作竞技手游。同名端游自上线以来风靡全球，全球玩家数量现已突破4000万。手游传承端游品质，将独具魅力的IP英雄、P"
+            },
+            {
+              "rank": 89,
+              "name": "梦幻花园 - Gardenscapes",
+              "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd",
+              "category": "游戏",
+              "app_id": "1570403558",
+              "url": "https://apps.apple.com/cn/app/%E6%A2%A6%E5%B9%BB%E8%8A%B1%E5%9B%AD-gardenscapes/id1570403558?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/43/f4/0443f4a6-f1c8-226a-6d8f-f7bb35e62dbe/AppIconChina-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "欢迎来到 Playrix Scapes™ 系列的首款游戏《梦幻花园》！玩三消关卡，打造美丽花园，享受惬意园林生活。\n\n解决有趣的谜题，重建并探索花园新区域，并在"
+            },
+            {
+              "rank": 90,
+              "name": "心动小镇",
+              "publisher": "X.D. Network Inc.",
+              "category": "游戏",
+              "app_id": "1561903786",
+              "url": "https://apps.apple.com/cn/app/%E5%BF%83%E5%8A%A8%E5%B0%8F%E9%95%87/id1561903786?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/85/79/af8579b8-3157-0a12-70bb-7bfd0d12a9c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《心动小镇》是一款慢节奏生活模拟游戏。无论拥有什么样的爱好、个性，在这里都能随心所欲展示。现在就放松心情，在小镇悠哉度日，遇见生活的美好吧！\n\n【游戏特色】\n▷"
+            },
+            {
+              "rank": 91,
+              "name": "荒野乱斗",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1504236603",
+              "url": "https://apps.apple.com/cn/app/%E8%8D%92%E9%87%8E%E4%B9%B1%E6%96%97/id1504236603?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/86/f5/c586f518-be23-5adc-04ce-54ce5fb72df4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "Supercell公司作为原创手游的领航者，旗下有多款风靡全球的独创手游。《荒野乱斗》是Supercell旗下的一款风靡全球的新一代潮流对战手游。\n可以与好友组"
+            },
+            {
+              "rank": 92,
+              "name": "天天象棋",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "403941510",
+              "url": "https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E8%B1%A1%E6%A3%8B/id403941510?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/3b/8d/4f3b8d0f-55ed-2c1a-c684-7f370019cb3e/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+              "slogan": "《天天象棋》是腾讯出品的中国象棋，除了象棋、揭棋、翻棋三大玩法，还增加学棋模块，助力棋友棋力大涨。\n【棋力评测】棋友公认的棋力评测系统，新增局势分析。\n【智能复"
+            },
+            {
+              "rank": 93,
+              "name": "极品飞车：集结",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "1598249037",
+              "url": "https://apps.apple.com/cn/app/%E6%9E%81%E5%93%81%E9%A3%9E%E8%BD%A6-%E9%9B%86%E7%BB%93/id1598249037?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/bb/8d/7bbb8d29-a2b0-fe15-b7b3-3c5c36c77074/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+              "slogan": "【开放世界 自由探索】\n欢迎来到一亿平米热湾大世界，在这里，12种风貌各异的区域，20个地标以及500个玩法点等你来探索。高自由度地图搭配上丰富的单人以及多人玩"
+            },
+            {
+              "rank": 94,
+              "name": "数独 - Sudoku九宫格 每日经典版趣味数独合数小游戏",
+              "publisher": "Wuhan Dobest Information Technology Co, Ltd.",
+              "category": "游戏",
+              "app_id": "1035505740",
+              "url": "https://apps.apple.com/cn/app/%E6%95%B0%E7%8B%AC-sudoku%E4%B9%9D%E5%AE%AB%E6%A0%BC-%E6%AF%8F%E6%97%A5%E7%BB%8F%E5%85%B8%E7%89%88%E8%B6%A3%E5%91%B3%E6%95%B0%E7%8B%AC%E5%90%88%E6%95%B0%E5%B0%8F%E6%B8%B8%E6%88%8F/id1035505740?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/cf/00/a2cf00ae-b7f1-8a4b-8565-27a607da80b7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "一款拥有几十年历史的数字益智游戏，满足你的逻辑挑战，体验数字的魅力！\n\n游戏特色：\n异形数独、舒尔特方块，挑战你的极限，还有教程教你如何解开数独谜题~~~\n\n玩"
+            },
+            {
+              "rank": 95,
+              "name": "香肠派对",
+              "publisher": "X.D. Network Inc.",
+              "category": "游戏",
+              "app_id": "1326730621",
+              "url": "https://apps.apple.com/cn/app/%E9%A6%99%E8%82%A0%E6%B4%BE%E5%AF%B9/id1326730621?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/4b/b5/d14bb517-3446-df45-5aa5-22f5b72f5d99/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "SS28赛季：颤抖吧！僵尸。恐怖来袭，赛季最强武力就在迷雾之中\n\n经典派对新增伯爵身份卡，化身蝙蝠群自由飞行，攻击命中回血！新防具—僵尸头盔＆僵尸护甲，脱战回复"
+            },
+            {
+              "rank": 96,
+              "name": "我的花园世界",
+              "publisher": "厦门麟贝互娱科技有限公司",
+              "category": "游戏",
+              "app_id": "6746321359",
+              "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E8%8A%B1%E5%9B%AD%E4%B8%96%E7%95%8C/id6746321359?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/ca/76/21ca7633-cc46-8f3e-aa56-d827a16436cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "指尖耕耘，清香入怀。玩「我的花园世界」有机会收获真实花束！\n\n《我的花园世界》是一款模拟经营类的花坊营建治愈手游，在游戏里玩家可以种下玫瑰、雏菊、郁金香等数百种"
+            },
+            {
+              "rank": 97,
+              "name": "我的汤姆猫2-地下探险万圣主题派对",
+              "publisher": "Outfit7 Limited",
+              "category": "游戏",
+              "app_id": "1337578317",
+              "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E6%B1%A4%E5%A7%86%E7%8C%AB2-%E5%9C%B0%E4%B8%8B%E6%8E%A2%E9%99%A9%E4%B8%87%E5%9C%A3%E4%B8%BB%E9%A2%98%E6%B4%BE%E5%AF%B9/id1337578317?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/13/24/6b132478-ad4e-6e0d-afa6-066f03e532b3/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.png",
+              "slogan": "超级明星虚拟猫咪将踏上终极宠物冒险之旅，有了你，这将比以往任何时候都更有趣！你最喜爱的有趣朋友已经准备好用他的新服装、惊人技能和特殊功能让你大开眼界。\n\n你能做"
+            },
+            {
+              "rank": 98,
+              "name": "梦想城镇 - Township",
+              "publisher": "Beijing Wei Wo Le Yuan Information and Technology Co., Ltd",
+              "category": "游戏",
+              "app_id": "1612426573",
+              "url": "https://apps.apple.com/cn/app/%E6%A2%A6%E6%83%B3%E5%9F%8E%E9%95%87-township/id1612426573?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/f7/f1/3bf7f1a4-cb84-c931-98f7-57a096022a8f/AppIconChina-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "新版本即将上线！\n《梦想城镇》上新啦！\n\n全新卡牌收藏\n* 全新“海滩收藏”为你带来夏日风情！集齐所有卡牌即可获得专属徽章和其他奖品！\n\n赛季冒险\n* 在欢乐的"
+            },
+            {
+              "rank": 99,
+              "name": "象棋 : 中国象棋",
+              "publisher": "Wuhan Dobest Information Technology Co, Ltd.",
+              "category": "游戏",
+              "app_id": "1019078390",
+              "url": "https://apps.apple.com/cn/app/%E8%B1%A1%E6%A3%8B-%E4%B8%AD%E5%9B%BD%E8%B1%A1%E6%A3%8B/id1019078390?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/d1/81/50d18123-2b1a-b5ce-1c93-3f0a80e7c842/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "象棋是一款具有浓郁中国特色的益智游戏，趣味多多，更有不同类别的残局等你来战！\r\n不断优化的智能算法，让你体验真人对弈的快感；难度随心切换、循序渐进，让你感受中国"
+            },
+            {
+              "rank": 100,
+              "name": "美职篮全明星",
+              "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+              "category": "游戏",
+              "app_id": "6711336814",
+              "url": "https://apps.apple.com/cn/app/%E7%BE%8E%E8%81%8C%E7%AF%AE%E5%85%A8%E6%98%8E%E6%98%9F/id6711336814?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/87/87/f38787b5-fd07-8c01-badc-9b87d71f6de1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《NBA2K All Star》（美职篮全明星）是由NBA正版授权、2K团队携手腾讯联合打造的竞技篮球手游。游戏采用全新的2K引擎研发，沿袭了NBA2K系列在画"
+            }
+          ]
+        },
+        {
+          "label": "日区免费榜",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "お部屋片付け！",
+              "publisher": "Circle Games",
+              "category": "ゲーム",
+              "app_id": "6831317859",
+              "url": "https://apps.apple.com/jp/app/%E3%81%8A%E9%83%A8%E5%B1%8B%E7%89%87%E4%BB%98%E3%81%91/id6831317859?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "物が散らばった寝室の床。マグカップに埋もれたキッチンカウンター。何ひとつ棚に戻っていない書斎。「お部屋片付け！」は、散らかった部屋といくつかのカゴをあなたに渡し"
+            },
+            {
+              "rank": 2,
+              "name": "Meowdoku!",
+              "publisher": "Oakever Games",
+              "category": "ゲーム",
+              "app_id": "6761760135",
+              "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/1a/2f/cc1a2f64-b4d7-bfe8-3f32-eba771163c15/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "心を癒しつつ、頭をフル回転させるゲームをお探しですか？\nMeowdokuへようこそ — 数独の厳密な推論とマインスイーパのスリリングな推理を巧みに融合させた、純"
+            },
+            {
+              "rank": 3,
+              "name": "Tidy House - そうじかたづけ収納アイテムルームズ",
+              "publisher": "Shycheese",
+              "category": "ゲーム",
+              "app_id": "6829605223",
+              "url": "https://apps.apple.com/jp/app/tidy-house-%E3%81%9D%E3%81%86%E3%81%98%E3%81%8B%E3%81%9F%E3%81%A5%E3%81%91%E5%8F%8E%E7%B4%8D%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%BA/id6829605223?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/b9/08/7fb90883-ba1c-6977-0adb-25dda9165546/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "デスクの上が散らかっていますか？ 指先で10分間片付けて、すっきりした気分と達成感を取り戻しましょう。\n\n部屋中にアイテムが散らばっていたら、タップして上部のア"
+            },
+            {
+              "rank": 4,
+              "name": "ひらめき事件簿",
+              "publisher": "ONIGIRI GAMES",
+              "category": "ゲーム",
+              "app_id": "6808048592",
+              "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ひらめき一つで、ピンチをひっくり返せ！\n「ひらめき事件簿」は、3種類の謎解きパズルが遊べる会話ゲームです。\n\n▼クレーマー撃退\nコンビニ、ファミレス、病院の受付"
+            },
+            {
+              "rank": 5,
+              "name": "斬撃豆腐",
+              "publisher": "Mitsuaki Goto",
+              "category": "ゲーム",
+              "app_id": "6852195348",
+              "url": "https://apps.apple.com/jp/app/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/id6852195348?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/ff/9d/0bff9dc4-f26c-a61a-77e8-169ae32ee384/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+              "slogan": "豆腐が、包丁の斬撃をよけながら、まな板の上の3メートルを進みます。\nシェフに着いた時、体は何％残っているか。\n\n指を左右になぞるだけ。1回は1分。\n当たった所は"
+            },
+            {
+              "rank": 6,
+              "name": "ブロックブラスト (Block Blast)",
+              "publisher": "Hungry Studio",
+              "category": "ゲーム",
+              "app_id": "1617391485",
+              "url": "https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-block-blast/id1617391485?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/01/a3/be01a347-4637-76da-4b8b-c2672f753380/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+              "slogan": "一手ごとに思考力と戦略が試されるBlock Blastの世界へようこそ。パズルを解きながら、鮮やかなキューブが弾けるブロック消去の爽快感を味わいましょう。毎日新"
+            },
+            {
+              "rank": 7,
+              "name": "LINE：ディズニー ツムツム",
+              "publisher": "LINE Corporation",
+              "category": "ゲーム",
+              "app_id": "724594093",
+              "url": "https://apps.apple.com/jp/app/line-%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%83%84%E3%83%A0%E3%83%84%E3%83%A0/id724594093?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/21/34/83213424-a0cd-ff6c-cb1a-d05270705136/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.png",
+              "slogan": "ディズニーストアで大人気のぬいぐるみTSUM TSUM(ツムツム)を集めてつなげる簡単パズルゲームがLINEに登場！\nミッキーマウスや､ドナルドダック､くまのプ"
+            },
+            {
+              "rank": 8,
+              "name": "トップロード",
+              "publisher": "GAME SPARK PTE. LTD.",
+              "category": "ゲーム",
+              "app_id": "6767834940",
+              "url": "https://apps.apple.com/jp/app/%E3%83%88%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89/id6767834940?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/20/41/8b20416d-0866-0798-dfbd-de3954e9de41/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ポチポチするだけで王様になれる！\n無料ダウンロード！開けばすぐに遊べる！\n\n極悪非道のキバ帝国が、\nこの地の人々を苦しめている！\nいざ！若き領主に大変身！\n敵を"
+            },
+            {
+              "rank": 9,
+              "name": "Bus Fever Party! バス渋滞脱出",
+              "publisher": "Lumi Games",
+              "category": "ゲーム",
+              "app_id": "6746743297",
+              "url": "https://apps.apple.com/jp/app/bus-fever-party-%E3%83%90%E3%82%B9%E6%B8%8B%E6%BB%9E%E8%84%B1%E5%87%BA/id6746743297?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Bus Fever Party!へようこそ！究極の交通渋滞脱出チャレンジに挑戦しよう！\nBus Fever Party!の世界では、交通の混乱と戦略的なパズル解"
+            },
+            {
+              "rank": 10,
+              "name": "Block Out! - Color Sort Puzzle",
+              "publisher": "Grand Games A.Ş.",
+              "category": "ゲーム",
+              "app_id": "6752672568",
+              "url": "https://apps.apple.com/jp/app/block-out-color-sort-puzzle/id6752672568?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/a7/0a/38a70aab-bd60-6591-3dd0-ef4034e3010f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Block Out! の世界へようこそ！各レベルが生きているように感じられるブロックパズルゲームです。カラフルなブロックをスライドさせて目標に合わせながら、動く"
+            },
+            {
+              "rank": 11,
+              "name": "Base Demolish",
+              "publisher": "Voodoo",
+              "category": "ゲーム",
+              "app_id": "6797715356",
+              "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/f1/68/46f16804-afe4-74dc-c083-20b0311ea4cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+            },
+            {
+              "rank": 12,
+              "name": "リング回転 (Rotate Rings)",
+              "publisher": "Nebula Studio",
+              "category": "ゲーム",
+              "app_id": "6793924927",
+              "url": "https://apps.apple.com/jp/app/%E3%83%AA%E3%83%B3%E3%82%B0%E5%9B%9E%E8%BB%A2-rotate-rings/id6793924927?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/96/9b/45969b3a-1baa-8668-1a6e-2c7dda5a4d71/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "回して、揃えて、ロック解除！『Rotate Rings』へようこそ——頭脳を研ぎ澄まし、心地よいリラックスをもたらす究極の3D空間パズルゲームです。\n複雑に組み"
+            },
+            {
+              "rank": 13,
+              "name": "Roblox (ロブロックス)",
+              "publisher": "Roblox Corporation",
+              "category": "ゲーム",
+              "app_id": "431946152",
+              "url": "https://apps.apple.com/jp/app/roblox-%E3%83%AD%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B9/id431946152?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/78/36/6b783672-cb80-8caa-54d7-2def83f5d14c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "Roblox（ロブロックス） – さまざまなジャンルのゲーム数百万種を無料でプレイ。\n\nRobloxには、どんなプレイヤーにも対応できるあらゆるゲームが揃ってい"
+            },
+            {
+              "rank": 14,
+              "name": "どこでもパーティーゲーム「どこパ」：ワードウルフオンライン",
+              "publisher": "Qdan Inc.",
+              "category": "ゲーム",
+              "app_id": "1529747588",
+              "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%93%E3%81%A7%E3%82%82%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0-%E3%81%A9%E3%81%93%E3%83%91-%E3%83%AF%E3%83%BC%E3%83%89%E3%82%A6%E3%83%AB%E3%83%95%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3/id1529747588?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/41/fb/4641fbad-c0c1-d056-91e2-7c18b1cb356e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "対面のオフラインでも、通話のオンラインでも！たくさんのパーティーゲームを1つのアプリで！\nどこでもいろんなパーティーゲームが楽しめる「どこパ」。\n\n＜遊べるゲー"
+            },
+            {
+              "rank": 15,
+              "name": "マージバブル (Merge Bubbles)：ワードゲーム",
+              "publisher": "Cheer Games",
+              "category": "ゲーム",
+              "app_id": "6766297786",
+              "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%90%E3%83%96%E3%83%AB-merge-bubbles-%E3%83%AF%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/id6766297786?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/3f/d5/b53fd5f6-19f1-7e91-857d-bc16dd20e5e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "マージバブルは、言葉の連想とリラックスできるバブルマージのゲームプレイを組み合わせた、新鮮で満足感のあるワードパズルゲームです。同じ言葉のバブルをマージして、隠"
+            },
+            {
+              "rank": 16,
+              "name": "Sled Surfers - ファーズ - 坂冒険",
+              "publisher": "Crazy Labs",
+              "category": "ゲーム",
+              "app_id": "6744975195",
+              "url": "https://apps.apple.com/jp/app/sled-surfers-%E3%83%95%E3%82%A1%E3%83%BC%E3%82%BA-%E5%9D%82%E5%86%92%E9%99%BA/id6744975195?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "『スレッドサーファーズ』は、雪に覆われた斜面を駆け下り、障害物を避け、フリップを決め、新しいソリやキャラクターをアンロックするスピード感あふれる冬のソリゲームで"
+            },
+            {
+              "rank": 17,
+              "name": "Yarn Sort Craze!",
+              "publisher": "Brave HK Limited",
+              "category": "ゲーム",
+              "app_id": "6838203800",
+              "url": "https://apps.apple.com/jp/app/yarn-sort-craze/id6838203800?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/60/5f/9d605f28-f2c7-daff-5a6b-0c3ab6a1a2b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Yarn Sort Puzzle!は、からまった糸で作られたカラフルな絵が各ステージに隠されている、爽快な毛糸パズルゲームです。正しい毛糸を選び、絵から糸を引き"
+            },
+            {
+              "rank": 18,
+              "name": "大富豪 Online",
+              "publisher": "Sorairo,inc.",
+              "category": "ゲーム",
+              "app_id": "895700579",
+              "url": "https://apps.apple.com/jp/app/%E5%A4%A7%E5%AF%8C%E8%B1%AA-online/id895700579?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/7e/c7/857ec709-f2d8-13d8-a0cd-2386917a7b86/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "*****************************************************\n◆◆　１３００万ダウンロード突破！　 ◆◆\nApp "
+            },
+            {
+              "rank": 19,
+              "name": "Colony Flow!",
+              "publisher": "ABI GLOBAL LTD.",
+              "category": "ゲーム",
+              "app_id": "6779167923",
+              "url": "https://apps.apple.com/jp/app/colony-flow/id6779167923?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/3f/62/cf3f62ed-bc3f-259b-ab1e-92206674b5c1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Colony Flowへようこそ！小さなアリたちがそれぞれの役目をこなす、のんびり楽しめるアリのコロニーパズルです。ボックスをタップすると働きアリたちが次々と飛"
+            },
+            {
+              "rank": 20,
+              "name": "麻雀ブラスト (Mahjong Blast)",
+              "publisher": "Nebula Studio",
+              "category": "ゲーム",
+              "app_id": "6747492600",
+              "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/b3/93/88b393de-e114-042a-2c88-c380b8ee3638/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "Mahjong Blast — クラシック麻雀・まーじゃん無料タイルゲーム\n\nMahjong Blast は、麻雀 と まーじゃん を中核にした\nまーじゃん無料"
+            },
+            {
+              "rank": 21,
+              "name": "モンスターサバイバル",
+              "publisher": "Farlight Games",
+              "category": "ゲーム",
+              "app_id": "6741567125",
+              "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB/id6741567125?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/dc/36/d3dc365a-3f05-7785-230c-4ec629b6d571/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "【収集！100種類以上のタタを手軽にゲット！】\nどこにでもいるようなデザインはもう卒業！よだれを垂らすフルッグ、しょんぼり顔のナンモナイシ……どのタタもかわいさ"
+            },
+            {
+              "rank": 22,
+              "name": "キングショット",
+              "publisher": "Century Games Pte. Ltd.",
+              "category": "ゲーム",
+              "app_id": "6739554056",
+              "url": "https://apps.apple.com/jp/app/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88/id6739554056?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/80/53/748053e5-44ce-e158-4b4e-c00365704325/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "《キングショット》中世を舞台にした戦略シミュレーション×放置サバイバルゲーム！ユニークで奥深いゲーム性を楽しもう！\n\n突如として起こった反乱、王朝の混乱、絶え間"
+            },
+            {
+              "rank": 23,
+              "name": "モンスターハンターアウトランダーズ",
+              "publisher": "Level Infinite",
+              "category": "ゲーム",
+              "app_id": "6444520814",
+              "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%A2%E3%82%A6%E3%83%88%E3%83%A9%E3%83%B3%E3%83%80%E3%83%BC%E3%82%BA/id6444520814?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/46/17/454617b7-4bbf-3358-c980-8c56d9e019b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "『モンスターハンターアウトランダーズ』は、CAPCOMの正式ライセンスを受け、TiMi Studio Groupが開発する「モンスターハンター」シリーズの最新作"
+            },
+            {
+              "rank": 24,
+              "name": "Light Wars AR: Paintball",
+              "publisher": "Sunbird Creative Labs LLC",
+              "category": "ゲーム",
+              "app_id": "6850826004",
+              "url": "https://apps.apple.com/jp/app/light-wars-ar-paintball/id6850826004?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/55/00/ac5500f2-e724-adfb-0143-f319624a933e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "For adults 18+. Light Wars AR: Paintball turns your phone into a paintball marke"
+            },
+            {
+              "rank": 25,
+              "name": "マジックソート (Magic Sort!)",
+              "publisher": "Grand Games A.Ş.",
+              "category": "ゲーム",
+              "app_id": "6499209744",
+              "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%BD%E3%83%BC%E3%83%88-magic-sort/id6499209744?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a9/63/9da9638a-f4d7-f2e5-4f64-6b0ad4984d9a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "マジックソートを発見！ 色を混ぜて、水のひとしずくごとにミステリーの世界へと踏み出しましょう。\nこれはただのゲームではありません。魅力あふれるパズルを解きながら"
+            },
+            {
+              "rank": 26,
+              "name": "グルメ・ジャーニー",
+              "publisher": "Century Games Pte. Ltd.",
+              "category": "ゲーム",
+              "app_id": "6471045672",
+              "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AB%E3%83%A1-%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8B%E3%83%BC/id6471045672?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/b7/16/bfb7166e-1a70-fe5e-f6a5-9d58ec884c33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "指先ひとつで世界旅行！新感覚『旅する』マージパズル登場！\n\n「グルメ・ジャーニー」のルールはとっても簡単！同じ食材を重ねて、新しい料理に進化させるだけ！サクサク"
+            },
+            {
+              "rank": 27,
+              "name": "ホワイトアウト・サバイバル",
+              "publisher": "Century Games Pte. Ltd.",
+              "category": "ゲーム",
+              "app_id": "6443575749",
+              "url": "https://apps.apple.com/jp/app/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%A2%E3%82%A6%E3%83%88-%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB/id6443575749?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/13/0c/b9130c65-b9a4-c9e3-539f-c2a2e0cc70ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "6億人が遊ぶ唯一無二の氷雪スマホゲーム！サクッと爽快！みんなで極寒サバイバル ！\n\n猛吹雪に襲われ、かつての世界は崩壊。人類の文明の灯火は、氷雪の中で今にも消え"
+            },
+            {
+              "rank": 28,
+              "name": "まちかどマート | コンビニ経営ゲーム",
+              "publisher": "Ferris Inc.",
+              "category": "ゲーム",
+              "app_id": "6832955562",
+              "url": "https://apps.apple.com/jp/app/%E3%81%BE%E3%81%A1%E3%81%8B%E3%81%A9%E3%83%9E%E3%83%BC%E3%83%88-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%E7%B5%8C%E5%96%B6%E3%82%B2%E3%83%BC%E3%83%A0/id6832955562?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/c2/06/84c20628-aabf-71b7-e829-88f583bf5b39/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+              "slogan": "まちかどの小さなコンビニの店長になって、あなたのお店を育てるゲームです。\n\n段ボールを運んで棚に商品を並べ、レジでお客さんの商品を読み取って会計。売れたお金で発"
+            },
+            {
+              "rank": 29,
+              "name": "ヴィータ麻雀(Vita Mahjong)",
+              "publisher": "Vita Studio",
+              "category": "ゲーム",
+              "app_id": "6468921495",
+              "url": "https://apps.apple.com/jp/app/%E3%83%B4%E3%82%A3%E3%83%BC%E3%82%BF%E9%BA%BB%E9%9B%80-vita-mahjong/id6468921495?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/8d/70/0c8d705c-fe3d-cc29-3faa-22e408e4b5c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Vita麻雀は高齢者のためのカードゲームです。革新とクラシックゲームを組み合わせたマッチングゲームが発売されて嬉しいです。大きなタイルとユーザーフレンドリーで目"
+            },
+            {
+              "rank": 30,
+              "name": "にゃんこ大戦争",
+              "publisher": "ponos corporation",
+              "category": "ゲーム",
+              "app_id": "547145938",
+              "url": "https://apps.apple.com/jp/app/%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E5%A4%A7%E6%88%A6%E4%BA%89/id547145938?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/6b/08/a66b083a-5b11-1629-5df7-13de86ecaa96/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "にゃんこ大戦争は全世界累計1億2000万DL達成！\n世界中で大人気！ 誰でもお手軽プレイ!!\nにゃんこバトルゲーム!!\n「キモかわにゃんこ」が日本を、未来を、\n"
+            },
+            {
+              "rank": 31,
+              "name": "妖怪ウォッチ ぷにぷに",
+              "publisher": "Level-5 Inc.",
+              "category": "ゲーム",
+              "app_id": "1032346221",
+              "url": "https://apps.apple.com/jp/app/%E5%A6%96%E6%80%AA%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81-%E3%81%B7%E3%81%AB%E3%81%B7%E3%81%AB/id1032346221?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/0d/e8/ec0de883-afac-de9b-c4a0-71b5256fc32f/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+              "slogan": "あの「妖怪ウォッチ」が\n”ぷにっ”とパズルでスマホゲームに！\n\nジバニャンやコマさんなど、みんなが大好きな妖怪が\nぷにぷに感が気持ちいい“妖怪ぷに”になったよ！"
+            },
+            {
+              "rank": 32,
+              "name": "ブロスタ",
+              "publisher": "Supercell",
+              "category": "ゲーム",
+              "app_id": "1229016807",
+              "url": "https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%82%B9%E3%82%BF/id1229016807?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "白熱の3対3、そしてサバイバルマルチプレイを楽しめるモバイルゲーム！3分間で展開する様々なゲームモード… 友達と共闘するもよし、一人で戦うもよし。\n\n強力な必殺"
+            },
+            {
+              "rank": 33,
+              "name": "白銀の城",
+              "publisher": "ELEMENTA GAMES PTE. LTD.",
+              "category": "ゲーム",
+              "app_id": "6758292278",
+              "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+              "slogan": "さまざまな事件を追い、個性豊かな仲間たちと出会いながら、人と交わり、探り、推理し、そして戦う。不動産王を目指すも、お気に入りのカフェに入り浸るも、すべてはあなた"
+            },
+            {
+              "rank": 34,
+              "name": "タウンシップ (Township)",
+              "publisher": "Playrix",
+              "category": "ゲーム",
+              "app_id": "638689075",
+              "url": "https://apps.apple.com/jp/app/%E3%82%BF%E3%82%A6%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97-township/id638689075?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/20/7e/df207eb8-50ed-9c49-7e46-c35de6e3f1a6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "夢の街をつくろう！\n\nようこそ『Township』へ！市長になって自分の街づくりと農場が楽しめるワクワクのゲーム！\n住宅、工場、公共の建物を建設し、農場で作物を"
+            },
+            {
+              "rank": 35,
+              "name": "Hole It 3D",
+              "publisher": "SUPERSONIC STUDIOS LTD",
+              "category": "ゲーム",
+              "app_id": "6740699102",
+              "url": "https://apps.apple.com/jp/app/hole-it-3d/id6740699102?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/de/9b/28de9b5f-edd3-ad2d-ac57-3872c07570c8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
+            },
+            {
+              "rank": 36,
+              "name": "フードスター（Foodstars）:マージ & クック",
+              "publisher": "Happibits",
+              "category": "ゲーム",
+              "app_id": "6753862216",
+              "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%BC%E3%83%89%E3%82%B9%E3%82%BF%E3%83%BC-foodstars-%E3%83%9E%E3%83%BC%E3%82%B8-%E3%82%AF%E3%83%83%E3%82%AF/id6753862216?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/51/d6/9b51d6a9-f268-253d-0ea1-a35e3e0c2653/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "スターシェフになる夢を持っている？今がチャンス！\nミシュランのスターシェフの下、パリのキッチンでマカロンを仕上げる秘密を学ぶことを想像したことがある？\nフードス"
+            },
+            {
+              "rank": 37,
+              "name": "雀魂 -じゃんたま-",
+              "publisher": "Yostar, Inc.",
+              "category": "ゲーム",
+              "app_id": "1469186379",
+              "url": "https://apps.apple.com/jp/app/%E9%9B%80%E9%AD%82-%E3%81%98%E3%82%83%E3%82%93%E3%81%9F%E3%81%BE/id1469186379?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/52/7c/ca527cf2-97d0-5b57-5d7c-3ba1dcccc2a5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "かわいいキャラクターと共に派手な演出が楽しめる基本無料のオンライン麻雀ゲームが登場！\n対局で白熱の体験ができる《雀魂 じゃんたま》を体験しよう！\n\n【雀魂の特徴"
+            },
+            {
+              "rank": 38,
+              "name": "漢字分解パズル",
+              "publisher": "SUNNY HK",
+              "category": "ゲーム",
+              "app_id": "6771681142",
+              "url": "https://apps.apple.com/jp/app/%E6%BC%A2%E5%AD%97%E5%88%86%E8%A7%A3%E3%83%91%E3%82%BA%E3%83%AB/id6771681142?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/60/78/6c607896-d4e6-5575-b0b5-0ba675b17e97/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "漢字の美しさと奥深さを再発見！ 「漢字分解パズル」は、中国古典美学と文字分解の楽しさが融合したカジュアルパズルゲームです。文字の固定観念を捨て、鋭い観察力で筆画"
+            },
+            {
+              "rank": 39,
+              "name": "eFootball™",
+              "publisher": "KONAMI",
+              "category": "ゲーム",
+              "app_id": "1117270703",
+              "url": "https://apps.apple.com/jp/app/efootball/id1117270703?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/ff/fc/08fffca4-d71d-9130-a64a-d1a96e47af79/PesMobile-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "精細なグラフィックとリアルな操作性の本格サッカーアクションゲーム。\n世界中のクラブ・代表チームの現役選手やレジェンドを獲得・育成し、自由に編成したあなただけのチ"
+            },
+            {
+              "rank": 40,
+              "name": "Dino Dig Tycoon",
+              "publisher": "SF NET",
+              "category": "ゲーム",
+              "app_id": "6835367272",
+              "url": "https://apps.apple.com/jp/app/dino-dig-tycoon/id6835367272?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/5a/e6/7d5ae661-1991-8312-d581-8feafe9d2a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Ready to dig up the past? Welcome to Dino Dig Tycoon!\nGrab your tools and start "
+            },
+            {
+              "rank": 41,
+              "name": "ねこ探し 2 (Find The Cat 2)",
+              "publisher": "Agave Games",
+              "category": "ゲーム",
+              "app_id": "6758662578",
+              "url": "https://apps.apple.com/jp/app/%E3%81%AD%E3%81%93%E6%8E%A2%E3%81%97-2-find-the-cat-2/id6758662578?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/d5/48/5ed5488b-6914-58e6-f31d-80319bfc7761/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "「Find The Cat」シリーズのまったく新しい冒険へようこそ。カラフルな世界を探検する準備はできましたか？\n\nそれぞれのシーンには、生き生きとしたディテー"
+            },
+            {
+              "rank": 42,
+              "name": "Food Hunt: Pixel Puzzle",
+              "publisher": "FUNFINITY PTE. LTD",
+              "category": "ゲーム",
+              "app_id": "6769314786",
+              "url": "https://apps.apple.com/jp/app/food-hunt-pixel-puzzle/id6769314786?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/a8/c7/59a8c7c4-87b8-8bfd-1283-ae87d3e39ebe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Every level is a pixel art masterpiece. Your ants will devour it - one color at "
+            },
+            {
+              "rank": 43,
+              "name": "Nut Stack: Sort Puzzle",
+              "publisher": "Nova Games Technology Limited",
+              "category": "ゲーム",
+              "app_id": "6791946629",
+              "url": "https://apps.apple.com/jp/app/nut-stack-sort-puzzle/id6791946629?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/95/d7/3f95d728-4aae-3f73-d2a5-b849656ad79a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Welcome to Nut Stack：Sort Puzzle, the relaxing sorting game where colorful nuts "
+            },
+            {
+              "rank": 44,
+              "name": "パラノイズ",
+              "publisher": "ZigZaGame Inc.",
+              "category": "ゲーム",
+              "app_id": "6639605332",
+              "url": "https://apps.apple.com/jp/app/%E3%83%91%E3%83%A9%E3%83%8E%E3%82%A4%E3%82%BA/id6639605332?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/de/26/6ade26cd-ad91-a406-fc4f-8fe8f137154d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "巨大な何かが岐阜県山岳部に墜落してから11年。\n稽古場で木刀を振るう盲目の青年は、その声に導かれる。第29回日本アカデミー賞・最優秀音楽賞受賞作曲家の佐藤直紀が"
+            },
+            {
+              "rank": 45,
+              "name": "STYLZ（スタイルズ）: 着せ替え・ファッションゲーム",
+              "publisher": "NAVER Z Japan Corp.",
+              "category": "ゲーム",
+              "app_id": "6761049663",
+              "url": "https://apps.apple.com/jp/app/stylz-%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%82%BA-%E7%9D%80%E3%81%9B%E6%9B%BF%E3%81%88-%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0/id6761049663?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/47/7c/37477c7a-e9ed-5411-9ed5-84378fb82214/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ZEPETOの制作チームが贈る、新作着せ替えゲーム『STYLZ』。  \n自分だけのコーデを完成させ、お客さまのリクエストをスタイリングで叶えよう。世界中のプレイ"
+            },
+            {
+              "rank": 46,
+              "name": "Cutie Sort - ねこソート かわいい色分けゲーム",
+              "publisher": "Ladaneta Games",
+              "category": "ゲーム",
+              "app_id": "6796547048",
+              "url": "https://apps.apple.com/jp/app/cutie-sort-%E3%81%AD%E3%81%93%E3%82%BD%E3%83%BC%E3%83%88-%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84%E8%89%B2%E5%88%86%E3%81%91%E3%82%B2%E3%83%BC%E3%83%A0/id6796547048?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/2c/b7/cd2cb76e-608b-e3a9-6e38-809223c42a9f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "ようこそ！『Cutie Sort』は、パズル好きのために作られた純粋なロジック脳トレゲームです。空間認識とリラックスできる脳トレが完璧に融合しています。焦らせる"
+            },
+            {
+              "rank": 47,
+              "name": "Pokémon Champions",
+              "publisher": "The Pokemon Company",
+              "category": "ゲーム",
+              "app_id": "6741503079",
+              "url": "https://apps.apple.com/jp/app/pok%C3%A9mon-champions/id6741503079?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/f3/4f/d1f34fbe-da22-f704-e7fd-be7b5f6047e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "【ポケモンバトルをスマートフォンで楽しもう！】\nスマートフォンで気軽にポケモンバトルを楽しみましょう！\n\n■気軽にポケモンバトル！\n『Pokémon Champ"
+            },
+            {
+              "rank": 48,
+              "name": "Z ルート：リデンプション",
+              "publisher": "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED",
+              "category": "ゲーム",
+              "app_id": "6762268182",
+              "url": "https://apps.apple.com/jp/app/z-%E3%83%AB%E3%83%BC%E3%83%88-%E3%83%AA%E3%83%87%E3%83%B3%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3/id6762268182?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/18/a1/2c18a151-7a11-5fcd-edbc-52c7e9d91bff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "この世界はすでに灰燼と化し、ゾンビがすべてを支配している。Z Route——それは最後の救済へと続く道、終末の死闘が繰り広げられる戦場だ。逃げ場はない。ただ銃を"
+            },
+            {
+              "rank": 49,
+              "name": "Shoot & Hide",
+              "publisher": "Crazy Labs",
+              "category": "ゲーム",
+              "app_id": "6747033069",
+              "url": "https://apps.apple.com/jp/app/shoot-hide/id6747033069?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Test your timing and reflexes in a fast, satisfying game of risk and precision. "
+            },
+            {
+              "rank": 50,
+              "name": "ワードウルフ決定版【新・人狼ゲーム】ワード人狼アプリ",
+              "publisher": "Qdan Inc.",
+              "category": "ゲーム",
+              "app_id": "1222278363",
+              "url": "https://apps.apple.com/jp/app/%E3%83%AF%E3%83%BC%E3%83%89%E3%82%A6%E3%83%AB%E3%83%95%E6%B1%BA%E5%AE%9A%E7%89%88-%E6%96%B0-%E4%BA%BA%E7%8B%BC%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%AF%E3%83%BC%E3%83%89%E4%BA%BA%E7%8B%BC%E3%82%A2%E3%83%97%E3%83%AA/id1222278363?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/26/6e/02266e97-e3d9-13b3-bfca-357673d12f86/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "お題を全刷新！1400問以上（約230時間分！）\n\n初めての人も、すぐに遊べる安心の機能の搭載！\n\n「約5分」で遊べる緊迫の心理・推理ゲーム！\n\nもちろん「無料"
+            },
+            {
+              "rank": 51,
+              "name": "Tidy Room Buster: お片づけパズル",
+              "publisher": "UNICO STUDIO",
+              "category": "ゲーム",
+              "app_id": "6835926109",
+              "url": "https://apps.apple.com/jp/app/tidy-room-buster-%E3%81%8A%E7%89%87%E3%81%A5%E3%81%91%E3%83%91%E3%82%BA%E3%83%AB/id6835926109?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/09/9d/fd099d2d-1976-a427-50d5-0ba88e354674/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "散らかった部屋に、山積みのアイテム。どこから始めますか？ Tidy Room Busterは、日常の散らかりを気持ちよく解ける仕分けパズルに変えるゲームです。見"
+            },
+            {
+              "rank": 52,
+              "name": "Warline: スナイパー・スクワッド",
+              "publisher": "Powerfantasy",
+              "category": "ゲーム",
+              "app_id": "6742809194",
+              "url": "https://apps.apple.com/jp/app/warline-%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%91%E3%83%BC-%E3%82%B9%E3%82%AF%E3%83%AF%E3%83%83%E3%83%89/id6742809194?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/f9/88/c3f98860-71f7-7130-8025-d0c64cea71b5/AppIcon-Global-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "シューティングとリアルタイムストラテジーが融合！エリート狙撃手かつ陸・海・空軍の最高指揮官となり、戦場を支配せよ！\n\n一撃必殺の腕で戦況をひっくり返せ\n• 逆転"
+            },
+            {
+              "rank": 53,
+              "name": "Butcher Hero：放置系アクションRPG",
+              "publisher": "MULTICAST GAMES LIMITED",
+              "category": "ゲーム",
+              "app_id": "6757722046",
+              "url": "https://apps.apple.com/jp/app/butcher-hero-%E6%94%BE%E7%BD%AE%E7%B3%BB%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3rpg/id6757722046?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/71/1c/a6711ca5-b357-c711-c956-fe39c54427ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Butcher - hook & consume\nEvery hooked and consumed enemy = a permanent stat boos"
+            },
+            {
+              "rank": 54,
+              "name": "PLAYFIELD - 10競技のスポーツゲーム",
+              "publisher": "IBUKI YOSHIDA",
+              "category": "ゲーム",
+              "app_id": "6847426938",
+              "url": "https://apps.apple.com/jp/app/playfield-10%E7%AB%B6%E6%8A%80%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%B2%E3%83%BC%E3%83%A0/id6847426938?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/57/85/b257853d-458a-2e63-06da-febce6484d02/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "10のスポーツを、ひとつのアプリで。\nバレー、バドミントン、テニス、サッカー、卓球、バスケ、野球、ゴルフ、ピックルボール、ボウリング。スパイクもダンクもホームラ"
+            },
+            {
+              "rank": 55,
+              "name": "ゴシップハーバー：マージ & ストーリー",
+              "publisher": "Microfun Limited",
+              "category": "ゲーム",
+              "app_id": "1623318294",
+              "url": "https://apps.apple.com/jp/app/%E3%82%B4%E3%82%B7%E3%83%83%E3%83%97%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC-%E3%83%9E%E3%83%BC%E3%82%B8-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC/id1623318294?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/06/08/1d0608da-4fb9-898d-80b0-a2f205938f5c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ゴシップハーバーへようこそ！\n離婚、裏切り、破壊——クインのブリムウェーブでの平穏な暮らしが少しずつ狂い始めている。クインとともにこの島の秘密を探り、事件の黒幕"
+            },
+            {
+              "rank": 56,
+              "name": "ちいかわぽけっと",
+              "publisher": "Applibot Inc.",
+              "category": "ゲーム",
+              "app_id": "6596745408",
+              "url": "https://apps.apple.com/jp/app/%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%81%BD%E3%81%91%E3%81%A3%E3%81%A8/id6596745408?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/04/3a/b9043ab1-d688-7208-70be-5e25a4c86a02/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ちいかわ初のスマートフォン向けアプリ「ちいかわぽけっと」\nイラストレーター・ナガノによる人気漫画「ちいかわ」がスマートフォンアプリになって登場！\n\n◆「ちいかわ"
+            },
+            {
+              "rank": 57,
+              "name": "ホロライブ麻雀 -ホロじゃん-",
+              "publisher": "Aiming Inc.",
+              "category": "ゲーム",
+              "app_id": "6762111285",
+              "url": "https://apps.apple.com/jp/app/%E3%83%9B%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96%E9%BA%BB%E9%9B%80-%E3%83%9B%E3%83%AD%E3%81%98%E3%82%83%E3%82%93/id6762111285?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/d1/d6/d9d1d6ce-9c03-5f2d-2842-644610f9ef30/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "今度の推し活は、麻雀だ！\nホロライブ公式オンライン麻雀ゲームが登場！\n好きなスタンプや麻雀牌をカスタマイズして、いろんなモードで対局できる！\n推しタレントを選ん"
+            },
+            {
+              "rank": 58,
+              "name": "ロイヤルキングダム (Royal Kingdom)",
+              "publisher": "Dream Games",
+              "category": "ゲーム",
+              "app_id": "1606549505",
+              "url": "https://apps.apple.com/jp/app/%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0-royal-kingdom/id1606549505?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/2b/7a/e52b7ae1-854a-b74f-5cb6-e71f03d8ad1c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "「Royal Match」のクリエイターが最新のマッチ3パズル・アドベンチャー、「Royal Kingdom」をリリース！ 王家の新たなメンバーが登場！\n \n "
+            },
+            {
+              "rank": 59,
+              "name": "フォートナイト",
+              "publisher": "Epic Games Inc.",
+              "category": "ゲーム",
+              "app_id": "6483539426",
+              "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%88%E3%83%8A%E3%82%A4%E3%83%88/id6483539426?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "フォートナイトでフレンドと敵味方に分かれて戦おう。バトルロイヤル、ゼロビルド、Blitzで最後まで生き残り、ハイペースなリロードでスクワッドを勝利に導き、レゴ®"
+            },
+            {
+              "rank": 60,
+              "name": "大富豪 マスター",
+              "publisher": "Cross Field Inc.",
+              "category": "ゲーム",
+              "app_id": "1460352677",
+              "url": "https://apps.apple.com/jp/app/%E5%A4%A7%E5%AF%8C%E8%B1%AA-%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/id1460352677?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/b2/53/cdb2538e-e2d6-94fd-b42c-6a046315a1ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "大富豪マスターは無料で楽しめる定番ゲームです。\r\n～初心者から上級者までいつでもどこでも遊べる無料大富豪アプリ～\r\n\r\n■遊び方と特徴\r\n多数のローカルルールに"
+            },
+            {
+              "rank": 61,
+              "name": "ハローキティ：マイドリームストア",
+              "publisher": "ACTGames Co., Ltd.",
+              "category": "ゲーム",
+              "app_id": "6736896540",
+              "url": "https://apps.apple.com/jp/app/%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%AD%E3%83%86%E3%82%A3-%E3%83%9E%E3%82%A4%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%B9%E3%83%88%E3%82%A2/id6736896540?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/4e/d8/c14ed882-3b82-1e9a-39a7-da1df4be4bc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "みんなが遊びに来なくなり、廃れてしまったショッピングタウンを見て悲しむハローキティとクロミ。\nここはもう、みんなのための夢の空間ではなくなってしまいました。\nで"
+            },
+            {
+              "rank": 62,
+              "name": "魔法のタイルズ 3™: 音ゲー ピアノタイル",
+              "publisher": "Amanotes Pte. Ltd.",
+              "category": "ゲーム",
+              "app_id": "1443446174",
+              "url": "https://apps.apple.com/jp/app/%E9%AD%94%E6%B3%95%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%AB%E3%82%BA-3-%E9%9F%B3%E3%82%B2%E3%83%BC-%E3%83%94%E3%82%A2%E3%83%8E%E3%82%BF%E3%82%A4%E3%83%AB/id1443446174?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/02/18/5b0218e5-8caa-f9c9-0d94-b9e9b92a4ad4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "一年で一番大切な瞬間を、リズムにのって楽しみましょう！ヒット曲のビートで、魂ごとを音楽にのせていきましょう。\n\n\nMagic Tiles 3では、ポップス、ラッ"
+            },
+            {
+              "rank": 63,
+              "name": "ふつうのビンゴ 人気のパーティーゲームで使える抽選アプリ",
+              "publisher": "BAIBAI, Inc.",
+              "category": "ゲーム",
+              "app_id": "1082797006",
+              "url": "https://apps.apple.com/jp/app/%E3%81%B5%E3%81%A4%E3%81%86%E3%81%AE%E3%83%93%E3%83%B3%E3%82%B4-%E4%BA%BA%E6%B0%97%E3%81%AE%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E6%8A%BD%E9%81%B8%E3%82%A2%E3%83%97%E3%83%AA/id1082797006?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/ab/52/51ab5263-632d-0ce6-cbcb-6cfae6800c75/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+              "slogan": "ふつうシリーズ第11弾！！\nふつうのビンゴです。\nふつうに楽しみましょう。\n\nパーティーで使えるビンゴアプリの決定版！\nこれさえ入れときゃ間違いない！\n\n便利な"
+            },
+            {
+              "rank": 64,
+              "name": "トリミン2！-トリッキーミーン2 いじわる脳トレパズルゲーム",
+              "publisher": "FTY LLC.",
+              "category": "ゲーム",
+              "app_id": "6758080238",
+              "url": "https://apps.apple.com/jp/app/%E3%83%88%E3%83%AA%E3%83%9F%E3%83%B32-%E3%83%88%E3%83%AA%E3%83%83%E3%82%AD%E3%83%BC%E3%83%9F%E3%83%BC%E3%83%B32-%E3%81%84%E3%81%98%E3%82%8F%E3%82%8B%E8%84%B3%E3%83%88%E3%83%AC%E3%83%91%E3%82%BA%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0/id6758080238?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/35/87/db358700-c95b-21dc-a050-056f26e8babe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "あの“トリミン”に続編登場！『トリッキーミーン2』リリース！\n\nアイテムを動かしてイラストを変化させる、いじわる謎解きゲームがパワーアップ！\n前作で好評だった「"
+            },
+            {
+              "rank": 65,
+              "name": "Jewel Coloring",
+              "publisher": "Ta Ta Game Technology Limited",
+              "category": "ゲーム",
+              "app_id": "6759081967",
+              "url": "https://apps.apple.com/jp/app/jewel-coloring/id6759081967?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/87/25/6e8725c6-4521-37ac-a63d-dea2cc054004/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ジュエルカラーリング：ピクセルアートパズルで輝きと創造を\n輝く宝石が織りなす鮮やかな世界へようこそ！ここでは、創造性とパズルを解く楽しさが完璧に調和しています。"
+            },
+            {
+              "rank": 66,
+              "name": "きりごこち - 髪を切るヘアサロンゲーム",
+              "publisher": "EMU KAMADA",
+              "category": "ゲーム",
+              "app_id": "6853217521",
+              "url": "https://apps.apple.com/jp/app/%E3%81%8D%E3%82%8A%E3%81%94%E3%81%93%E3%81%A1-%E9%AB%AA%E3%82%92%E5%88%87%E3%82%8B%E3%83%98%E3%82%A2%E3%82%B5%E3%83%AD%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0/id6853217521?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/eb/6b/2ceb6bbe-f01f-3adf-a2b6-238f5597aa94/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+              "slogan": "好きな髪を、好きなだけ。\n「きりごこち」は、髪を切る気持ちよさをじっくり味わう、3Dのヘアサロンです。\n\n2万本以上の髪を1本ずつ計算しているので、切ったところ"
+            },
+            {
+              "rank": 67,
+              "name": "Sand Blocks: Drop Puzzle",
+              "publisher": "Rollic Games",
+              "category": "ゲーム",
+              "app_id": "6757140488",
+              "url": "https://apps.apple.com/jp/app/sand-blocks-drop-puzzle/id6757140488?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/f6/27/e4f627dd-4d60-9c04-d39a-792c61fcb607/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Pull the sand. Fill the pits. Clear the board.\n\nDive into a satisfying puzzle ex"
+            },
+            {
+              "rank": 68,
+              "name": "Brain Puzzle 3: Crazy Mind",
+              "publisher": "SmallStep Dev Team",
+              "category": "ゲーム",
+              "app_id": "6756482832",
+              "url": "https://apps.apple.com/jp/app/brain-puzzle-3-crazy-mind/id6756482832?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/9c/54/769c544c-6972-00b8-ad63-d24ff307f8ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "警告：このゲームは、イライラ、突然の爆笑、そして友達に見せびらかしたくなる衝動を引き起こす可能性があります！\n\n退屈さよサヨナラ！大人気パズルシリーズが完全新作"
+            },
+            {
+              "rank": 69,
+              "name": "Just a Rock",
+              "publisher": "Heseri Games Inc",
+              "category": "ゲーム",
+              "app_id": "6810886970",
+              "url": "https://apps.apple.com/jp/app/just-a-rock/id6810886970?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/a5/35/11a53592-5424-336d-5478-90b1c87236ea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Grow a bigger rock with every run. Slingshot it downhill, smash everything in yo"
+            },
+            {
+              "rank": 70,
+              "name": "荒野行動-スマホ版バトロワ",
+              "publisher": "NetEase Games",
+              "category": "ゲーム",
+              "app_id": "1312031248",
+              "url": "https://apps.apple.com/jp/app/%E8%8D%92%E9%87%8E%E8%A1%8C%E5%8B%95-%E3%82%B9%E3%83%9E%E3%83%9B%E7%89%88%E3%83%90%E3%83%88%E3%83%AD%E3%83%AF/id1312031248?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/c4/d3/47c4d3f5-6311-b5a4-3057-023243e40242/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "荒野行動×TVアニメ「ブラッククローバー」コラボ、2026年12月17日（木）10時より開催！\n\nアスタ、ユノ、ノエルが荒野に参戦！\n人気キャラクターをモチーフ"
+            },
+            {
+              "rank": 71,
+              "name": "Tether Up! - ロープで登る協力ゲーム",
+              "publisher": "IBUKI YOSHIDA",
+              "category": "ゲーム",
+              "app_id": "6814103261",
+              "url": "https://apps.apple.com/jp/app/tether-up-%E3%83%AD%E3%83%BC%E3%83%97%E3%81%A7%E7%99%BB%E3%82%8B%E5%8D%94%E5%8A%9B%E3%82%B2%E3%83%BC%E3%83%A0/id6814103261?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/63/4b/5b634ba6-0773-52d8-94bf-a53eccac3f8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+              "slogan": "一本のロープで、ふたりはつながっている。\n\n「Tether Up!」は、相棒とロープで結ばれたまま、どこまでも高く登り続ける協力クライムアクションです。ステージ"
+            },
+            {
+              "rank": 72,
+              "name": "ホロライブドリームス",
+              "publisher": "QualiArts, Inc.",
+              "category": "ゲーム",
+              "app_id": "6756641135",
+              "url": "https://apps.apple.com/jp/app/%E3%83%9B%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%B9/id6756641135?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/68/87/d668876e-a613-7816-80d3-2b1c0ef15d18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ホロライブ初の公式スマホゲーム『ホロライブドリームス(ホロドリ)』がリズム&RPGとして登場！\nリズムゲームを中心に、テーマパークの発展やミニゲームなど多彩なコ"
+            },
+            {
+              "rank": 73,
+              "name": "Bulldozer Master: 壊して採掘",
+              "publisher": "Supercent, Inc.",
+              "category": "ゲーム",
+              "app_id": "6747710694",
+              "url": "https://apps.apple.com/jp/app/bulldozer-master-%E5%A3%8A%E3%81%97%E3%81%A6%E6%8E%A1%E6%8E%98/id6747710694?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/a0/4a/29a04a14-113e-6dd0-eb9e-fda5d87419b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "強力なブルドーザーのハンドルを握り、ツルハシを手に取り、採掘帝国へと掘り進もう！\nBulldozer Masterでは、豊かな採掘ゾーンを探索し、鉱石を砕き、希"
+            },
+            {
+              "rank": 74,
+              "name": "フックAim - フック設定クレーンゲーム練習",
+              "publisher": "RITO TANAKA",
+              "category": "ゲーム",
+              "app_id": "6831628665",
+              "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%83%E3%82%AFaim-%E3%83%95%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92/id6831628665?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/75/e0/f575e06b-ea90-c648-72c7-b456659402c8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+              "slogan": "フック設定のクレーンゲームを、iPhoneの3Dで練習できるアプリです。\n横移動と奥移動の2つのボタンで、リングをフックに掛けて、上がりきったときに掛かっていれ"
+            },
+            {
+              "rank": 75,
+              "name": "Top Force: 最強指揮官",
+              "publisher": "Century Games Innovation Pte. Ltd.",
+              "category": "ゲーム",
+              "app_id": "6761893238",
+              "url": "https://apps.apple.com/jp/app/top-force-%E6%9C%80%E5%BC%B7%E6%8C%87%E6%8F%AE%E5%AE%98/id6761893238?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/b2/83/28b2832a-f179-9bad-37ae-7e0f179d99ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Top Forceへようこそ！気軽に楽しめる、爽快な軍事ストラテジーゲームです！\n最前線に軍事基地を建設し、兵士を武装させ、支援を行いながら敵を撃破しましょう！"
+            },
+            {
+              "rank": 76,
+              "name": "ハリウッドマージ",
+              "publisher": "VoyagerOne",
+              "category": "ゲーム",
+              "app_id": "6755455500",
+              "url": "https://apps.apple.com/jp/app/%E3%83%8F%E3%83%AA%E3%82%A6%E3%83%83%E3%83%89%E3%83%9E%E3%83%BC%E3%82%B8/id6755455500?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/c9/77/78c977e1-a555-5c81-56e0-7297f10e851c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "速報：ハリウッドスターの継承者はそこのあなた！\r\nこれまで、エキストラの役をもらうのにも必死な毎日を送っていたあなた。ところが突然、伝説の俳優ピーター・デイクの"
+            },
+            {
+              "rank": 77,
+              "name": "Paper.io 2",
+              "publisher": "Voodoo",
+              "category": "ゲーム",
+              "app_id": "1423046460",
+              "url": "https://apps.apple.com/jp/app/paper-io-2/id1423046460?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/27/5e/a1275efb-3217-0fb4-d71a-0b1da66cdfeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "世界中の何百万人ものプレイヤーと一緒に、最高にハマるioゲームを体験しよう！アリーナを移動して線を引き、陣地を広げて、誰かに道を断たれる前にゾーンを確保しよう。"
+            },
+            {
+              "rank": 78,
+              "name": "巡回中！即タイホ！",
+              "publisher": "KARAAGE GAMES LLC",
+              "category": "ゲーム",
+              "app_id": "6759997224",
+              "url": "https://apps.apple.com/jp/app/%E5%B7%A1%E5%9B%9E%E4%B8%AD-%E5%8D%B3%E3%82%BF%E3%82%A4%E3%83%9B/id6759997224?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/2b/6b/e72b6bc7-456b-f4e7-32a7-2fb239094840/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "あなたは、街の小さな交番の巡査です。\n軽く街の巡回からシビアな犯罪現場捜査まで！\n街の平和を守るため、一般人に紛れ込んだ犯罪者を逮捕せよ！\n\n▼遊び方\n・街を巡"
+            },
+            {
+              "rank": 79,
+              "name": "トゥーンブラスト",
+              "publisher": "Peak Games",
+              "category": "ゲーム",
+              "app_id": "1176027022",
+              "url": "https://apps.apple.com/jp/app/%E3%83%88%E3%82%A5%E3%83%BC%E3%83%B3%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88/id1176027022?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/10/da/9f10da00-da51-fce3-0fae-1a6f91cd1a26/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "最高にエキサイティングな爆破パズル、トゥンブラへようこそ！\n\n『Toy Blast』のクリエイターが贈る、ユニークなゲームプレイがいつまでも楽しめる究極パズルゲ"
+            },
+            {
+              "rank": 80,
+              "name": "Slice Away! - Physics Puzzle",
+              "publisher": "Pickcel Games",
+              "category": "ゲーム",
+              "app_id": "6818054527",
+              "url": "https://apps.apple.com/jp/app/slice-away-physics-puzzle/id6818054527?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/37/74/4637740c-76d0-9b4b-025d-461a4f58118a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "In Slice Away! - Physics Puzzle, swipe to cut objects and make the pieces fall i"
+            },
+            {
+              "rank": 81,
+              "name": "Disney Solitaire ディズニー ソリティア",
+              "publisher": "SuperPlay",
+              "category": "ゲーム",
+              "app_id": "6475757306",
+              "url": "https://apps.apple.com/jp/app/disney-solitaire-%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%82%BD%E3%83%AA%E3%83%86%E3%82%A3%E3%82%A2/id6475757306?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/57/c9/9257c976-0bf2-f0f6-cf71-b7895f12fa87/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ディズニーソリティアへようこそ。クラシックなトライピークスソリティアが、魔法に満ちたエキサイティングな体験へと生まれ変わります！\n\nディズニーとピクサーの世界か"
+            },
+            {
+              "rank": 82,
+              "name": "Arrows – Puzzle Escape",
+              "publisher": "Lessmore GmbH",
+              "category": "ゲーム",
+              "app_id": "6748397500",
+              "url": "https://apps.apple.com/jp/app/arrows-puzzle-escape/id6748397500?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/cc/73/05cc7384-4a21-2e9b-db73-4b3ab1ec5085/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ようこそ、アローズ – パズルエスケープ へ。\nシンプルで美しいデザインのロジックパズルゲームが、あなたの思考力・集中力・発想力を試します。\n複雑に絡み合う矢印"
+            },
+            {
+              "rank": 83,
+              "name": "Hamdoku：ハムスターのナンプレ・ロジックパズル",
+              "publisher": "MOBIRIX",
+              "category": "ゲーム",
+              "app_id": "6795797684",
+              "url": "https://apps.apple.com/jp/app/hamdoku-%E3%83%8F%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AE%E3%83%8A%E3%83%B3%E3%83%97%E3%83%AC-%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF%E3%83%91%E3%82%BA%E3%83%AB/id6795797684?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/d3/ad/4fd3add5-6810-7035-bc29-e08f577dfed1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "[毎日新しくなる脳トレパズル]\n\nもしもナンプレがもっと心地よくて、かわいいハムスターでいっぱいだったら?それがハムドクです!\n\nハムドクは、ナンプレの緻密な論"
+            },
+            {
+              "rank": 84,
+              "name": "モンスターストライク",
+              "publisher": "XFLAG, Inc.",
+              "category": "ゲーム",
+              "app_id": "658511662",
+              "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AF/id658511662?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/dc/db/1ddcdb0b-0237-05ac-b002-0f518976123d/AppIcon-1x_U007emarketing-0-9-0-85-220-0.png/100x100bb.png",
+              "slogan": "◆祝・国内利用者5000万人突破！／テレビCM絶賛放映中！◆\n\n最大4人同時に楽しめる「ひっぱりハンティングRPG！」\nモンスターマスターになって様々な能力を持"
+            },
+            {
+              "rank": 85,
+              "name": "ふたりで遊べるゲーム 2人でできるゲーム 2人で遊べるげーむ",
+              "publisher": "Moreno Maio",
+              "category": "ゲーム",
+              "app_id": "1465731199",
+              "url": "https://apps.apple.com/jp/app/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%A7%E9%81%8A%E3%81%B9%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0-2%E4%BA%BA%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0-2%E4%BA%BA%E3%81%A7%E9%81%8A%E3%81%B9%E3%82%8B%E3%81%92%E3%83%BC%E3%82%80/id1465731199?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/50/93/db509388-c1fd-e0e9-1b8e-ad6814dd90d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "同じデバイスで友達とプレイしたいなら、このゲームがピッタリです！\r\n1 つのデバイスでマルチプレイヤーのゲームを楽しむ友達がいない場合は、AI と 1 人で対戦"
+            },
+            {
+              "rank": 86,
+              "name": "UNO!™",
+              "publisher": "Mattel Game Studios HK Limited",
+              "category": "ゲーム",
+              "app_id": "1344700142",
+              "url": "https://apps.apple.com/jp/app/uno/id1344700142?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/e2/c4/1fe2c41e-d86f-81a6-6559-c7a54f786ff6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "UNO!™がモバイル版になって登場！場所を問わず定番のカードゲームをプレイできます！しかも、新しいルールやワールドシリーズトーナメント、さまざまなプレイモードな"
+            },
+            {
+              "rank": 87,
+              "name": "ラストアサイラム：プレイグ",
+              "publisher": "WISENESS GAME ONLINE INTERNATIONAL LTD",
+              "category": "ゲーム",
+              "app_id": "6756989323",
+              "url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A2%E3%82%B5%E3%82%A4%E3%83%A9%E3%83%A0-%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B0/id6756989323?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/92/9c/87929c2f-cfdc-4fd5-daab-acfaa1fe7484/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "終末のペストの中、ペストマスクが生き残るチャンスを取り戻す！\n突如として発生したペストに吞み込まれた村、医療崩壊、治安崩壊、そしてネズミの大群が迫っている。あな"
+            },
+            {
+              "rank": 88,
+              "name": "Pokémon GO",
+              "publisher": "Scopely Explore, Inc.",
+              "category": "ゲーム",
+              "app_id": "1094591345",
+              "url": "https://apps.apple.com/jp/app/pok%C3%A9mon-go/id1094591345?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/60/5f/7b605fca-78f5-3251-2642-19da7f55920c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "世界中のトレーナーたちと一緒に探検してポケモンを探しましょう。世界のゲーム業界に革命をもたらした『Pokémon GO』は、合計で10億回以上ダウンロードされ、"
+            },
+            {
+              "rank": 89,
+              "name": "みんなで早押しクイズ",
+              "publisher": "Q ONE, Inc.",
+              "category": "ゲーム",
+              "app_id": "1044039663",
+              "url": "https://apps.apple.com/jp/app/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E6%97%A9%E6%8A%BC%E3%81%97%E3%82%AF%E3%82%A4%E3%82%BA/id1044039663?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/81/13/3981134d-aa15-5e38-0c0b-4251ab799484/AppIcon-2-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+              "slogan": "オンライン対戦早押しクイズゲームアプリが登場！\nライバルと対戦してレート上位を目指そう！\n\n選べるモードは、ランダムマッチ・フリーマッチ(フレンド対戦)の2種類"
+            },
+            {
+              "rank": 90,
+              "name": "パワプロアドベンチャーズ",
+              "publisher": "KONAMI",
+              "category": "ゲーム",
+              "app_id": "6742132674",
+              "url": "https://apps.apple.com/jp/app/%E3%83%91%E3%83%AF%E3%83%97%E3%83%AD%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6742132674?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/60/c3/0860c3a7-88ce-59ed-e5f2-07edbf394094/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "パワアドで理想の冒険者を育成しよう！\n\n『パワプロアドベンチャーズ』は、様々な学園(アカデミー)で冒険者を育成する学園育成シミュレーションゲームです。\n剣と魔法"
+            },
+            {
+              "rank": 91,
+              "name": "にゃんこ銃士：放置育成RPG",
+              "publisher": "Neptune Company",
+              "category": "ゲーム",
+              "app_id": "6764201639",
+              "url": "https://apps.apple.com/jp/app/%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E9%8A%83%E5%A3%AB-%E6%94%BE%E7%BD%AE%E8%82%B2%E6%88%90rpg/id6764201639?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/a5/fc/a2a5fce6-7134-b783-c576-9866d9d7a399/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "障害物を破壊して突き進み、無限に成長しよう！\nシンプルな操作で圧倒的な火力を体感できる！\n■ ゲームの特徴\n▶ 豊富なにゃんこコレクション\n25種類以上のにゃん"
+            },
+            {
+              "rank": 92,
+              "name": "Hole.io",
+              "publisher": "Voodoo",
+              "category": "ゲーム",
+              "app_id": "1389111413",
+              "url": "https://apps.apple.com/jp/app/hole-io/id1389111413?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/d7/35/84d73535-6449-8f3b-182b-f539019be6f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "何百万人ものプレイヤーが夢中になっている、最高に爽快な世界丸飲みゲーム「Hole.io」へようこそ！賑やかなニューヨーク、海賊の入り江、または輝くSFの巨大都市"
+            },
+            {
+              "rank": 93,
+              "name": "LINE バブル2 - シューティングパズル",
+              "publisher": "LINE Corporation",
+              "category": "ゲーム",
+              "app_id": "895761422",
+              "url": "https://apps.apple.com/jp/app/line-%E3%83%90%E3%83%96%E3%83%AB2-%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%91%E3%82%BA%E3%83%AB/id895761422?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/79/31/127931aa-6bbe-7958-a273-f22d6b5f9e21/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "世界累計7,000万ダウンロード突破！大人気「LINE バブル」の続編が登場！\nコニーと一緒にバブルを狙って弾ける爽快シューティングパズル！\n簡単操作で大連鎖の"
+            },
+            {
+              "rank": 94,
+              "name": "コージーリペア：癒しの修理屋さん",
+              "publisher": "CONE LIMITED",
+              "category": "ゲーム",
+              "app_id": "6832409156",
+              "url": "https://apps.apple.com/jp/app/%E3%82%B3%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%AA%E3%83%9A%E3%82%A2-%E7%99%92%E3%81%97%E3%81%AE%E4%BF%AE%E7%90%86%E5%B1%8B%E3%81%95%E3%82%93/id6832409156?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/9c/f9/419cf982-1ae5-5253-6c09-8ecf72c98855/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "壊れたガジェットと、あなたの名前が入った作業台はありますか？「Cozy Repair™」では、居心地のいい小さな修理ショップのカウンターに立てます。\n\nお客さん"
+            },
+            {
+              "rank": 95,
+              "name": "Pokémon TCG Pocket",
+              "publisher": "The Pokemon Company",
+              "category": "ゲーム",
+              "app_id": "6479970832",
+              "url": "https://apps.apple.com/jp/app/pok%C3%A9mon-tcg-pocket/id6479970832?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/36/be/cc36be7e-34a8-367e-5ebb-343175027e2a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "『ポケポケ』は世界150の国と地域で遊ばれているアプリです。\nいつでもどこでもスマホで『ポケモンカード』を気軽に楽しもう！\n\n■毎日パックを開封してカードを手に"
+            },
+            {
+              "rank": 96,
+              "name": "Cube Smash - キューブパズル",
+              "publisher": "Combo Games",
+              "category": "ゲーム",
+              "app_id": "6786206777",
+              "url": "https://apps.apple.com/jp/app/cube-smash-%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E3%83%91%E3%82%BA%E3%83%AB/id6786206777?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/56/97/f25697b5-23b7-6ead-9eee-dab0ce7ffa24/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Cube Smash - キューブパズルは、タップするたびに同じ色のキューブが消え、カラフルな立体作品を少しずつ崩していく、爽快な3Dパズルゲームです。遊び方は"
+            },
+            {
+              "rank": 97,
+              "name": "Among Us!",
+              "publisher": "InnerSloth LLC",
+              "category": "ゲーム",
+              "app_id": "1351168404",
+              "url": "https://apps.apple.com/jp/app/among-us/id1351168404?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/48/aa/2e48aacf-c312-dd8a-94f8-b772ed4d5a73/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "A game of teamwork and betrayal ...in space! Play online with 4-15 players as yo"
+            },
+            {
+              "rank": 98,
+              "name": "Car Evolve",
+              "publisher": "Heseri Games Inc",
+              "category": "ゲーム",
+              "app_id": "6754464806",
+              "url": "https://apps.apple.com/jp/app/car-evolve/id6754464806?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/cf/3c/a2cf3c5a-52e2-8636-b9ce-8235a8c240b9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Build a better car with every run. Earn cash, upgrade parts, and push your dista"
+            },
+            {
+              "rank": 99,
+              "name": "フック設定攻略アプリ - クレーンゲーム",
+              "publisher": "Kazunari Minami",
+              "category": "ゲーム",
+              "app_id": "6820799932",
+              "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A%E6%94%BB%E7%95%A5%E3%82%A2%E3%83%97%E3%83%AA-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0/id6820799932?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/b6/6c/d5b66c1e-10c6-883e-c120-882d08058766/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "クレーンゲームのフック設定をいつでも練習！\nリングの揺れを見極めて、1発クリアを目指そう！\n\n「フック設定攻略アプリ」は、ゲームセンターなどで見かけるクレーンゲ"
+            },
+            {
+              "rank": 100,
+              "name": "Bus Rush: パーキングゲーム",
+              "publisher": "Longwind Studio",
+              "category": "ゲーム",
+              "app_id": "6737542739",
+              "url": "https://apps.apple.com/jp/app/bus-rush-%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B2%E3%83%BC%E3%83%A0/id6737542739?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/1b/a2/b61ba292-40d0-b087-44c7-fbd1cc218779/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+              "slogan": "カラフルな駐車チャレンジの世界へようこそ！「Car Escape：駐車場 パーキングジャム」で遊ぼう！超刺激的なゲームでは、さまざまな車と同じ色の乗客をマッチン"
+            }
+          ]
+        }
+      ]
+    },
+    "android": {
+      "label": "Android",
+      "boards": [
+        {
+          "label": "美区免费榜",
+          "rows": [],
+          "error": "AppBrain 人机验证拦截（HTTP 429 → /show_humancheck）。需真实浏览器会话或更换数据源，退避重试无效"
+        }
+      ]
+    }
+  },
+  "auth_expired": false,
+  "scraped_at_utc": "2027-01-01T10:02:52+00:00",
+  "scraped_at_beijing": "2027-01-01T18:01:11+08:00",
+  "date_beijing": "2027-01-01"
+}
