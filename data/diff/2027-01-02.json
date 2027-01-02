@@ -1,0 +1,471 @@
+{
+  "date": "2027-01-02",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 10,
+          "name": "绒雪行动",
+          "category": "射击",
+          "subcategory": "俯视角、搜打撤、多人联机、3D、动作"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "绒雪行动",
+          "category": "射击",
+          "subcategory": "俯视角、搜打撤、多人联机、3D、动作"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 19,
+          "name": "Sand Tap!",
+          "publisher": "Brave HK Limited",
+          "category": "Games",
+          "app_id": "6847518839",
+          "url": "https://apps.apple.com/us/app/sand-tap/id6847518839?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/b5/3e/abb53e92-aa1a-9ce7-3eb8-aef6cd44e3ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Ready to turn a splash of color into a satisfying puzzle? Sand Tap! brings sand "
+        },
+        {
+          "rank": 27,
+          "name": "Dark Street: Drift & Dunes",
+          "publisher": "Khaled Khalifa",
+          "category": "Games",
+          "app_id": "6851609924",
+          "url": "https://apps.apple.com/us/app/dark-street-drift-dunes/id6851609924?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/d0/60/16d060b7-cc1a-4e47-3c51-3432bba20395/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "Start the engine and choose your ground: a long road, an abandoned car park, or "
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 95,
+          "name": "Word Jam - Screw Puzzle",
+          "publisher": "Zego Global Pte Ltd",
+          "category": "Games",
+          "app_id": "6761419783",
+          "url": "https://apps.apple.com/us/app/word-jam-screw-puzzle/id6761419783?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/1d/71/e41d713b-4b5f-d5bc-4ef4-db483aa43242/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Get ready to twist, turn, and spell your way to victory in Word Jam – Screw Puzz"
+        },
+        {
+          "rank": 98,
+          "name": "Parking Loop",
+          "publisher": "Loop Games Oyun Teknolojileri Anonim Sirketi",
+          "category": "Games",
+          "app_id": "6802383216",
+          "url": "https://apps.apple.com/us/app/parking-loop/id6802383216?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/6b/1b/846b1b11-3b0c-5404-833f-1f3605dad1c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Parking Loop, a satisfying puzzle game where everything needs to find"
+        },
+        {
+          "rank": 99,
+          "name": "Last Beacon: Survival",
+          "publisher": "YG Technology FZ-LLC",
+          "category": "Games",
+          "app_id": "6761043541",
+          "url": "https://apps.apple.com/us/app/last-beacon-survival/id6761043541?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/7b/64/547b6428-083c-1453-9a80-8c90b68f01d4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "This is a post-apocalyptic ocean survival game where you will experience thrilli"
+        },
+        {
+          "rank": 100,
+          "name": "Colony Flow!",
+          "publisher": "ABI GLOBAL LTD.",
+          "category": "Games",
+          "app_id": "6779167923",
+          "url": "https://apps.apple.com/us/app/colony-flow/id6779167923?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/3f/62/cf3f62ed-bc3f-259b-ab1e-92206674b5c1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Welcome to Colony Flow — a relaxing ant colony puzzle where every tiny ant has a"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 27,
+          "name": "Dark Street: Drift & Dunes",
+          "publisher": "Khaled Khalifa",
+          "category": "Games",
+          "app_id": "6851609924",
+          "url": "https://apps.apple.com/us/app/dark-street-drift-dunes/id6851609924?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/d0/60/16d060b7-cc1a-4e47-3c51-3432bba20395/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "Start the engine and choose your ground: a long road, an abandoned car park, or "
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 4,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 19,
+          "name": "Sand Tap!",
+          "publisher": "Brave HK Limited",
+          "category": "Games",
+          "app_id": "6847518839",
+          "url": "https://apps.apple.com/us/app/sand-tap/id6847518839?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/b5/3e/abb53e92-aa1a-9ce7-3eb8-aef6cd44e3ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Ready to turn a splash of color into a satisfying puzzle? Sand Tap! brings sand "
+        },
+        {
+          "rank": 27,
+          "name": "Dark Street: Drift & Dunes",
+          "publisher": "Khaled Khalifa",
+          "category": "Games",
+          "app_id": "6851609924",
+          "url": "https://apps.apple.com/us/app/dark-street-drift-dunes/id6851609924?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/d0/60/16d060b7-cc1a-4e47-3c51-3432bba20395/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "Start the engine and choose your ground: a long road, an abandoned car park, or "
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 66,
+          "name": "解压找一找：喵趣时光",
+          "publisher": "虹宇 李",
+          "category": "游戏",
+          "app_id": "6838663738",
+          "url": "https://apps.apple.com/cn/app/%E8%A7%A3%E5%8E%8B%E6%89%BE%E4%B8%80%E6%89%BE-%E5%96%B5%E8%B6%A3%E6%97%B6%E5%85%89/id6838663738?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/37/a4/5537a432-d422-a86d-399b-d30f76f73752/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小女孩和她的小猫，在温馨的小家开启一场软乎乎的捉迷藏。调皮的小家伙总爱钻进玩偶堆、躲进房间各个角落，安安静静藏起来，等着你来发现它。\n\n睁大眼睛仔细搜寻房间里的"
+        },
+        {
+          "rank": 78,
+          "name": "Crash My Car!",
+          "publisher": "Hanna Barsuk",
+          "category": "游戏",
+          "app_id": "6851203671",
+          "url": "https://apps.apple.com/cn/app/crash-my-car/id6851203671?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/11/07/6d110766-0b6e-d7d5-f439-5d265f7c0b6b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Nothing here is scripted. Every car is a soft body made of about 2,000 nodes, an"
+        },
+        {
+          "rank": 91,
+          "name": "少年名将-国风放置福利卡牌手游",
+          "publisher": "洋 李",
+          "category": "游戏",
+          "app_id": "6825664258",
+          "url": "https://apps.apple.com/cn/app/%E5%B0%91%E5%B9%B4%E5%90%8D%E5%B0%86-%E5%9B%BD%E9%A3%8E%E6%94%BE%E7%BD%AE%E7%A6%8F%E5%88%A9%E5%8D%A1%E7%89%8C%E6%89%8B%E6%B8%B8/id6825664258?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/c7/a4/68c7a46b-1c6d-18f5-bdae-29832aca475f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "灵脉失衡，妖气侵染乱世。\n\n传说执掌山河图之人，可唤醒沉睡千年的灵将，并借「灵契」获得神兽之力。这一次，命运的抉择落在了你的手中。\n\n【灵契觉醒 · 名将云集】"
+        },
+        {
+          "rank": 97,
+          "name": "脆皮捏捏 - 解压小食堂",
+          "publisher": "wangzhang wu",
+          "category": "游戏",
+          "app_id": "6849721084",
+          "url": "https://apps.apple.com/cn/app/%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F-%E8%A7%A3%E5%8E%8B%E5%B0%8F%E9%A3%9F%E5%A0%82/id6849721084?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/02/e5/af02e5ba-4307-d424-a712-39d67c6cfb15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "第一声咔嚓，是牛奶巧克力裂开了。再往下按，白巧碎成小片，烤酥丝沙沙作响。沿着裂缝揉一揉，把碎壳慢慢揉进开心果夹心里。\n\n换一桌，换种捏法\n20 桌，120 款小"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 80,
+          "name": "小岛有晴天-治愈种田模拟经营",
+          "publisher": "Wuhan DaYou Network Technology Co.,Ltd",
+          "category": "游戏",
+          "app_id": "6811784868",
+          "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%B2%9B%E6%9C%89%E6%99%B4%E5%A4%A9-%E6%B2%BB%E6%84%88%E7%A7%8D%E7%94%B0%E6%A8%A1%E6%8B%9F%E7%BB%8F%E8%90%A5/id6811784868?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/fe/73/fcfe7312-feb0-6039-b448-0a1974f2d373/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "和好友一起同岛种田，收获巨型作物与天气异变的惊喜！\n\n《小岛有晴天》是一款以种植培育为核心的3D治愈模拟经营游戏。清新柔和的卡通画风、明亮开阔的海岛风景，让你在"
+        },
+        {
+          "rank": 90,
+          "name": "迷你枪战精英",
+          "publisher": "Hainan Mengxing Technology Co.,Ltd",
+          "category": "游戏",
+          "app_id": "1551614000",
+          "url": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E6%9E%AA%E6%88%98%E7%B2%BE%E8%8B%B1/id1551614000?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/dc/9a/e7dc9a2a-99d9-6ed1-0bde-138aaefa3dac/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《迷你枪战精英》是迷你世界IP矩阵下全新推出的一款射击手游。明亮清新的Q版画风，紧张刺激的团队对抗，提供不同以往的 游戏体验。游戏内小艾、幻音、幻-零式、华乐等"
+        },
+        {
+          "rank": 94,
+          "name": "伍六七：暗影交锋",
+          "publisher": "AJEEYOO Games",
+          "category": "游戏",
+          "app_id": "6478156065",
+          "url": "https://apps.apple.com/cn/app/%E4%BC%8D%E5%85%AD%E4%B8%83-%E6%9A%97%E5%BD%B1%E4%BA%A4%E9%94%8B/id6478156065?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/02/be/5202be50-de62-96bb-d920-8e1b5cdeaca9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《伍六七：暗影交锋》是伍六七官方自研的像素风横版冒险 RPG 手游，将于12月9日正式上线\n\n【游戏特色】\n「 无厘头剧情再放送：边笑边挖 」主线剧情完全复刻？"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 66,
+          "name": "解压找一找：喵趣时光",
+          "publisher": "虹宇 李",
+          "category": "游戏",
+          "app_id": "6838663738",
+          "url": "https://apps.apple.com/cn/app/%E8%A7%A3%E5%8E%8B%E6%89%BE%E4%B8%80%E6%89%BE-%E5%96%B5%E8%B6%A3%E6%97%B6%E5%85%89/id6838663738?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/37/a4/5537a432-d422-a86d-399b-d30f76f73752/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小女孩和她的小猫，在温馨的小家开启一场软乎乎的捉迷藏。调皮的小家伙总爱钻进玩偶堆、躲进房间各个角落，安安静静藏起来，等着你来发现它。\n\n睁大眼睛仔细搜寻房间里的"
+        },
+        {
+          "rank": 78,
+          "name": "Crash My Car!",
+          "publisher": "Hanna Barsuk",
+          "category": "游戏",
+          "app_id": "6851203671",
+          "url": "https://apps.apple.com/cn/app/crash-my-car/id6851203671?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/11/07/6d110766-0b6e-d7d5-f439-5d265f7c0b6b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Nothing here is scripted. Every car is a soft body made of about 2,000 nodes, an"
+        },
+        {
+          "rank": 91,
+          "name": "少年名将-国风放置福利卡牌手游",
+          "publisher": "洋 李",
+          "category": "游戏",
+          "app_id": "6825664258",
+          "url": "https://apps.apple.com/cn/app/%E5%B0%91%E5%B9%B4%E5%90%8D%E5%B0%86-%E5%9B%BD%E9%A3%8E%E6%94%BE%E7%BD%AE%E7%A6%8F%E5%88%A9%E5%8D%A1%E7%89%8C%E6%89%8B%E6%B8%B8/id6825664258?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/c7/a4/68c7a46b-1c6d-18f5-bdae-29832aca475f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "灵脉失衡，妖气侵染乱世。\n\n传说执掌山河图之人，可唤醒沉睡千年的灵将，并借「灵契」获得神兽之力。这一次，命运的抉择落在了你的手中。\n\n【灵契觉醒 · 名将云集】"
+        },
+        {
+          "rank": 97,
+          "name": "脆皮捏捏 - 解压小食堂",
+          "publisher": "wangzhang wu",
+          "category": "游戏",
+          "app_id": "6849721084",
+          "url": "https://apps.apple.com/cn/app/%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F-%E8%A7%A3%E5%8E%8B%E5%B0%8F%E9%A3%9F%E5%A0%82/id6849721084?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/02/e5/af02e5ba-4307-d424-a712-39d67c6cfb15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "第一声咔嚓，是牛奶巧克力裂开了。再往下按，白巧碎成小片，烤酥丝沙沙作响。沿着裂缝揉一揉，把碎壳慢慢揉进开心果夹心里。\n\n换一桌，换种捏法\n20 桌，120 款小"
+        }
+      ],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 3,
+        "new_publishers": 4
+      },
+      "new_to_board": [
+        {
+          "rank": 66,
+          "name": "解压找一找：喵趣时光",
+          "publisher": "虹宇 李",
+          "category": "游戏",
+          "app_id": "6838663738",
+          "url": "https://apps.apple.com/cn/app/%E8%A7%A3%E5%8E%8B%E6%89%BE%E4%B8%80%E6%89%BE-%E5%96%B5%E8%B6%A3%E6%97%B6%E5%85%89/id6838663738?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/37/a4/5537a432-d422-a86d-399b-d30f76f73752/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小女孩和她的小猫，在温馨的小家开启一场软乎乎的捉迷藏。调皮的小家伙总爱钻进玩偶堆、躲进房间各个角落，安安静静藏起来，等着你来发现它。\n\n睁大眼睛仔细搜寻房间里的"
+        },
+        {
+          "rank": 78,
+          "name": "Crash My Car!",
+          "publisher": "Hanna Barsuk",
+          "category": "游戏",
+          "app_id": "6851203671",
+          "url": "https://apps.apple.com/cn/app/crash-my-car/id6851203671?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/11/07/6d110766-0b6e-d7d5-f439-5d265f7c0b6b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Nothing here is scripted. Every car is a soft body made of about 2,000 nodes, an"
+        },
+        {
+          "rank": 91,
+          "name": "少年名将-国风放置福利卡牌手游",
+          "publisher": "洋 李",
+          "category": "游戏",
+          "app_id": "6825664258",
+          "url": "https://apps.apple.com/cn/app/%E5%B0%91%E5%B9%B4%E5%90%8D%E5%B0%86-%E5%9B%BD%E9%A3%8E%E6%94%BE%E7%BD%AE%E7%A6%8F%E5%88%A9%E5%8D%A1%E7%89%8C%E6%89%8B%E6%B8%B8/id6825664258?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/c7/a4/68c7a46b-1c6d-18f5-bdae-29832aca475f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "灵脉失衡，妖气侵染乱世。\n\n传说执掌山河图之人，可唤醒沉睡千年的灵将，并借「灵契」获得神兽之力。这一次，命运的抉择落在了你的手中。\n\n【灵契觉醒 · 名将云集】"
+        },
+        {
+          "rank": 97,
+          "name": "脆皮捏捏 - 解压小食堂",
+          "publisher": "wangzhang wu",
+          "category": "游戏",
+          "app_id": "6849721084",
+          "url": "https://apps.apple.com/cn/app/%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F-%E8%A7%A3%E5%8E%8B%E5%B0%8F%E9%A3%9F%E5%A0%82/id6849721084?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/02/e5/af02e5ba-4307-d424-a712-39d67c6cfb15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "第一声咔嚓，是牛奶巧克力裂开了。再往下按，白巧碎成小片，烤酥丝沙沙作响。沿着裂缝揉一揉，把碎壳慢慢揉进开心果夹心里。\n\n换一桌，换种捏法\n20 桌，120 款小"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 57,
+          "name": "Sand Tap!",
+          "publisher": "Brave HK Limited",
+          "category": "ゲーム",
+          "app_id": "6847518839",
+          "url": "https://apps.apple.com/jp/app/sand-tap/id6847518839?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/b5/3e/abb53e92-aa1a-9ce7-3eb8-aef6cd44e3ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Ready to turn a splash of color into a satisfying puzzle? Sand Tap! brings sand "
+        },
+        {
+          "rank": 100,
+          "name": "フルーツ飴の達人 - ドバイもち、パフェ、ASMR、モッパン",
+          "publisher": "Whoyaho Corp.",
+          "category": "ゲーム",
+          "app_id": "6466620626",
+          "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E9%A3%B4%E3%81%AE%E9%81%94%E4%BA%BA-%E3%83%89%E3%83%90%E3%82%A4%E3%82%82%E3%81%A1-%E3%83%91%E3%83%95%E3%82%A7-asmr-%E3%83%A2%E3%83%83%E3%83%91%E3%83%B3/id6466620626?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/8c/fa/ca8cfa13-4e92-3e60-d9bb-2b3d9767b4cb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "「いちごとブルーベリーでフルーツ飴を作ってください！」\n「ザクザク音癒される～」\n\nフルーツ飴の達人と呼ばれた両親。しかし、続々とオープンしたフルーツ飴専門店に"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 56,
+          "name": "オンクレならタイクレ！オンラインクレーンゲーム(オンクレ)",
+          "publisher": "TAITO Corporation",
+          "category": "ゲーム",
+          "app_id": "1276424024",
+          "url": "https://apps.apple.com/jp/app/%E3%82%AA%E3%83%B3%E3%82%AF%E3%83%AC%E3%81%AA%E3%82%89%E3%82%BF%E3%82%A4%E3%82%AF%E3%83%AC-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0-%E3%82%AA%E3%83%B3%E3%82%AF%E3%83%AC/id1276424024?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/b0/3c/a7b03c0b-fba9-0803-1b6c-74c5383afdec/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "「おうちでクレーンゲーム、しよ？」\n人気の景品が５０００種類以上！欲しい景品がきっと見つかる！\n「タイトーオンラインクレーン」、略して「タイクレ」は３６５日２４"
+        },
+        {
+          "rank": 86,
+          "name": "Fit to Pop — Number Puzzle",
+          "publisher": "SayGames LTD",
+          "category": "ゲーム",
+          "app_id": "6818143682",
+          "url": "https://apps.apple.com/jp/app/fit-to-pop-number-puzzle/id6818143682?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/7e/dc/ee7edc49-c6fc-4b19-9f15-71c8aff4eb0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "► EXPAND YOUR MIND WITH PURE LOGIC\n\nStep into the elegant world of Japanese grid"
+        },
+        {
+          "rank": 99,
+          "name": "宅配シミュレーター",
+          "publisher": "Takeshi Himeno",
+          "category": "ゲーム",
+          "app_id": "6826962338",
+          "url": "https://apps.apple.com/jp/app/%E5%AE%85%E9%85%8D%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6826962338?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/8a/88/598a88f4-b4f0-b2e7-b823-94254a5977db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "住宅街を軽バンで走り、一日の荷物を配達するシミュレーターです。\n朝 8 時に営業所で荷物を積んで出発。時間指定・不在・再配達をさばきながら、夜 9 時まで効率よ"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 100,
+          "name": "フルーツ飴の達人 - ドバイもち、パフェ、ASMR、モッパン",
+          "publisher": "Whoyaho Corp.",
+          "category": "ゲーム",
+          "app_id": "6466620626",
+          "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E9%A3%B4%E3%81%AE%E9%81%94%E4%BA%BA-%E3%83%89%E3%83%90%E3%82%A4%E3%82%82%E3%81%A1-%E3%83%91%E3%83%95%E3%82%A7-asmr-%E3%83%A2%E3%83%83%E3%83%91%E3%83%B3/id6466620626?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/8c/fa/ca8cfa13-4e92-3e60-d9bb-2b3d9767b4cb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "「いちごとブルーベリーでフルーツ飴を作ってください！」\n「ザクザク音癒される～」\n\nフルーツ飴の達人と呼ばれた両親。しかし、続々とオープンしたフルーツ飴専門店に"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 57,
+          "name": "Sand Tap!",
+          "publisher": "Brave HK Limited",
+          "category": "ゲーム",
+          "app_id": "6847518839",
+          "url": "https://apps.apple.com/jp/app/sand-tap/id6847518839?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/b5/3e/abb53e92-aa1a-9ce7-3eb8-aef6cd44e3ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Ready to turn a splash of color into a satisfying puzzle? Sand Tap! brings sand "
+        },
+        {
+          "rank": 100,
+          "name": "フルーツ飴の達人 - ドバイもち、パフェ、ASMR、モッパン",
+          "publisher": "Whoyaho Corp.",
+          "category": "ゲーム",
+          "app_id": "6466620626",
+          "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E9%A3%B4%E3%81%AE%E9%81%94%E4%BA%BA-%E3%83%89%E3%83%90%E3%82%A4%E3%82%82%E3%81%A1-%E3%83%91%E3%83%95%E3%82%A7-asmr-%E3%83%A2%E3%83%83%E3%83%91%E3%83%B3/id6466620626?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/8c/fa/ca8cfa13-4e92-3e60-d9bb-2b3d9767b4cb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "「いちごとブルーベリーでフルーツ飴を作ってください！」\n「ザクザク音癒される～」\n\nフルーツ飴の達人と呼ばれた両親。しかし、続々とオープンしたフルーツ飴専門店に"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
